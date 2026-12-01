@@ -11,7 +11,7 @@ keywords: "QuoteMem, memory, plugin, coding, multi-agent, deepseek harness, dsh"
 |---|---|---|---|
 | Type | plugin | Category | Memory & context |
 | Stars | ⭐ 4 | Status | ✅ active |
-| Author | [edsml-jz2321](https://github.com/edsml-jz2321) | Updated | — |
+| Author | [QuoteMem](https://github.com/QuoteMem) | Updated | — |
 
 ## One-liner
 
@@ -23,6 +23,6 @@ QuoteMem: auditable long-term memory for LLM agents — quoted byte-span evidenc
 
 ## 🔗 Links
 
-- [GitHub Repository](https://github.com/edsml-jz2321/QuoteMem)
-- [Full README](https://github.com/edsml-jz2321/QuoteMem#readme)
+- [GitHub Repository](https://github.com/QuoteMem/QuoteMem)
+- [Full README](https://github.com/QuoteMem/QuoteMem#readme)
 - [Back to the Plugins list](../plugins.md)

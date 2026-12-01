@@ -46539,7 +46539,7 @@
     "name": "QuoteMem",
     "type": "plugin",
     "category": "memory",
-    "repository": "https://github.com/edsml-jz2321/QuoteMem",
+    "repository": "https://github.com/QuoteMem/QuoteMem",
     "description": "QuoteMem: auditable long-term memory for LLM agents — quoted byte-span evidence, versioned supersession, tombstone forgetting, replayable review decisions.",
     "description_zh": "QuoteMem: auditable long-term memory for LLM agents — quoted byte-span evidence, versioned supersession, tombstone forgetting, replayable review decisions.",
     "capabilities": [

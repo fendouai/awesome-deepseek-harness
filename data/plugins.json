@@ -222923,5 +222923,30 @@
     "stars": 0,
     "install": "dsh plugin --profile web add dsh-plugin-bulkpublish",
     "license": "MIT"
+  },
+  {
+    "id": "dsh-lovideo",
+    "name": "dsh-lovideo",
+    "type": "plugin",
+    "category": "vision",
+    "repository": "https://github.com/oceanz0312/dsh-lovideo",
+    "description": "Create styled motion videos in DeepSeek Harness from one prompt with 117+ free styles from https://lovideo.ai, local Chrome/ffmpeg rendering in 16:9/9:16/3:4, offline/cloud TTS & music, style distillation, and MP4/Jianying export.",
+    "description_zh": "在 DeepSeek Harness 对话中用一句话制作多种风格动态视频：内置 117+ 免费风格（https://lovideo.ai）、16:9/9:16/3:4 本机 Chrome+ffmpeg 渲染、离线/云端配音配乐、参考视频风格蒸馏与 MP4/剪映工程导出。",
+    "capabilities": [
+      "video",
+      "motion-graphics",
+      "tts"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "_topics": [
+      "dsh-plugin",
+      "deepseek-harness",
+      "dsh",
+      "video",
+      "lovideo"
+    ],
+    "subcategory": "vision-tools"
   }
 ]

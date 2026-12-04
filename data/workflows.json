@@ -233,6 +233,24 @@
     "stars": 159
   },
   {
+    "id": "dsh-chief",
+    "name": "dsh-chief",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/gluztm/dsh-chief",
+    "description": "Quiet DeepSeek Harness sidekick: muted defaults, 5 V3 themes, tiered head-pat chatter, L0 read-only advisor consult, Cognitive Desktop, separate memory/project archive, and 6-channel mobile pagers.",
+    "description_zh": "蹲在 DeepSeek Harness 旁的小助手：默认静默，五套 V3 主题与三档摸头说话频率、L0 只读自主顾问会诊、常驻认知桌面、参谋记忆与工程档案分家、6 通道手机传呼。",
+    "capabilities": [
+      "coding",
+      "multi-agent",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 116,
+    "license": "AGPL-3.0"
+  },
+  {
     "id": "odai",
     "name": "odai",
     "type": "workflow",
@@ -472,6 +490,22 @@
     "verified": false,
     "stars": 49,
     "license": "AGPL-3.0"
+  },
+  {
+    "id": "lumericalfdtd-skill",
+    "name": "LumericalFDTD-skill",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/Lex669/LumericalFDTD-skill",
+    "description": "实现LumericalFDTD自动化仿真的skill",
+    "description_zh": "实现LumericalFDTD自动化仿真的skill",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 48,
+    "license": "MIT"
   },
   {
     "id": "deepseek-harness-pr-review",
@@ -1086,24 +1120,6 @@
     "license": "MIT"
   },
   {
-    "id": "dsh-chief",
-    "name": "dsh-chief",
-    "type": "workflow",
-    "category": "workflow",
-    "repository": "https://github.com/gluztm/dsh-chief",
-    "description": "把盯流程的活交给 AI，你只管拍板。AI 管 AI —— 它自己盯流程、自己调度子代理，跑崩了先拦住。 Hand the workflow-watching to AI. You only make the call - it minds the flow, keeps subagents on track, and stops a runaway before it reaches you.",
-    "description_zh": "把盯流程的活交给 AI，你只管拍板。AI 管 AI —— 它自己盯流程、自己调度子代理，跑崩了先拦住。 Hand the workflow-watching to AI. You only make the call - it minds the flow, keeps subagents on track, and stops a runaway before it reaches you.",
-    "capabilities": [
-      "coding",
-      "multi-agent",
-      "workflow"
-    ],
-    "status": "active",
-    "verified": false,
-    "stars": 10,
-    "license": "AGPL-3.0"
-  },
-  {
     "id": "dsh-model-switch",
     "name": "dsh-model-switch",
     "type": "workflow",
@@ -1444,6 +1460,39 @@
     "description_zh": "算法竞赛出题自动化skill（个人出题习惯），支持完善题面、构造数据、组卷用typ编译pdf和生成domjudge题目包",
     "capabilities": [
       "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 8,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-douyin-whale",
+    "name": "dsh-douyin-whale",
+    "type": "workflow",
+    "category": "automation",
+    "repository": "https://github.com/jackey670/dsh-douyin-whale",
+    "description": "大肥鱼的抖音工具层：热榜/搜索/抽帧、原生分享卡片、受控私信，附定时调度器（只看主人发来的视频→写日记→私信回复）和本地 HTTP API。",
+    "description_zh": "大肥鱼的抖音工具层：热榜/搜索/抽帧、原生分享卡片、受控私信，附定时调度器（只看主人发来的视频→写日记→私信回复）和本地 HTTP API。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 8,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-ima-ragplugin",
+    "name": "dsh-ima-ragplugin",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/RayJitan/dsh-ima-ragplugin",
+    "description": "DeepSeek Harness 插件：把 IMA 账号可访问/订阅的知识库接入 DSH，提供 ima_kb_list / ima_kb_search / ima_kb_ask 原生工具，并支持检索条数设置与每日签到自动化。",
+    "description_zh": "DeepSeek Harness 插件：把 IMA 账号可访问/订阅的知识库接入 DSH，提供 ima_kb_list / ima_kb_search / ima_kb_ask 原生工具，并支持检索条数设置与每日签到自动化。",
+    "capabilities": [
+      "coding",
+      "search"
     ],
     "status": "active",
     "verified": false,
@@ -2858,6 +2907,41 @@
     "license": "MIT"
   },
   {
+    "id": "dsh-supermesh",
+    "name": "dsh-supermesh",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/omdsh-dev/dsh-supermesh",
+    "description": "受 DSH Superagent 启发的长期多仓库代理编排插件。以多层架构协作，让 GitHub / GitLab / 以及更多渠道变成多代理协同交付的自动化流水线。",
+    "description_zh": "受 DSH Superagent 启发的长期多仓库代理编排插件。以多层架构协作，让 GitHub / GitLab / 以及更多渠道变成多代理协同交付的自动化流水线。",
+    "capabilities": [
+      "coding",
+      "git",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 4,
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "dsh-token-heatmap-2",
+    "name": "dsh-token-heatmap",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/xiaolong54/dsh-token-heatmap",
+    "description": "Token heatmap for the dsh web client: daily model token consumption as a month-by-month heatmap, plus the remaining quota of every connected coding plan.",
+    "description_zh": "Token heatmap for the dsh web client: daily model token consumption as a month-by-month heatmap, plus the remaining quota of every connected coding plan.",
+    "capabilities": [
+      "coding",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 4,
+    "license": "MIT"
+  },
+  {
     "id": "auto-pwa",
     "name": "auto-pwa",
     "type": "workflow",
@@ -4056,6 +4140,23 @@
     "status": "active",
     "verified": false,
     "stars": 3
+  },
+  {
+    "id": "dsh-berrycode",
+    "name": "dsh-berrycode",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/miuiadmin/dsh-berrycode",
+    "description": "Native in-process engineering autonomy control-plane microkernel for DeepSeek Harness (DSH)",
+    "description_zh": "Native in-process engineering autonomy control-plane microkernel for DeepSeek Harness (DSH)",
+    "capabilities": [
+      "coding",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 3,
+    "license": "MIT"
   },
   {
     "id": "academic-agent",
@@ -5967,6 +6068,58 @@
       "coding",
       "multi-agent",
       "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-aicraft",
+    "name": "dsh-aicraft",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/ChernyakAI/dsh-aicraft",
+    "description": "A workflow builder for DeepSeek Harness with custom roles, stages, and task artifacts.",
+    "description_zh": "A workflow builder for DeepSeek Harness with custom roles, stages, and task artifacts.",
+    "capabilities": [
+      "coding",
+      "ui",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2
+  },
+  {
+    "id": "paper-claw",
+    "name": "paper-claw",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/neuralsun/paper-claw",
+    "description": "装在 DeepSeek Harness 里的科研编队：导师定方向、研究生跑实验、审稿人挑硬伤、画图角色出图，四个角色各挂各的模型，流水线产物直接落盘。/ A multi-model research crew for DeepSeek Harness: advisor plans, worker executes, reviewer audits, image draws; hot-swappable providers and a bundled skill library.",
+    "description_zh": "装在 DeepSeek Harness 里的科研编队：导师定方向、研究生跑实验、审稿人挑硬伤、画图角色出图，四个角色各挂各的模型，流水线产物直接落盘。/ A multi-model research crew for DeepSeek Harness: advisor plans, worker executes, reviewer audits, image draws; hot-swappable providers and a bundled skill library.",
+    "capabilities": [
+      "coding",
+      "multimodal",
+      "search",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-planet",
+    "name": "dsh-planet",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/SiliconRaven/dsh-planet",
+    "description": "把 DeepSeek Harness（DSH）画成一颗可以玩的小星球：一座岛是一个项目，一个小人是一个对话。 打开就能看出哪里在忙、谁在等你；可以直接批准、跳去对话，也可以把岛当成一座小城来经营和改造。",
+    "description_zh": "把 DeepSeek Harness（DSH）画成一颗可以玩的小星球：一座岛是一个项目，一个小人是一个对话。 打开就能看出哪里在忙、谁在等你；可以直接批准、跳去对话，也可以把岛当成一座小城来经营和改造。",
+    "capabilities": [
+      "coding"
     ],
     "status": "active",
     "verified": false,
@@ -11664,6 +11817,370 @@
     "capabilities": [
       "coding",
       "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-business",
+    "name": "dsh-business",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/winyh/dsh-business",
+    "description": "商业策略与商业化插件，覆盖商业模式、定价与渠道价盘、盈利能力、电梯 Pitch 和商业计划。 Evidence-backed business strategy and commercialization tools for business models, pricing architecture, channel economics, profitability, elevator pitches and business plans.",
+    "description_zh": "商业策略与商业化插件，覆盖商业模式、定价与渠道价盘、盈利能力、电梯 Pitch 和商业计划。 Evidence-backed business strategy and commercialization tools for business models, pricing architecture, channel economics, profitability, elevator pitches and business plans.",
+    "capabilities": [
+      "coding",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-autoload-workflow",
+    "name": "dsh_AutoLoad_workflow",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/MFWTW/dsh_AutoLoad_workflow",
+    "description": "加载我们本地自己写的插件",
+    "description_zh": "加载我们本地自己写的插件",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-tool-sentry",
+    "name": "dsh-tool-sentry",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/LJH-snow/dsh-tool-sentry",
+    "description": "A Cordis tool plugin that gives DeepSeek Harness (dsh) focused Sentry workflows: project health, unresolved issues, event context, releases, teams, and organization members.",
+    "description_zh": "A Cordis tool plugin that gives DeepSeek Harness (dsh) focused Sentry workflows: project health, unresolved issues, event context, releases, teams, and organization members.",
+    "capabilities": [
+      "coding",
+      "context",
+      "multi-agent",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "s1cap",
+    "name": "s1cap",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/Jaffe2718/s1cap",
+    "description": "System-1 decision models (Jev/Laya/Kev-class) as the governance layer for an LLM agent context lifecycle: growing association graph over session segments, relevance-gated recall with Trace-as-State ordering, and plan pre-ranking — measured in solve rate, cache hit/miss tokens, cost and latency. DSH plugin + harness-agnostic proxy.",
+    "description_zh": "System-1 decision models (Jev/Laya/Kev-class) as the governance layer for an LLM agent context lifecycle: growing association graph over session segments, relevance-gated recall with Trace-as-State ordering, and plan pre-ranking — measured in solve rate, cache hit/miss tokens, cost and latency. DSH plugin + harness-agnostic proxy.",
+    "capabilities": [
+      "coding",
+      "context",
+      "multi-agent",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-glm-quota-dock",
+    "name": "dsh-glm-quota-dock",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/Everglow28/dsh-glm-quota-dock",
+    "description": "GLM Coding Plan quota pill for the DeepSeek Harness web GUI - real-time per-window usage in the composer stats row",
+    "description_zh": "GLM Coding Plan quota pill for the DeepSeek Harness web GUI - real-time per-window usage in the composer stats row",
+    "capabilities": [
+      "coding",
+      "ui",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-volcengine-provider",
+    "name": "dsh-volcengine-provider",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/KouzakiUmi/dsh-volcengine-provider",
+    "description": "火山方舟 Agent Plan / Coding Plan 插件：网页登录、账号管理、模型同步和套餐额度。",
+    "description_zh": "火山方舟 Agent Plan / Coding Plan 插件：网页登录、账号管理、模型同步和套餐额度。",
+    "capabilities": [
+      "coding",
+      "multi-agent",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "fusion-next",
+    "name": "fusion-next",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/bunpai/fusion-next",
+    "description": "Fusion Next for DeepSeek Harness: per-session planner/executor pair — a frontier Lead reads, briefs and reviews; a cheaper Sidekick writes the code.",
+    "description_zh": "Fusion Next for DeepSeek Harness: per-session planner/executor pair — a frontier Lead reads, briefs and reviews; a cheaper Sidekick writes the code.",
+    "capabilities": [
+      "coding",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "dsh-workflow-2",
+    "name": "dsh-workflow",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/DDNdles/dsh-workflow",
+    "description": "Typed, durable multi-agent dynamic workflows for DeepSeek Harness",
+    "description_zh": "Typed, durable multi-agent dynamic workflows for DeepSeek Harness",
+    "capabilities": [
+      "coding",
+      "multi-agent",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "dsh-cn-workday-schedule",
+    "name": "dsh-cn-workday-schedule",
+    "type": "workflow",
+    "category": "automation",
+    "repository": "https://github.com/qinvnb/dsh-cn-workday-schedule",
+    "description": "Chinese statutory workday & workweek scheduler plugin for DeepSeek Harness (DSH) with State Council holidays and makeup-workday support.",
+    "description_zh": "Chinese statutory workday & workweek scheduler plugin for DeepSeek Harness (DSH) with State Council holidays and makeup-workday support.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "ts8xxx-dev-plugin",
+    "name": "ts8xxx-dev-plugin",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/D-Lobster/ts8xxx-dev-plugin",
+    "description": "TS8XXX series development plugin for DeepSeek Harness: 24 skills, R01-R29, L1/L2/L3 workflow, build/flash/OTA/log/power tools; supports TS8001 and TS8100 with SDK 1.x and 2.0.x.",
+    "description_zh": "TS8XXX series development plugin for DeepSeek Harness: 24 skills, R01-R29, L1/L2/L3 workflow, build/flash/OTA/log/power tools; supports TS8001 and TS8100 with SDK 1.x and 2.0.x.",
+    "capabilities": [
+      "coding",
+      "ui",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-computer-use-20",
+    "name": "dsh-computer-use",
+    "type": "workflow",
+    "category": "automation",
+    "repository": "https://github.com/kUROITORIII/dsh-computer-use",
+    "description": "Windows computer-use tools for DeepSeek Harness: UI Automation first, OCR second, screenshots last.",
+    "description_zh": "Windows computer-use tools for DeepSeek Harness: UI Automation first, OCR second, screenshots last.",
+    "capabilities": [
+      "coding",
+      "multimodal",
+      "ui",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-time",
+    "name": "dsh-time",
+    "type": "workflow",
+    "category": "automation",
+    "repository": "https://github.com/jj55582498-ship-it/dsh-time",
+    "description": "一个专门考验人类阅读速度、把聊天框变成“阅后即焚定时炸弹”的赛博沙漏模式。",
+    "description_zh": "一个专门考验人类阅读速度、把聊天框变成“阅后即焚定时炸弹”的赛博沙漏模式。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-gemini-ccflash",
+    "name": "dsh-gemini-ccflash",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/xling001/dsh-gemini-ccflash",
+    "description": "DeepSeek Harness (DSH) 零代码三底板智能体预设（标准 / PTC / 轻量）：纯声明配置、零工具 shadow、完整保留 Plan Mode 与 PTC SDK",
+    "description_zh": "DeepSeek Harness (DSH) 零代码三底板智能体预设（标准 / PTC / 轻量）：纯声明配置、零工具 shadow、完整保留 Plan Mode 与 PTC SDK",
+    "capabilities": [
+      "coding",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "oh-my-dsh-fleet",
+    "name": "oh-my-dsh-fleet",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/ohmyskyhigh/oh-my-dsh-fleet",
+    "description": "把 DSH 当成一家公司来经营。DeepSeek Harness 多 Agent 工作流插件。以 Workspace 管运营，多张 Ticket 各按 SOP 推进。Agent 与人工审核可退回指定节点返工，交付物保留版本。 Run DSH like a company. A multi-agent workflow plugin for DeepSeek Harness with Ticket-based SOPs, agent and human review gates, targeted rework, and versioned deliverables.",
+    "description_zh": "把 DSH 当成一家公司来经营。DeepSeek Harness 多 Agent 工作流插件。以 Workspace 管运营，多张 Ticket 各按 SOP 推进。Agent 与人工审核可退回指定节点返工，交付物保留版本。 Run DSH like a company. A multi-agent workflow plugin for DeepSeek Harness with Ticket-based SOPs, agent and human review gates, targeted rework, and versioned deliverables.",
+    "capabilities": [
+      "coding",
+      "multi-agent",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-agentflow",
+    "name": "dsh-agentflow",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/A18953901111/dsh-agentflow",
+    "description": "Declarative multi-agent workflow engine for DeepSeek Harness — YAML templates, hard budgets, citation anchors, evals.",
+    "description_zh": "Declarative multi-agent workflow engine for DeepSeek Harness — YAML templates, hard budgets, citation anchors, evals.",
+    "capabilities": [
+      "coding",
+      "multi-agent",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-trip-planner",
+    "name": "dsh-trip-planner",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/ksj1995/dsh-trip-planner",
+    "description": "Travel planner for DeepSeek Harness: configure travel parameters and traveler profiles, then apply them to a conversation to generate a detailed itinerary.",
+    "description_zh": "Travel planner for DeepSeek Harness: configure travel parameters and traveler profiles, then apply them to a conversation to generate a detailed itinerary.",
+    "capabilities": [
+      "coding",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-comsol-plugin",
+    "name": "dsh-comsol-plugin",
+    "type": "workflow",
+    "category": "automation",
+    "repository": "https://github.com/CharliiKo/dsh-comsol-plugin",
+    "description": "DeepSeek Harness bundle for COMSOL Multiphysics automation: cross-platform Java runner (Windows/macOS/Linux), model-card Java generator, server diagnostics, bundled comsol skill, and an optional COMSOL Simulation agent preset.",
+    "description_zh": "DeepSeek Harness bundle for COMSOL Multiphysics automation: cross-platform Java runner (Windows/macOS/Linux), model-card Java generator, server diagnostics, bundled comsol skill, and an optional COMSOL Simulation agent preset.",
+    "capabilities": [
+      "coding",
+      "multi-agent",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-goal-iteration",
+    "name": "dsh-goal-iteration",
+    "type": "workflow",
+    "category": "automation",
+    "repository": "https://github.com/xiaobaga281/dsh-goal-iteration",
+    "description": "DSH 目标自迭代插件：锚点逐字不改，轮末由独立验证器对照锚点审计，通过才收工、未通过自动续轮。 · Goal self-iteration for DeepSeek Harness: verbatim anchor, per-round independent verifier, auto-continue until it passes.",
+    "description_zh": "DSH 目标自迭代插件：锚点逐字不改，轮末由独立验证器对照锚点审计，通过才收工、未通过自动续轮。 · Goal self-iteration for DeepSeek Harness: verbatim anchor, per-round independent verifier, auto-continue until it passes.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-memory-atlas-1",
+    "name": "dsh-memory-atlas",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/jinlingfang-lab/dsh-memory-atlas",
+    "description": "A memory atlas for DSH (DeepSeek Harness): inject a few dozen index rows each turn, follow the pointer to the full source. Event cards pull real events, plans and projects out of chat — chatter and emotion filtered. Local files only, no vectors, no network. Install: pnpm add dsh-memory-atlas",
+    "description_zh": "A memory atlas for DSH (DeepSeek Harness): inject a few dozen index rows each turn, follow the pointer to the full source. Event cards pull real events, plans and projects out of chat — chatter and emotion filtered. Local files only, no vectors, no network. Install: pnpm add dsh-memory-atlas",
+    "capabilities": [
+      "coding",
+      "memory",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "skillscan-dsh",
+    "name": "skillscan-dsh",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/DuffyChenug/skillscan-dsh",
+    "description": "Keep a method from the conversation where it worked. Install just SkillScan in DeepSeek Harness. The two workflows run locally without MemSearch, Python, an embedding service or an extra API key.",
+    "description_zh": "Keep a method from the conversation where it worked. Install just SkillScan in DeepSeek Harness. The two workflows run locally without MemSearch, Python, an embedding service or an extra API key.",
+    "capabilities": [
+      "coding",
+      "search",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-deep-research-3",
+    "name": "dsh-deep-research",
+    "type": "workflow",
+    "category": "workflow",
+    "repository": "https://github.com/leonardrua/dsh-deep-research",
+    "description": "Gemini-style deep research plugin for DeepSeek Harness: autonomous multi-round web investigation with validated, cited Markdown reports.",
+    "description_zh": "Gemini-style deep research plugin for DeepSeek Harness: autonomous multi-round web investigation with validated, cited Markdown reports.",
+    "capabilities": [
+      "coding",
+      "search"
     ],
     "status": "active",
     "verified": false,

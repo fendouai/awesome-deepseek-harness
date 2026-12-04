@@ -1230,6 +1230,22 @@
     "stars": 17
   },
   {
+    "id": "dsh-plugin-update-doctor",
+    "name": "dsh-plugin-update-doctor",
+    "type": "awesome-list",
+    "category": "registry",
+    "repository": "https://github.com/elaina-agi/dsh-plugin-update-doctor",
+    "description": "Unofficial DSH plugin: update plugins the official marketplace cannot update (WSL environment, isolated dependencies) from inside DSH; plus central checks and batch updates. Windows x64.",
+    "description_zh": "Unofficial DSH plugin: update plugins the official marketplace cannot update (WSL environment, isolated dependencies) from inside DSH; plus central checks and batch updates. Windows x64.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 17,
+    "license": "MIT"
+  },
+  {
     "id": "awesome-omni-dsh-plugins",
     "name": "awesome-omni-dsh-plugins",
     "type": "awesome-list",
@@ -10675,6 +10691,53 @@
       "coding",
       "search",
       "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "exneo-useful-dsh-workshop",
+    "name": "exneo-useful-dsh-workshop",
+    "type": "awesome-list",
+    "category": "registry",
+    "repository": "https://github.com/Xraytest/exneo-useful-dsh-workshop",
+    "description": "DSH 插件市场",
+    "description_zh": "DSH 插件市场",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "awesome-dsh-plugins-6",
+    "name": "Awesome-DSH-Plugins",
+    "type": "awesome-list",
+    "category": "registry",
+    "repository": "https://github.com/Fridheim1/Awesome-DSH-Plugins",
+    "description": "给 DSH（DeepSeek Harness）注入灵魂：V2 人格卡导入导出 · 工作区级提示词与采样参数隔离 · 就地改消息重答 · 会话清理，内置请求回执可逐字段核验参数是否真的下发。",
+    "description_zh": "给 DSH（DeepSeek Harness）注入灵魂：V2 人格卡导入导出 · 工作区级提示词与采样参数隔离 · 就地改消息重答 · 会话清理，内置请求回执可逐字段核验参数是否真的下发。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-plugin-auto-update",
+    "name": "dsh-plugin-auto-update",
+    "type": "awesome-list",
+    "category": "registry",
+    "repository": "https://github.com/qiaoqiaohua666/dsh-plugin-auto-update",
+    "description": "DSH 启动后自动识别插件市场，检索你已安装的插件是否有新版本，并逐个自动更新。",
+    "description_zh": "DSH 启动后自动识别插件市场，检索你已安装的插件是否有新版本，并逐个自动更新。",
+    "capabilities": [
+      "coding"
     ],
     "status": "active",
     "verified": false,

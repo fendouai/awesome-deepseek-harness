@@ -1,6 +1,6 @@
 ---
 title: "Clients (Desktop & TUI)"
-description: "Top 10 and full list of 1722 curated clients (desktop & tui) for DeepSeek Harness (dsh)."
+description: "Top 10 and full list of 1784 curated clients (desktop & tui) for DeepSeek Harness (dsh)."
 keywords: "deepseek harness, dsh, clients, plugin, awesome"
 ---
 # Clients (Desktop & TUI)
@@ -26,14 +26,14 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | 5 | [PicGo](resources/picgo.md) | ⭐27,181 | Cross-platform image uploader desktop app supporting 60+ image hosts; usable alongside a DeepSeek Harness workflow. | ✅ active |
 | 6 | [deepseek-harness-desktop (Anywhere Labs)](resources/anywhere-labs-desktop.md) | ⭐22,589 | Modern desktop experience built for the DeepSeek Harness ecosystem (plugin). | ✅ active |
 | 7 | [bisheng](resources/bisheng.md) | ⭐12,204 | BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration. | ✅ active |
-| 8 | [crossdesk](resources/crossdesk.md) | ⭐4,741 | A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。 | ✅ active |
-| 9 | [desktop-cc-gui](resources/desktop-cc-gui.md) | ⭐4,058 | Multi-engine AI coding desktop client (Tauri). Claude Code, Codex, Gemini, OpenCode, DeepSeek Harness and more in one GUI. | ✅ active |
-| 10 | [OpenBitFun](resources/openbitfun-1.md) | ⭐3,986 | OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond software development. | ✅ active |
+| 8 | [LobsterAI](resources/lobsterai.md) | ⭐6,244 | Open-source, local-first desktop AI agent powered by a bundled DeepSeek Harness runtime, with native Office editing, browser/computer use, multi-agent, MCP, plugins, scheduled tasks, and IM channel control. | ✅ active |
+| 9 | [crossdesk](resources/crossdesk.md) | ⭐4,741 | A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。 | ✅ active |
+| 10 | [desktop-cc-gui](resources/desktop-cc-gui.md) | ⭐4,058 | Multi-engine AI coding desktop client (Tauri). Claude Code, Codex, Gemini, OpenCode, DeepSeek Harness and more in one GUI. | ✅ active |
 
-## Complete list (1722)
+## Complete list (1784)
 
 
-**Desktop (1481)**
+**Desktop (1536)**
 
 | Project | Stars | Description | Status |
 |---|---|---|---|
@@ -44,6 +44,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [PicGo](resources/picgo.md) | ⭐27,181 | Cross-platform image uploader desktop app supporting 60+ image hosts; usable alongside a DeepSeek Harness workflow. | ✅ active |
 | [deepseek-harness-desktop (Anywhere Labs)](resources/anywhere-labs-desktop.md) | ⭐22,589 | Modern desktop experience built for the DeepSeek Harness ecosystem (plugin). | ✅ active |
 | [bisheng](resources/bisheng.md) | ⭐12,204 | BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration. | ✅ active |
+| [LobsterAI](resources/lobsterai.md) | ⭐6,244 | Open-source, local-first desktop AI agent powered by a bundled DeepSeek Harness runtime, with native Office editing, browser/computer use, multi-agent, MCP, plugins, scheduled tasks, and IM channel control. | ✅ active |
 | [crossdesk](resources/crossdesk.md) | ⭐4,741 | A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。 | ✅ active |
 | [desktop-cc-gui](resources/desktop-cc-gui.md) | ⭐4,058 | Multi-engine AI coding desktop client (Tauri). Claude Code, Codex, Gemini, OpenCode, DeepSeek Harness and more in one GUI. | ✅ active |
 | [OpenBitFun](resources/openbitfun-1.md) | ⭐3,986 | OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond software development. | ✅ active |
@@ -62,6 +63,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [deepseek-harness-eac](resources/deepseek-harness-eac.md) | ⭐1,067 | DeepSeek Harness (dsh) Windows desktop client - bundled Node.js + dsh CLI, one-click launch, 10 built-in UI skins. EAC: Embracing All Creation 揽尽万象 | ✅ active |
 | [PiDeck](resources/pideck.md) | ⭐1,049 | PiDeck 是一个开源的桌面工作台，用于在本地项目目录中统一管理 PI | DSH Agent 会话，并支持导入 Codex、Claude 本地会话以便统一浏览和恢复。支持多项目工作区、会话历史、Git 集成、内置终端、模型配置和插件管理，基于 Electron 构建。 | ✅ active |
 | [wesight](resources/wesight.md) | ⭐923 | Open-source desktop AI agent workspace with one-click Claude Code, Codex, OpenClaw, Hermes Agent setup and custom LLM model routing. | ✅ active |
+| [StashDock](resources/stashdock.md) | ⭐903 | A local, visual context library for AI. Collect links, files and prompts/rules; reuse them with Desktop, ChatGPT and DeepSeek Harness. MCP + Chrome extension. | ✅ active |
 | [deepseek-harness-desktop (hairyf)](resources/hairyf-desktop.md) | ⭐814 | One-click desktop app: fully local with self-healing core updates, zero environment setup. Windows/macOS/Linux. | ✅ active |
 | [Autoloom](resources/autoloom.md) | ⭐654 | AI coding with Aegis governance built into execution: baseline-aware changes, evidence-backed delivery. Free desktop client, your choice of model. 将哲科思维融入 AI 开发执行，让变更有依据、交付有证据。用创意编织现实。 | ✅ active |
 | [Minke](resources/minke.md) | ⭐637 | 🐳 DeepSeek Harness Desktop | ✅ active |
@@ -80,6 +82,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [Invoice-Downloader](resources/invoice-downloader.md) | ⭐415 | 电子发票整理与报销准备工具：从邮箱批量收集 PDF/OFD/XML 发票，OCR 识别、分类归档并生成 Excel 汇总；提供 Windows/macOS 桌面版与 DSH 插件。 | ✅ active |
 | [Abu-Cowork](resources/abu-cowork.md) | ⭐374 | Open-source alternative to Claude Cowork — a local-first AI agent desktop app · multi-model · self-evolving skills · privacy-first · multi-Harness roadmap · DeepSeek Harness integration in progress | ✅ active |
 | [jingyun-dsh](resources/jingyun-dsh.md) | ⭐369 | 基于 Jingyun Studio + DeepSeek Harness (DSH) 打造的一站式 AI 商业化桌面客户端，一个将 AI 智能体 / 技能 / 工作流转化为可交易商品的完整商业化平台客户端。  井云为 DSH 注入了完整的商业闭环：登录注册 → 会员体系 → 订阅支付 → 云端资产 → 多端同步，让 AI 开发者 30 分钟内将自己的智能体封装为独立的商业产品。 | ✅ active |
+| [plugin-boutique-carbon-electra](resources/plugin-boutique-carbon-electra.md) | ⭐337 | Plugin Boutique Carbon Electra: subtractive synthesis plugin for Windows 10/11, with dual oscillators, analog-style filters, modulation matrix and arpeggiator for electronic music production and sound design. | ✅ active |
 | [Bigfish](resources/bigfish.md) | ⭐315 | Bigfish —— DeepSeek Harness 的第三方桌面端，内置 Node 运行时，双击即用，附带桌面萌宠。 | ✅ active |
 | [nuphus-mcp](resources/nuphus-mcp.md) | ⭐301 | Desktop automation MCP server — computer use for any AI agent: control screen, windows, mouse/keyboard, and Chrome via Model Context Protocol (stdio). Not a DSH plugin — DSH users install dsh-nuphus-mcp. | ✅ active |
 | [Tulpa](resources/tulpa.md) | ⭐279 | 通过 MCP，让几乎所有桌面 Agent 都能访问 QQ / 微信的本地数据、调用相关功能，甚至直接加入 QQ 群聊变成你的群友！ | ✅ active |
@@ -89,6 +92,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [Hatoba](resources/hatoba.md) | ⭐247 | Open-source desktop SSH client with an AI assistant and end-to-end encrypted sync through your own Cloudflare account | ✅ active |
 | [desktop-pet](resources/desktop-pet.md) | ⭐239 | Comi (可米) — a tiny 3D plush desktop companion for macOS and Windows: hops around, waves, claps her clapperboard and keeps you company while you work. Optional local status bridge for DSH / ZCode / Claude Code / Cursor / OpenCode / Codex. Zero dependencies. | ✅ active |
 | [opc-nexus](resources/opc-nexus.md) | ⭐225 | 开源的企业版的数字员工工作台, OPC-Nexus（One Person Company Nexus）是一款本地优先的桌面 AI Agent 管理器。它为单人公司 / 独立开发者提供统一的 AI 数字员工管理平台 —— 从 Agent 创建、任务编排、多引擎接入，到消息渠道集成、工作流自动化和专家团协作，一站式覆盖。 | ✅ active |
+| [Wisle](resources/wisle.md) | ⭐212 | Wisle — Open-source community desktop client for DeepSeek Harness: code workbench, Project collaboration, Whale Bots, native acrylic glass & mobile remote. 基于 DeepSeek Harness 的开源社区桌面客户端。 | ✅ active |
 | [deepseek-harness-desktop](resources/deepseek-harness-desktop-35.md) | ⭐209 | Minimal desktop wrapper for DeepSeek Harness 极简 Deespeek Harness 桌面端，跨平台，免配置，开箱即用 | ✅ active |
 | [convenient_window_free](resources/convenient-window-free.md) | ⭐200 | Windows 11 window tools for hot corners, edge hiding, mouse gestures and layouts. Available as a standalone desktop app and a DeepSeek Harness (DSH) plugin. | ✅ active |
 | [pawwork](resources/pawwork.md) | ⭐182 | PawWork — free, open-source desktop AI agent for macOS and Windows, built on DeepSeek Harness (DSH). Free models included, no API key or terminal. Office files, web search, and scheduled automations out of the box. An open alternative to Codex App and Claude Cowork. | ✅ active |
@@ -151,8 +155,10 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [deepseek-harness-desktop (xiincs)](resources/xiincs-desktop.md) | ⭐49 | Native desktop built on Tauri 2 with bundled Node.js runtime, tray residency and auto-update. | ✅ active |
 | [cosyncing](resources/cosyncing.md) | ⭐46 | Synchronize and Orchestrate agents from CLI to GUI, across desktop to phone. | ✅ active |
 | [dsh-launcher](resources/dsh-launcher-15.md) | ⭐46 | A desktop launcher for running multiple DeepSeek Harness (DSH) versions and instances side by side. 多版本、多实例的 DeepSeek Harness (DSH) 桌面启动器。 | ✅ active |
+| [mixel-desktop](resources/mixel-desktop.md) | ⭐46 | Open-source desktop studio for building and playtesting games with Codex and DeepSeek Harness. | ✅ active |
 | [dsh-fish-buddy](resources/dsh-fish-buddy.md) | ⭐44 | 鱼搭子：桌面小鲸鱼挂件 + DSH 插件（语音送话、陪看字幕、游戏弹幕、截图） | ✅ active |
 | [dsh-mattpocock-skills-deck](resources/dsh-mattpocock-skills-deck.md) | ⭐44 | 非官方 DeepSeek Harness 插件：Matt Pocock 技能套件（mattpocock/skills）的 DSH 控制面板（Deck）——将 wayfinder 地图/票务/进度、triage / grilling / handoff 动作注入带进 DSH；配套 25 个工程与效率技能。打开形式仅右侧 details 列（无 PiP/悬浮）。安装：dsh plugin --profile <name> add 一条命令即装好，无需手动注册（DSH Desktop 桌面应用用 --profile desktop，自启 web 服务用 --profile web；profile 装错不生效，多个入口需分别安装）。 | ✅ active |
+| [EngiAxis-Connector](resources/engiaxis-connector.md) | ⭐42 | EngiAxis Connector — Unified 4-Platform Commercial CAD / CAE / EDA Plugin Distribution (ChatGPT Desktop, DeepSeek Harness, Antigravity 2.0, WorkBuddy) | ✅ active |
 | [deepseek-harness-fpk](resources/deepseek-harness-fpk.md) | ⭐41 | DeepSeek Harness for fnOS (飞牛私有云 NAS 安装包与 GitHub Actions 自动编译发布) | ✅ active |
 | [deepseek-harness-code](resources/deepseek-harness-code.md) | ⭐40 | Community desktop packaging for DeepSeek Harness with an Electron host, integrated plugins, and an independent watchdog. | ✅ active |
 | [dsh-game-daily](resources/dsh-game-daily.md) | ⭐39 | DSH 桌面端插件：游戏日常代理（原神 / 崩坏3 / 星穹铁道）—设置页逐游戏开关、排班、计划任务自动执行并汇报 | DSH plugin for daily game automation | ✅ active |
@@ -182,6 +188,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [deepseek-dafeiyu-pet](resources/deepseek-dafeiyu-pet-1.md) | ⭐26 | 大肥鱼桌宠增强版 · 跟着 DSH 干活实时换立绘 · Windows，大肥鱼桌宠增强版 · Windows 桌面宠物。基于 RYANFFY/deepseek-dafeiyu-pet，并入 1190fasheqi/dafeiyu-pet 的 AI 对话 / 喂食 / 系统监控，新增 DSH 联动：11 个动作跟着 DeepSeek Harness 干活实时换立绘（开工/思考中/敲命令/改代码/翻文件/上网查/等批准/报错/收工/发呆/放歌），会话日志增量读取 452ms→0.3ms。 | ✅ active |
 | [dsh-plugin-session-delete](resources/dsh-plugin-session-delete.md) | ⭐26 | Delete DeepSeek Harness sessions from the UI: header danger button + sidebar session-row menu item (no conversation jump), risk-consent dialog with session name/id, stops running agents first, in-place list refresh without page reload. Works in web and the desktop client. | ✅ active |
 | [dsh-workbuddy-panel](resources/dsh-workbuddy-panel.md) | ⭐26 | 优化版 WorkBuddy2API 网关 + DSH 原生面板：UA、头族与设备指纹对齐官方 WorkBuddy Desktop 5.9.2，内核可独立更新。 | ✅ active |
+| [deepseek-harness-win7](resources/deepseek-harness-win7.md) | ⭐25 | Unofficial Python port of DeepSeek Harness (DSH) for Windows 7 SP1 (Win7) and newer. Desktop installers, portable Web GUI and CLI. | ✅ active |
 | [DeepSeekHarness-NAS](resources/deepseekharness-nas.md) | ⭐25 | DeepSeek Harness (DSH) —— DeepSeek AI 开源的 Agent 智能体框架，群晖 Synology DSM / 飞牛 fnOS NAS 原生打包（SPK/FPK），无需 Docker，开箱即用。Web UI 管理、多模型、内置反向代理与局域网安全限制。 | ✅ active |
 | [dsh-auth-cookie-guard](resources/dsh-auth-cookie-guard.md) | ⭐25 | 为本地监听器预留足够的请求头预算，并在启动后退休旧启动 cookie，避免桌面欢迎握手被 431 永久锁死。 | ✅ active |
 | [HoloGram](resources/hologram.md) | ⭐25 | 3D code dependency graph generator with built-in LLM agent. Language-agnostic (Python, TypeScript, Rust, Go, Java, C/C++, C#, Ruby, Kotlin, Swift, PHP, Lua). Coupling depth analysis, constraint gating, real-time file watching. Tauri 2 + Three.js + Rust engine.跨语言代码依赖拓扑图生成器 · 14 门语言统一 IR · 3D 全息星图 · 内置 AI Agent 双向联动 · 四级耦合诊断 · 桌面应用 / CLI 双模 | ✅ active |
@@ -256,6 +263,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-desktop](resources/dsh-desktop-64.md) | ⭐12 | Unofficial Electron desktop shell for DeepSeek Harness: bundled Node runtime, installers, auto-update. | ✅ active |
 | [dsh-power-menu](resources/dsh-power-menu.md) | ⭐12 | DSH Desktop 右上角电源菜单：关闭 / 重启整个应用。Windows only, MIT. | ✅ active |
 | [laobos-agent-studio](resources/laobos-agent-studio.md) | ⭐12 | 劳博士：基于 DeepSeek Harness 的本地 Agent 桌面客户端（仅限非商业用途） | ✅ active |
+| [autokill-purge](resources/autokill-purge.md) | ⭐11 | 🍊 梦神破甲 · autokill-purge —— 三宿主（DSH / MengBot / AutoKill）破甲控制台：🧩 83 条宿主补丁可视化 · 🧪 载荷生成 · 🎒 装备发放 · 🧠 记忆库 · 🔌 MCP · 🧯 备份还原与一键装/卸 · 🪟 Windows 桌面落地（asar） · ⚡ 零依赖 Node · MIT | ✅ active |
 | [cute-fat-fish-pet](resources/cute-fat-fish-pet.md) | ⭐11 | 蓝毛小女仆 (Blue-Haired Little Maid) · 住在 Windows 桌面上的 Q 版蓝发小女仆桌面宠物：106 个手绘透明动画、本地 Ollama 或在线模型陪聊、可选看屏幕吐槽、离线语音识别（安装器与便携版）。免费开源 MIT。同时是 DeepSeek Harness 桌面宠物插件（dsh-plugin）。By Mikolu. | ✅ active |
 | [deepseek-harness-desktop](resources/deepseek-harness-desktop-4.md) | ⭐11 | Unofficial Windows desktop wrapper for DeepSeek Harness (dsh) | ✅ active |
 | [Deepseek-Harness-EAC-Mac](resources/deepseek-harness-eac-mac.md) | ⭐11 | DeepSeek Harness EAC macOS 桌面客户端 - 支持 Intel 和 Apple Silicon | ✅ active |
@@ -281,6 +289,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-desktop](resources/dsh-desktop-4.md) | ⭐10 | Download-and-run desktop build of DeepSeek Harness — Electron shell with embedded Node, no npm required. | ✅ active |
 | [dsh-desktop](resources/dsh-desktop-58.md) | ⭐10 | Desktop app for DeepSeek Harness (dsh) — auto-installs and embeds the dsh Web UI | ✅ active |
 | [dsh-desktop](resources/dsh-desktop-59.md) | ⭐10 | DeepSeek Harness 桌面封装：本地一键安装/启动/更新 dsh 的 Electron 外壳（壳核分离，不破坏扩展性） | ✅ active |
+| [dsh-mac-intel-desktop](resources/dsh-mac-intel-desktop.md) | ⭐10 | DSH Mac Desktop for Intel Macs (x86_64) — unofficial DeepSeek Harness (DSH) macOS desktop builds + lightweight self-updater | DSH Mac Intel 桌面版构建与自更新器 | ✅ active |
 | [dsh-record-replay](resources/dsh-record-replay-1.md) | ⭐10 | DeepSeek Harness record macOS desktop workflows by demonstration and turn them into agent skills (open-record-replay skill + orr_* tools) | ✅ active |
 | [dsh-whale-pet](resources/dsh-whale-pet-2.md) | ⭐10 | DeepSeek 鲸鱼娘桌宠：DSH Desktop 桌宠 + Web 版悬浮桌宠，晓伊神经网络语音、撒娇互动、任务完成提醒 | ✅ active |
 | [evolution-computer-use](resources/evolution-computer-use.md) | ⭐10 | Self-evolving computer use for any agent: its own browser, the user's Windows desktop, and learned procedures it replays and repairs. MCP server + JS library, extracted from dsh-world. | ✅ active |
@@ -289,6 +298,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [deepseek-harness-fenglin](resources/deepseek-harness-fenglin.md) | ⭐9 | DeepSeek Harness 修复版 - 顶部窗口遮挡修复 + 鲸鱼女孩图标 + 插件市场安装/卸载修复。基于 flaqai/open-deepseek-harness-desktop 修改。 | ✅ active |
 | [deepseek-harness-token-free](resources/deepseek-harness-token-free.md) | ⭐9 | A token-free desktop client for the DeepSeek Harness，enjoy！为 DeepSeek Harness (DSH)     生态打造的全免Token费的桌面端 ，极简极易。内置多模态+顶尖工具链能力的大模型 HYQi（Flash / Image / Video）：生图+生视频均免token费，无需API。有疑问可从Readme处二维码进社区交流，需实名钉钉 | ✅ active |
 | [dsh-desktop](resources/dsh-desktop-5.md) | ⭐9 | Cross-platform desktop client for DeepSeek Harness (dsh web), built with Tauri — the CLI's web UI in a native window, sharing the same session data. | ✅ active |
+| [dsh-interactive-courseware](resources/dsh-interactive-courseware.md) | ⭐9 | dsh-interactive-courseware 课件放映厅 把一节课的讲义交给 agent，还你一套能直接上课的翻页互动课件——播放器、页面骨架、打包脚本、机械盘点、单文件打包、档案预览全部内置，零 API 密钥。课件放映厅：把一节课的讲义做成翻页互动课件（dsh 全形态插件：skill 快照+机械盘点+单文件打包+真实播放器预览） | ✅ active |
 | [dsh-locale-pack](resources/dsh-locale-pack.md) | ⭐9 | 29-language locale pack for the DeepSeek Harness desktop app | ✅ active |
 | [dsh-mc-agent](resources/dsh-mc-agent.md) | ⭐9 | AI-assisted Minecraft for DeepSeek Harness: drive an autonomous Mineflayer agent (survival, mining, chat, live map) with vision/control tools, plus a built-in launcher (Microsoft sign-in, version download, game launch). | ✅ active |
 | [DSH-Plugin-Manager](resources/dsh-plugin-manager-16.md) | ⭐9 | 面向 **DSH** 的桌面管理工具（Tauri 2 + React 19 + TypeScript）。在图形界面中完成 DSH 多版本下载管理、Profile 管理(整合包管理)、插件安装与管理、**整合包（.dspack）导出 / 导入 / 市场**、多实例独立启动，无需手敲命令行。 | ✅ active |
@@ -317,6 +327,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [deepseek-harness-desktop](resources/deepseek-harness-desktop-6.md) | ⭐7 | 一个 Electron 桌面壳，内嵌官方 DeepSeek Harness Web UI。启动时让用户选择安装模式，自动完成环境检测、安装、服务拉起，以百分比进度条展示各阶段，服务就绪后打开主界面。 | ✅ active |
 | [deepseek-harness-desktop-install](resources/deepseek-harness-desktop-install.md) | ⭐7 | deepseek harness桌面客户端(含插件市场和多模态视觉) 一键安装包，双击DeepSeekHarnessSetup-desktop.exe就可以一键安装，适合小白！ | ✅ active |
 | [deepseek-harness-pet](resources/deepseek-harness-pet-1.md) | ⭐7 | Codex-style desktop pet plugin for DeepSeek Harness | ✅ active |
+| [dsh-chat-editor-plus](resources/dsh-chat-editor-plus.md) | ⭐7 | DeepSeek Harness message editor (edit/delete/fold/fork) — desktop-adapted fork of dsh-chat-editor from DSH-CyberWorkStation (MIT) | ✅ active |
 | [dsh-client-ui-theme-xp](resources/dsh-client-ui-theme-xp.md) | ⭐7 | Windows XP Luna desktop theme for the DeepSeek Harness web GUI: multi-window desktop, XP chrome, taskbar, Bliss wallpaper. | ✅ active |
 | [dsh-cookie-431](resources/dsh-cookie-431.md) | ⭐7 | 修复 DeepSeek Harness 桌面版启动报 Web authentication failed（cookie 堆积导致 HTTP 431） | ✅ active |
 | [dsh-desktop](resources/dsh-desktop-7.md) | ⭐7 | DeepSeek Harness 桌面版 — 原生 Windows 桌面壳（无边框窗口 / 系统托盘 / 原生通知 / 单实例 / 开机自启）| Native Windows desktop shell for DeepSeek Harness (frameless window, tray, native notifications, single-instance, auto-launch) | ✅ active |
@@ -325,6 +336,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-theme-mineradio](resources/dsh-theme-mineradio.md) | ⭐7 | A cinematic visual-radio glass theme for DeepSeek Harness (DSH) Desktop — port of the Mineradio music player's champagne-glass aesthetic. Fluid or wallpaper backdrop, light-glass panels, custom knobs, and the drifting-glow cursor treatment. | ✅ active |
 | [dsh-ventus-whale](resources/dsh-ventus-whale-1.md) | ⭐7 | 🐳 蓝色大肥鱼 · DeepSeek 虎鲸 3D 桌宠插件 — 由 DeepSeek 虎鲸 logo 轮廓重建，悬浮于 Web GUI 角落：拖拽旋转、360° 转圈、爱心互动、悬停工具栏、大小/灵敏度/文字设置，配置本地持久化 / A 3D whale desktop pet rebuilt from the DeepSeek whale logo for DeepSeek Harness — drag to rotate, 360° spin, heart bursts, hover toolbar, size/sensitivity/caption settings, and local persistence. | ✅ active |
 | [dsh-web-whale-maid](resources/dsh-web-whale-maid.md) | ⭐7 | DeepSeek Harness (dsh) Web plugin — Anime maid whale desktop pet with satiety system and real-time LLM interaction | ✅ active |
+| [dshpet-dshwe](resources/dshpet-dshwe.md) | ⭐7 | DeepSeek Harness (DSH) 桌面宠物插件：基于 dsh-pet 快照的 DSHWE 联动改编版｜常规维护 | ✅ active |
 | [maodie-pet](resources/maodie-pet.md) | ⭐7 | 橘猫桌宠「耄耋」：30 个透明动作 + 抠像工具链 + DSH 插件清单 / Maodie cat desktop pet: 30 VP9-alpha animations, keying & import tools, DSH plugin list | ✅ active |
 | [picoaide-harness](resources/picoaide-harness.md) | ⭐7 | PicoAide Harness：企业级 DeepSeek Harness 一体化平台。桌面客户端 + 本地智能体引擎 + 管理后台，支持私有化部署。 | ✅ active |
 | [seek-soul-in-darkness](resources/seek-soul-in-darkness.md) | ⭐7 | Seek Soul in Darkness (SSiD) — DSH-based desktop AI: finding the soul of silicon life in darkness · 暗夜寻魂（思灵）：基于 DSH 的桌面 AI，寻找硅基生命的灵魂 | ✅ active |
@@ -448,6 +460,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [AgentCat](resources/agentcat.md) | ⭐3 | A lightweight desktop companion that brings AI agent activity to life through animated pets and real-time status updates / 一款轻量的桌面伴侣，用动画宠物实时呈现 AI Agent 的工作状态 | ✅ active |
 | [agents-plugins](resources/agents-plugins.md) | ⭐3 | Pi extension: desktop notification + chime when a reply finishes, with configurable duration threshold | ✅ active |
 | [Cortex](resources/cortex.md) | ⭐3 | local-first pentest intelligence hub. One SQLite memory shared by a pure stdio MCP server for agents, a ctx CLI and a desktop dashboard for humans. | ✅ active |
+| [deepseek-companion-wallpaper](resources/deepseek-companion-wallpaper.md) | ⭐3 | Turn your desktop into an interactive DeepSeek whale companion wallpaper with WebGL animations, touch reactions, audio-reactive playback, and readable source. | ✅ active |
 | [deepseek-girl-harness](resources/deepseek-girl-harness.md) | ⭐3 | DeepSeek 娘互动挂件：任务表情、铁盆白饭、盆帽与时间问候。 Interactive companion for DeepSeek Harness Desktop. | ✅ active |
 | [deepseek-harness-app](resources/deepseek-harness-app.md) | ⭐3 | DeepSeek Harness Desktop — A native desktop app for DeepSeek Harness (dsh). Open the app and start using the agent harness immediately — no terminal, no browser, no setup | ✅ active |
 | [deepseek-harness-as-desktop](resources/deepseek-harness-as-desktop.md) | ⭐3 | Turn DeepSeek Harness into a Codex-style desktop app: native WebView2 shell, system tray, auto-start, Windows toasts, and a Desktop settings tab with a one-of-N skin center. | ✅ active |
@@ -507,6 +520,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-launcher-lifetime](resources/dsh-launcher-lifetime.md) | ⭐3 | DeepSeek Harness (dsh) plugin: control the dsh service lifetime (always-on / tray / follow-window) for the dsh-launcher shell | ✅ active |
 | [dsh-linux-desktop](resources/dsh-linux-desktop.md) | ⭐3 | 非官方 DeepSeek Harness Linux 桌面适配：复用固定官方 Electron、内核与 WebUI 源码，构建 x86_64 deb/rpm，支持系统托盘、应用市场及 GitHub Actions 签名的独立内核／桌面更新。 | ✅ active |
 | [dsh-minecraft-theme](resources/dsh-minecraft-theme-1.md) | ⭐3 | Minecraft Launcher 风格的 DeepSeek Harness WebUI 皮肤插件 | ✅ active |
+| [dsh-mobile-agent](resources/dsh-mobile-agent.md) | ⭐3 | Use your phone as a secure remote for DSH Desktop — bind with a password, reuse the same web UI, streaming replies & tool approvals on mobile. 手机浏览器安全接入 DSH Desktop：密码绑定、复用现有 Web UI、流式回显、工具审批。MIT | ✅ active |
 | [dsh-mobile-ui](resources/dsh-mobile-ui-1.md) | ⭐3 | DSH Web GUI 手机端 UI 适配插件：窄屏下全屏聊天布局（抽屉化侧栏/面板 + 顶部操作条 + 返回键退栈），桌面宽度零影响 | ✅ active |
 | [dsh-monitor](resources/dsh-monitor-1.md) | ⭐3 | Windows 桌面悬浮窗，实时显示 DeepSeek 官方用量（余额/今日消费/模型 Tokens/请求数）+  本地缓存命中统计 | ✅ active |
 | [dsh-netease-lyrics](resources/dsh-netease-lyrics.md) | ⭐3 | DeepSeek Harness 插件：取网易云桌面歌词，渲染成聊天背后的动态歌词层（十种随机效果 / 原文·译文配对 / 四种显示模式） | ✅ active |
@@ -665,6 +679,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-hindsight-local-optimize](resources/dsh-hindsight-local-optimize.md) | ⭐2 | DSH desktop optimization plugin for hindsight-coding-agents: auto-start, auto-stop-on-exit, hide console window, install to other drives. | ✅ active |
 | [dsh-hold-on](resources/dsh-hold-on.md) | ⭐2 | A DeepSeek Harness plugin that turns the composer's send and stop actions into hold to confirm gestures, so a stray Enter keypress or an accidental click on the send button no longer sends a half-written prompt, and stopping a running turn is just as deliberate. | ✅ active |
 | [dsh-hub-desktop](resources/dsh-hub-desktop.md) | ⭐2 | DSH 多实例管理工具 | ✅ active |
+| [dsh-hyprland](resources/dsh-hyprland.md) | ⭐2 | 30 tools to drive a Hyprland desktop from DeepSeek Harness: read screen text and element ids, click by identity, inject real input, record the screen, switch audio devices, drive Firefox pages, and read the whole Firefox profile (open tabs, history, bookmarks, cookies). Linux only. | ✅ active |
 | [dsh-kimi-assemble](resources/dsh-kimi-assemble.md) | ⭐2 | Native DSH tools for the Kimi browser extension (your real, signed-in Chrome) and KimiCU Windows desktop control. 17 tools, verified actions, diff reads, zero dependencies. | ✅ active |
 | [dsh-kun-like-pet](resources/dsh-kun-like-pet-2.md) | ⭐2 | Kun Like desktop pet static bundle plugin for DeepSeek Harness | ✅ active |
 | [dsh-launcher](resources/dsh-launcher-8.md) | ⭐2 | DeepSeek Harness 一键启动器 | Windows 便携免安装版 - One-click portable launcher for DeepSeek Harness (no Node.js, no pnpm, no CLI) | ✅ active |
@@ -687,6 +702,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-nailong-desktop-pet](resources/dsh-nailong-desktop-pet.md) | ⭐2 | Nailong (奶龙) desktop-pet plugin for DeepSeek Harness | ✅ active |
 | [dsh-native-code-workbench](resources/dsh-native-code-workbench.md) | ⭐2 | DeepSeek Harness 桌面端的原生 AI 代码工作台插件，提供文件树、Monaco 编辑器、Tab AI 补全和对话代码引用。 | ✅ active |
 | [dsh-no-cmd-launcher](resources/dsh-no-cmd-launcher.md) | ⭐2 | DSH background launcher: double-click icon to run dsh web without any cmd window, plus desktop start/stop shortcuts (npm/CLI installs, no DSH Desktop dependency) | ✅ active |
+| [dsh-notification-focus](resources/dsh-notification-focus.md) | ⭐2 | Focus-aware native Windows toast notifications for DSH Desktop (four alert types, quiet hours, idle reminder, local history, opt-in in-toast actions). | ✅ active |
 | [dsh-notify-desktop](resources/dsh-notify-desktop.md) | ⭐2 | Windows toast notifications and per-situation sounds for the DSH desktop app | ✅ active |
 | [dsh-notify-plugins](resources/dsh-notify-plugins.md) | ⭐2 | DeepSeek Harness desktop notification plugins: browser + native Windows toasts on task finish/error, blocking waits (approval/question/plan-review), and background job settlement | ✅ active |
 | [dsh-oi-workbench](resources/dsh-oi-workbench.md) | ⭐2 | OI 出题工作台：知识点锁定、数据构造、本地评测，打包 Hydro/HOJ 原生题目包，发布/管理 Hydro 与 HOJ OJ。Opt-in skill-first plugin for DeepSeek Harness. | ✅ active |
@@ -718,7 +734,9 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-png-pet](resources/dsh-png-pet.md) | ⭐2 | A Windows desktop pet companion for DeepSeek Harness (DSH PNG pet). | ✅ active |
 | [dsh-portable-launcher](resources/dsh-portable-launcher.md) | ⭐2 | One-click portable launcher for DeepSeek Harness (dsh) Web UI on Windows. Auto-installs Node.js and dsh with China mirror fallback, 3-stage progress with retries and resume, zero-download fast path when ready. No admin needed. | ✅ active |
 | [dsh-preset-bridge](resources/dsh-preset-bridge.md) | ⭐2 | DSH预设桥插件，解决“风神插件”“梁神模式”等在更新桌面版后预设不生效的问题，欢迎使用 | ✅ active |
+| [dsh-qoder-bots](resources/dsh-qoder-bots.md) | ⭐2 | DeepSeek Harness plugin for running persistent cloud bots and teams on Qoder Cloud Agents, with cloud desktops, long-term memory, live browser takeover, and 24/7 routines. | ✅ active |
 | [dsh-quick-restart](resources/dsh-quick-restart-1.md) | ⭐2 | One-click Quick Restart for DSH Desktop: quits and relaunches the app from the account menu. | ✅ active |
+| [dsh-quick-screenshot](resources/dsh-quick-screenshot.md) | ⭐2 | DeepSeek Harness (DSH) 桌面端截图提问：框选屏幕任意区域，图片直接落进当前会话输入框，全程内存完成不产生本地文件。 | ✅ active |
 | [dsh-quote-ask](resources/dsh-quote-ask.md) | ⭐2 | Quote it, ask it — in your main chat or a clean side chat. For DeepSeek Harness Desktop. | ✅ active |
 | [dsh-qwenwork-connector](resources/dsh-qwenwork-connector.md) | ⭐2 | QwenWork (千问办公) models for DeepSeek Harness: built-in device-code sign-in, direct upstream, no desktop client or gateway needed. | ✅ active |
 | [dsh-reply-forge-v3](resources/dsh-reply-forge-v3.md) | ⭐2 | DSH 桌面端（DeepSeek Harness）插件：编辑会话里的助手回复与思维链，让模型采信改后的内容——在线写入立即生效，也支持重启生效的落盘改写和不对会话造成影响刷新即恢复的仅渲染。 | ✅ active |
@@ -790,6 +808,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [apple-display](resources/apple-display.md) | ⭐1 | Control Apple Studio Display / Pro Display XDR brightness from DeepSeek Harness on Windows | ✅ active |
 | [ashareapi-dsh-plugin](resources/ashareapi-dsh-plugin.md) | ⭐1 | A股数据 API 官方 DeepSeek Harness 插件 —— 桌面端 / Web UI 输个包名即装，31 个 A股工具（行情 / K线 / 分时 / 财务 / 资金 / 龙虎榜 / 板块 / 选股 / 量化回测），免费工具无需 Key｜Official DeepSeek Harness plugin for the A-Share Data API — install by name; 31 A-share tools (quotes, K-lines, financials, money flow, sectors, quant backtests), free tools need no key | ✅ active |
 | [beellix-dsh-ui](resources/beellix-dsh-ui.md) | ⭐1 | Searchable DSH NEXT settings for Windows: wallpaper and frosted panels, custom desktop pets, startup animations, model connections, and workspace-linked archives. | ✅ active |
+| [blackvault-commander-mcp](resources/blackvault-commander-mcp.md) | ⭐1 | BlackVault Commander: OAuth-protected remote MCP for authorized Windows GUI screenshots, desktop control, files and device diagnostics. Gemini CLI, Cursor, Zed and AI agents. | ✅ active |
 | [blue-fish-station](resources/blue-fish-station.md) | ⭐1 | 蓝色大肥鱼工作站 —— DSH 单独应用 + 美化：桌面 EXE（WebView2 外壳，一键启动）+ Web UI 覆盖层（品牌标/思考文案/背景毛玻璃/推理强度滑块），不改 DSH 源码 | ✅ active |
 | [body-of-fish](resources/body-of-fish.md) | ⭐1 | 本鱼陪伴 · 身体：一只住在 Windows 桌面上的蓝色大肥鱼（Electron 独立小窗，可接 DeepSeek Harness） | ✅ active |
 | [browser-bridge](resources/browser-bridge-1.md) | ⭐1 | Control your existing Microsoft Edge browser from DeepSeek Harness Desktop and Antigravity App. Native DSH plugin and MCP bridge. | ✅ active |
@@ -892,6 +911,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-bridge-browser](resources/dsh-bridge-browser.md) | ⭐1 | dsh browser bridge plugin: let the model operate your own Chrome tabs while keeping your logins. Repack of @yuxianglin/dsh-bridge-browser, adapted for DSH Desktop 0.2.x. | ✅ active |
 | [dsh-browser-automation](resources/dsh-browser-automation.md) | ⭐1 | 基于playwright-cli的dsh桌面端侧边栏浏览器自动化操作插件 | ✅ active |
 | [dsh-buddy](resources/dsh-buddy.md) | ⭐1 | 你的 OPC 专业团队。DeepSeek Harness 桌面版插件：像素办公室里看每位队友在做什么；谁能自己开工、一天最多自己花多少由你定；交代一句，负责人安排分工。 | ✅ active |
+| [dsh-cache-cleaner](resources/dsh-cache-cleaner.md) | ⭐1 | A DeepSeek Harness plugin that reclaims the rebuildable caches of DSH itself, the desktop client and installed plugins. | ✅ active |
 | [dsh-captain-call](resources/dsh-captain-call.md) | ⭐1 | Captain Call - WeChat-style voice calls with your AgentTeams agents in DeepSeek Harness: GINKA desktop assistant, Kokoro open-source Chinese TTS, contact book with per-member voice picker. | 队长来电：与 Agent 队员的微信式语音通话插件 | ✅ active |
 | [dsh-catpaw](resources/dsh-catpaw.md) | ⭐1 | CatPaw (妙手) model bridge for DeepSeek Harness: 12 real models, per-model reasoning effort, harness-executed tool calling, and QR login without the desktop app. | ✅ active |
 | [dsh-chameleon](resources/dsh-chameleon.md) | ⭐1 | 自修改桌面工作台 —— DeepSeek Harness (DSH) 的独立桌面客户端：完整 dsh web 功能 + 编辑模式（agent 边对话边改工作台，免重启热更新）。 | ✅ active |
@@ -906,6 +926,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-chubby-whale](resources/dsh-chubby-whale.md) | ⭐1 | DSH 网页版桌面宠物「肥鲸」——蓝发鲸鱼娘：语音对话、念诗说书、饭点提醒 | ✅ active |
 | [dsh-circuit2vst](resources/dsh-circuit2vst.md) | ⭐1 | 把自绘电路变成多平台 VST3/AU/CLAP 插件：DeepSeek Harness 插件，内含 rustomp 电路/面板设计器、代码生成与平台打包编排。 | ✅ active |
 | [dsh-claude-desktop](resources/dsh-claude-desktop.md) | ⭐1 | DSH plugin: hand tasks to the Claude desktop app over claude:// deep links (and be honest about what it cannot do) | ✅ active |
+| [dsh-claude-harness](resources/dsh-claude-harness.md) | ⭐1 | Claude branding for the DeepSeek Harness desktop app in one plugin: the Claude Code style UI, the Claude app icon, and the macOS bundle name "Claude Harness". | ✅ active |
 | [dsh-claude-quote](resources/dsh-claude-quote.md) | ⭐1 | Claude Code Desktop 风格的 DeepSeek Harness 选区引用插件：针对选中段落回复、侧边对话、输入框引用卡片。 | ✅ active |
 | [dsh-clean-desktop-shell-pro](resources/dsh-clean-desktop-shell-pro.md) | ⭐1 | Enhanced fork of dsh-clean-desktop-shell: auto-start backend, no browser tab, ask-before-quit on exit, parallel cold start. | ✅ active |
 | [dsh-client-fix](resources/dsh-client-fix.md) | ⭐1 | DSH Desktop 客户端修复插件: 修复 pnpm shim 编码 + fs.watch 自动同步 web 向 desktop 对齐 + 预加 minimumReleaseAgeExclude。使用 DeepSeek-V4-Flash 制作。 | ✅ active |
@@ -938,6 +959,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-connect-teleagent](resources/dsh-connect-teleagent.md) | ⭐1 | 把本机登录的 TeleAgent（天翼 AI 星辰超级智能体桌面端）模型接入 DeepSeek Harness 的插件：OpenAI 兼容 shim、真流式、多轮、图片、工具调用、思维链、积分。 | ✅ active |
 | [dsh-console](resources/dsh-console.md) | ⭐1 | DeepSeek Harness (DSH) 桌面客户端 — 插件化桌面界面，含托盘、GUI 管理器（MCP/技能/偏好）与 Codex 式"已安排"面板，Tauri v2 构建 | ✅ active |
 | [DSH-Content-Hub](resources/dsh-content-hub.md) | ⭐1 | 一份内容，多个平台，事实不漂移。把长文/访谈/报告拆成六类可复用内容原子（观点、证据、故事、步骤、引语、问题），按文章/短视频的媒介语法重新编排，并打包检查跨稿事实一致性。DSH 插件。One source, many formats, zero fact drift. Atomize long-form content into six reusable units (claim, evidence, story, step, quote, question), adapt them to article and short-video templates, and audit cross-draft consistency. A DSH plugin. | ✅ active |
+| [dsh-conversation-cost](resources/dsh-conversation-cost-1.md) | ⭐1 | Automatic model pricing and per-answer / conversation cost estimates for DeepSeek Harness Desktop. | ✅ active |
 | [dsh-cookie-doctor](resources/dsh-cookie-doctor.md) | ⭐1 | DSH 桌面版「Web authentication failed」崩溃治理插件：清理堆积的 dsh-auth-* cookie 并阻止复发 | ✅ active |
 | [dsh-cookie-guard](resources/dsh-cookie-guard-2.md) | ⭐1 | 修复 DeepSeek Harness 桌面端（Windows）每次启动都会新增一条 dsh-auth-* 登录 Cookie、从不清理，攒到约 70 条后 Cookie 请求头超过 16KB 被回 431（Web authentication failed）打不开的问题。插件在 DSH 启动时挂一个后台清理器，DSH 退出即清掉上一轮及更早的 Cookie；只删 dsh-auth-*，其他 Cookie 不动。 | ✅ active |
 | [dsh-cookie-guard](resources/dsh-cookie-guard-4.md) | ⭐1 | DeepSeek Harness 桌面版（Windows）插件：定时清理堆积的 dsh-auth cookie，避免请求头超 16 KB 触发 431「Web 认证失败」｜ DSH desktop (Windows) plugin that cleans stale dsh-auth cookies to prevent 431 Web auth failures. | ✅ active |
@@ -945,6 +967,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-coopanion](resources/dsh-coopanion.md) | ⭐1 | Animated desktop companion, task notifications, and session chat for DeepSeek Harness. | ✅ active |
 | [dsh-copy-fix](resources/dsh-copy-fix.md) | ⭐1 | Fix DSH Desktop copy buttons by bridging clipboard writes to the Electron main process. | ✅ active |
 | [dsh-cua-driver](resources/dsh-cua-driver.md) | ⭐1 | A self-contained DeepSeek Harness (DSH) profile plugin that adds background Windows desktop and browser control to DSH, powered by the cua-driver MCP server (trycua/cua, v0.46.1, MIT). | ✅ active |
+| [dsh-cuawright](resources/dsh-cuawright.md) | ⭐1 | 把 CUAWright（原 Webwright）的网页/桌面自动化能力做成 DeepSeek Harness（DSH）插件，并且把网页侧的产物从 Python 脚本改成 Robot Framework 套件——直接落在现有的「通用自动化项目框架 v6.0」里，复用它的能力入口、网页端PW 关键字、环境变量与 robocop 门禁。 | ✅ active |
 | [dsh-custom-skin](resources/dsh-custom-skin-1.md) | ⭐1 | Theme, fonts settings for DSH web and desktop. | ✅ active |
 | [dsh-custom-ui-theme](resources/dsh-custom-ui-theme.md) | ⭐1 | DeepSeek Harness Desktop region-based UI theme customizer (background/border/text styles, element picker, highest-priority overrides) | ✅ active |
 | [dsh-cyberpunk-boot](resources/dsh-cyberpunk-boot.md) | ⭐1 | Cyberpunk 2077-style boot animation for the DeepSeek Harness desktop client: full-window stencil boot screen, glitch-out, and a synthesized Night City radio bed. | ✅ active |
@@ -956,6 +979,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-deepseek-web](resources/dsh-deepseek-web-3.md) | ⭐1 | 网页版 AI 一键入口：在右侧边栏浏览器 tab 里打开 DeepSeek / Kimi / 豆包 / 腾讯元宝 / 通义千问 / 智谱清言的免费网页版（走 Electron webview，不受 CSP frame-ancestors 限制）。站点列表在 lib/client.js 的 SITES 常量里，可自由增删。 | ✅ active |
 | [dsh-delete-session](resources/dsh-delete-session-3.md) | ⭐1 | Permanent conversation deletion for DeepSeek Harness Desktop 0.2.2-rc.1. Native confirmation, subagent cleanup, recovery and uninstall. | ✅ active |
 | [dsh-desk](resources/dsh-desk-1.md) | ⭐1 | 🐾 DSH 的桌面端状态监听与桌宠交互工具，为你的DSH提供5000+桌宠选择。DeepSeek Harness desktop companion for live workflow events, usage insights, and a 5,000+ pet ecosystem. | ✅ active |
+| [dsh-deskpilot](resources/dsh-deskpilot.md) | ⭐1 | Desktop control for DeepSeek Harness: read the Windows UI tree, click controls, type Chinese where paste is blocked | ✅ active |
 | [dsh-desktop](resources/dsh-desktop-app.md) | ⭐1 | Desktop client for DeepSeek Harness: AI screensaver, phone PWA remote control (LAN pairing), QQ/Telegram bot channels with approval/question buttons, mode prompts (assistant/friend), wallpapers and more. | ✅ active |
 | [dsh-desktop](resources/dsh-desktop-32.md) | ⭐1 | DeepSeek Harness 的桌面客户端，自动检测本机运行环境，启动并连接 dsh Web UI | ✅ active |
 | [dsh-desktop](resources/dsh-desktop-33.md) | ⭐1 | DeepSeek Harness (dsh) 的 Windows 桌面管理壳：托盘常驻、Skills/MCP 管理面板、自定义皮肤、自动更新，小白友好的一键安装引导 | ✅ active |
@@ -1021,6 +1045,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-desktop-pet](resources/dsh-desktop-pet-6.md) | ⭐1 | Interactive Shin-chan desktop pet plugin for the DeepSeek Harness Web GUI. | ✅ active |
 | [dsh-desktop-pet](resources/dsh-desktop-pet-7.md) | ⭐1 | 桌面 Live2D 桌宠插件 for DSH：常驻置顶、鼠标穿透、不抢焦点、多显示器、开机自启、自带模型导入。不含任何模型文件。 | ✅ active |
 | [dsh-desktop-pet](resources/dsh-desktop-pet-8.md) | ⭐1 | A whale or pixel-crab pet for DeepSeek Harness that reacts to your sessions. | ✅ active |
+| [dsh-desktop-pet-naiwa](resources/dsh-desktop-pet-naiwa.md) | ⭐1 | 桌宠-奶娃小时候 - A Windows desktop companion for DeepSeek Harness | ✅ active |
 | [dsh-desktop-plugin](resources/dsh-desktop-plugin-1.md) | ⭐1 | 专为 DeepSeek Harness 打造的高颜值沉浸式桌面端与 Web 增强插件 (Liquid Glass UI, 壁纸, 灵动球, 标签, 费用统计, 会话安全) | ✅ active |
 | [dsh-desktop-responsive](resources/dsh-desktop-responsive.md) | ⭐1 | A phone-width layout for the DSH Desktop and the DeepSeek Harness web UI | ✅ active |
 | [dsh-desktop-restart](resources/dsh-desktop-restart.md) | ⭐1 | DeepSeek Harness 桌面版重启插件：会话标题栏按钮 / 斜杠命令 / 设置页入口，经分离的 helper 重启整个 Electron 应用 | ✅ active |
@@ -1054,6 +1079,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-emotion-ball](resources/dsh-emotion-ball.md) | ⭐1 | 给 DeepSeek Harness 的桌面情绪小球：44×44 置顶挂件，跟随 agent 工作状态换表情 | ✅ active |
 | [dsh-enter-guard](resources/dsh-enter-guard.md) | ⭐1 | Double-Enter send guard for DeepSeek Harness: the first Enter only arms the composer, the second one sends, any other key cancels. Stops half-written drafts from being sent by a stray Enter. | ✅ active |
 | [dsh-erii-pet](resources/dsh-erii-pet.md) | ⭐1 | 上杉绘梨衣桌宠 for DeepSeek Harness：页内与 Windows 桌面双形态、逐帧动画、本机 Edge TTS 语音。 | ✅ active |
+| [dsh-evolution](resources/dsh-evolution-2.md) | ⭐1 | DSH 进化 (dsh-evolution) — closed-loop skill self-evolution for DeepSeek Harness: post-turn review, 4-gate safety, SHA-256 ledger rollback, Tidy review, desktop + mobile PWA. 中英文文档 / bilingual docs. | ✅ active |
 | [dsh-exec](resources/dsh-exec.md) | ⭐1 | 在终端 / 脚本 / CI 里一行调用 DeepSeek Harness，会话实时出现在桌面端侧边栏｜Run DeepSeek Harness from a shell, a script or CI — one line in, the final answer out, and the session lives in the desktop sidebar. | ✅ active |
 | [dsh-ExitOnClose](resources/dsh-exitonclose.md) | ⭐1 | DeepSeek Harness Desktop plugin:click × let window closes, every DSH process is gone | ✅ active |
 | [dsh-external-agents](resources/dsh-external-agents-1.md) | ⭐1 | Plug-in external CLI Agent runtimes (Codex, Antigravity, Claude Code, TRAE CLI) for DeepSeek Harness (Desktop & Web) | ✅ active |
@@ -1066,6 +1092,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-file-launcher](resources/dsh-file-launcher.md) | ⭐1 | A right-sidebar file launcher for DeepSeek Harness: live file inventory, previews, missing-file markers, pins, archive, and a theme-only settings page. | ✅ active |
 | [dsh-find-bar](resources/dsh-find-bar.md) | ⭐1 | DSH web plugin: a Cmd/Ctrl+F find bar (like the browser's built-in find) for the desktop Electron shell, which has none | ✅ active |
 | [dsh-float](resources/dsh-float.md) | ⭐1 | Floating minimal-mode DeepSeek Harness (dsh) plugin: a transparent terminal TUI over dsh web in a borderless Electron window. | ✅ active |
+| [dsh-floating-board](resources/dsh-floating-board.md) | ⭐1 | DSH 全域桌面悬浮看板：总览、实时对话、工作台、任务与插件 | ✅ active |
 | [dsh-fnos](resources/dsh-fnos.md) | ⭐1 | 飞牛 fnOS 的 DSH 插件：远程授权登录、文件/文件夹 @引用选择器、目录树后台缓存 | ✅ active |
 | [dsh-focal](resources/dsh-focal.md) | ⭐1 | Privacy-first task memory and adaptive local desktop observation for DeepSeek Harness | ✅ active |
 | [dsh-focus-supervisor](resources/dsh-focus-supervisor.md) | ⭐1 | 大肥鱼监工：DSH 任务监督、桌面证据、提醒与窗口干预；Windows / GNOME Wayland。 | ✅ active |
@@ -1084,9 +1111,11 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-gta6](resources/dsh-gta6.md) | ⭐1 | 给 DeepSeek Harness 的 GTA VI / Vice City 主题插件：通缉星级跟随 Agent 状态，右栏真实会话仪表盘，Jason & Lucia 桌面宠物。 | ✅ active |
 | [dsh-gui](resources/dsh-gui-3.md) | ⭐1 | Tauri GUI with integrated DeepSeek Harness, and some plugin bundle | ✅ active |
 | [dsh-gui](resources/dsh-gui-4.md) | ⭐1 | Native desktop web-shell for DeepSeek Harness (dsh) — installable as a dsh profile bundle | ✅ active |
+| [dsh-gui-forkgo](resources/dsh-gui-forkgo.md) | ⭐1 | DSH 的图形层 —— 让 AI 直接操控整台 Windows 机器：看屏幕、点击、输入、快捷键、窗口与进程、文件、注册表、命令、剪贴板、虚拟桌面、独立子会话。8 个工具 + 一份教 AI 按顺序用它们的技能 · Windows only · 作者赢容 | ✅ active |
 | [DSH-GUI-Virtual-Desktop-and-Window-Control](resources/dsh-gui-virtual-desktop-and-window-control.md) | ⭐1 | GUI（虚拟桌面与窗口控制）：Windows 截图、键鼠、窗口与虚拟桌面自动化。 | ✅ active |
 | [dsh-guikit](resources/dsh-guikit.md) | ⭐1 | Windows desktop-control tools for DeepSeek Harness (DSH): screen layout, annotated screenshots, click / type / key / scroll, window management, and UI Automation structured queries. Zero dependencies, no resident service, no API key. | ✅ active |
 | [dsh-happy-reader](resources/dsh-happy-reader.md) | ⭐1 | Happy Reader（dsh-happy-reader）—— DeepSeek Harness 桌面端阅读增强插件：隐藏输入框 / 上边栏，调整字号和字体、调整内容宽度、行间距等，一键全屏；还可选中内容与公式，直接复制为 Markdown。已上架 npm，官方插件页输入 dsh-happy-reader 即可安装。 | ✅ active |
+| [dsh-hardening-kit](resources/dsh-hardening-kit.md) | ⭐1 | Hardening plugin and launcher for DeepSeek Harness (DSH): credential-store refusal, web_fetch approval, telemetry stripping, secret redaction, optional OS sandbox | ✅ active |
 | [dsh-harmony-mobile](resources/dsh-harmony-mobile.md) | ⭐1 | HarmonyOS native AI chat and DSH companion with a lightweight desktop bridge | ✅ active |
 | [dsh-helloai-bak](resources/dsh-helloai-bak.md) | ⭐1 | DeepSeek Harness 备份与恢复：把设置、凭据、技能、预设和本地插件一起打包，换电脑可还原回原目录 | ✅ active |
 | [dsh-hero-theme](resources/dsh-hero-theme.md) | ⭐1 | HeroUI v3 theme builder for DeepSeek Harness Web and Desktop — live accent, base, font, radius and appearance controls. | ✅ active |
@@ -1123,6 +1152,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-md-plus](resources/dsh-md-plus.md) | ⭐1 | Markdown display enhancements for DeepSeek Harness Web/Desktop: code block cards, Mermaid diagrams with a fullscreen viewer and SVG/PNG export, sticky table headers with CSV/Markdown copy, fold for long content, and a settings panel. | ✅ active |
 | [dsh-media-workbench](resources/dsh-media-workbench.md) | ⭐1 | DSH Desktop 内容运营工作台：选题、达人、排期与数据分析 | ✅ active |
 | [dsh-memory](resources/dsh-memory-35.md) | ⭐1 | 专为 DeepSeek Desktop (DSH) 打造的轻量级、自进化长期记忆引擎。零网络纯本地极速快环 (p95 < 1ms) + 严格风控离线自愈慢环。 | ✅ active |
+| [dsh-memory-watchdog](resources/dsh-memory-watchdog.md) | ⭐1 | Windows commit-memory watchdog for DSH Desktop: commit attribution, configurable thresholds, a fail-closed restart gate, read-only pagefile advice, a 7-day crash timeline, and opt-in automatic restart / crash-resume. | ✅ active |
 | [dsh-message-edit](resources/dsh-message-edit-2.md) | ⭐1 | dsh-message-edit 是为 DeepSeek Harness (DSH) Web 控制台及桌面端打造的增强插件。 | ✅ active |
 | [dsh-migrate](resources/dsh-migrate-1.md) | ⭐1 | 让大肥鱼自己制作的记忆迁移插件，基于dsh-memory-sync进行修改，主要是做了一键打包导出的功能。 | ✅ active |
 | [dsh-minecraft-pet](resources/dsh-minecraft-pet.md) | ⭐1 | DeepSeek Harness（DSH）网页界面的桌面宠物——Steve、Creeper 和 Ultraman 会根据代理的工作状态做出反应。A desktop pet for the DeepSeek Harness (DSH) Web GUI — Steve, Creeper and Ultraman react to the agent's working status. | ✅ active |
@@ -1137,10 +1167,12 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-mode-switch](resources/dsh-mode-switch.md) | ⭐1 | A community plugin for DeepSeek Harness Desktop: switch between Harness and official DeepSeek Chat, with optional persistent login on Windows. | ✅ active |
 | [dsh-model-check](resources/dsh-model-check.md) | ⭐1 | DeepSeek Harness 模型检测插件 · 桌面 / Web 通用 · v0.1.0 | ✅ active |
 | [dsh-model-navigator](resources/dsh-model-navigator.md) | ⭐1 | DeepSeek Harness Desktop model picker with global search, favorites, recent selections, family navigation and reasoning effort. | ✅ active |
+| [dsh-modelscope-pts](resources/dsh-modelscope-pts.md) | ⭐1 | DSH Desktop plugin: show ModelScope account magicubes (points) balance in the model selector and plugin page | ✅ active |
 | [dsh-module-center](resources/dsh-module-center.md) | ⭐1 | 🧩 DSH 模块中心:开放框架插件——右侧模块化桌面,宫格排布任意模块,自定义尺寸 1x1~2x6,单击改尺寸/长按拖拽换位,开放模块协议(插件注册即显示),内置 2 个演示模块 | ✅ active |
 | [dsh-moss-draw](resources/dsh-moss-draw.md) | ⭐1 | DSH Desktop「AI 画画」工作台插件：7 个 art_* 工具、右侧栏工作台、多 LoRA 叠加，后端走自建 ComfyUI | ✅ active |
 | [dsh-multi-folder-workspace](resources/dsh-multi-folder-workspace.md) | ⭐1 | Multi-folder workspaces for DeepSeek Harness: one workspace spanning several folders, with sessions able to read and write every member. Core patch set + plugin + a one-command npx launcher. | ✅ active |
 | [dsh-native](resources/dsh-native.md) | ⭐1 | Native desktop and iOS shell for trusted HTTPS web apps, with saved servers and first-class DeepSeek Harness support. | ✅ active |
+| [dsh-native-uia](resources/dsh-native-uia.md) | ⭐1 | 御屏 · DSH 桌面操控插件：以 Windows UI Automation 控件树为主通道，纯文本模型即可操控桌面，后台投递动作、批量执行、逐步校验与配方回放 | ✅ active |
 | [dsh-nba-pets](resources/dsh-nba-pets.md) | ⭐1 | 🏀 为 DeepSeek Harness 打造的篮球桌面宠物插件：自由切换 Curry 30、King 23，支持投篮待机动画、AI 任务状态提醒、拖拽与位置记忆，让每一次 AI 编程都像置身比赛现场！ | ✅ active |
 | [dsh-net-proxy](resources/dsh-net-proxy-1.md) | ⭐1 | Self-contained outbound proxy for the DeepSeek Harness desktop app: bundled mihomo core, Clash subscription import, its own latency ranking and automatic failover. No third-party proxy client, no system proxy. | ✅ active |
 | [dsh-new-chat](resources/dsh-new-chat.md) | ⭐1 | Unofficial DeepSeek web chat panel for DeepSeek Harness Desktop, with cross-restart login persistence through a version-locked desktop patch. | ✅ active |
@@ -1149,6 +1181,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-ng](resources/dsh-ng.md) | ⭐1 | 围绕 DeepSeek Harness（DSH） 构建的单一代码仓库，仅限于周边生态 DIY ，如桌面客户端、插件及其他，不 改动DSH源码。A mono-repo for DeepSeek Harness (DSH) peripheral DIY ecosystem (desktop clients, plugins, etc.), with no modifications to DSH core source code. | ✅ active |
 | [dsh-notes](resources/dsh-notes.md) | ⭐1 | DSH Desktop 随手记：flomo 风格随手记录，邮箱文件夹跨设备同步。 | ✅ active |
 | [dsh-notice-card](resources/dsh-notice-card.md) | ⭐1 | Windows 桌面端专用的 DeepSeek Harness 通知卡：任务跑完、等你审批、等你回答时在屏幕角落弹出。跟随系统主题与 DPI，落在鼠标那块屏幕，文字用 GDI ClearType 绘制，不抢焦点。没有网页端那一半，不提供浏览器通知、页面浮层或标签页标题标记。Windows desktop only, no web build: a native notice card that never takes focus. | ✅ active |
+| [dsh-notifications](resources/dsh-notifications-1.md) | ⭐1 | 离开 DSH 窗口后的会话提醒：任务完成、意外中止、需要回答或等待审批时，用声音和桌面弹窗提醒你。 | ✅ active |
 | [dsh-notify](resources/dsh-notify-2.md) | ⭐1 | System-level desktop notifications for DeepSeek Harness: turn-completion / workflow-end banners and a modal approval alert (macOS osascript, Linux notify-send) | ✅ active |
 | [dsh-notify](resources/dsh-notify-3.md) | ⭐1 | DSH system notification plugin: desktop notifications when an agent finishes a task, errors, asks a question, or waits for approval (dsh 系统通知插件) | ✅ active |
 | [dsh-notify](resources/dsh-notify-4.md) | ⭐1 | DSH plugin: desktop toast + remote browser notifications when an agent finishes or errors | ✅ active |
@@ -1167,6 +1200,8 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-npie-reader](resources/dsh-npie-reader.md) | ⭐1 | DSH 桌面端阅读器：订阅 RSS/Atom 作者、读原文或中文版本、带着文章问 AI；本地与网盘电子书（PDF 原版式阅读，EPUB/MOBI/AZW3/TXT 重排阅读）、听书与导出 MP3、Markdown 日记。零第三方后端。 | ✅ active |
 | [dsh-OAuth](resources/dsh-oauth-2.md) | ⭐1 | DSH desktop plugin: log in to Grok and ChatGPT Codex with official OAuth | ✅ active |
 | [dsh-ofm-updater](resources/dsh-ofm-updater.md) | ⭐1 | 给 DSH Desktop 的 Our Free Model 插件做一键更新：双击即可，处理 PATH / 慢网络 / 完整性校验三个坑。 | ✅ active |
+| [dsh-openai-auth](resources/dsh-openai-auth.md) | ⭐1 | OpenAI / Codex ChatGPT subscription auth for DeepSeek Harness Desktop, with native account and quota UI. | ✅ active |
+| [dsh-opencode-go-auth](resources/dsh-opencode-go-auth.md) | ⭐1 | OpenCode Go / Go Plus subscription auth for DeepSeek Harness Desktop, with native account, usage and model-sync UI. | ✅ active |
 | [dsh-overlay_companion](resources/dsh-overlay-companion.md) | ⭐1 | 动态女仆桌面悬浮窗Floating desktop overlay for Deepseek Harness(dsh):  A floating, skinnable Waifu widget for Deepseek Harness. Features  auto-launch on boot, port auto registration, and a clickable waifu GIF that lets you monitor dsh's live status(tool calling,Approval,thinking,browsing etc) and launch dsh with a double click | ✅ active |
 | [dsh-pack-and-go](resources/dsh-pack-and-go.md) | ⭐1 | 打包就走。 把 DSH 的「对话 + 工作区」装进一个 .dshpack 文件，换台电脑（或换个平台）继续用。 | ✅ active |
 | [dsh-page-refresh](resources/dsh-page-refresh.md) | ⭐1 | Refresh button in the DeepSeek Harness conversation header (desktop-first, client-only, zero tokens) | ✅ active |
@@ -1188,6 +1223,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-pet-frieren](resources/dsh-pet-frieren.md) | ⭐1 | A chibi Frieren desktop pet for the DeepSeek Harness Web GUI: install with dsh plugin --profile web add github:dakeshui123/dsh-pet-frieren | ✅ active |
 | [dsh-pet-indesktop](resources/dsh-pet-indesktop-1.md) | ⭐1 | A desktop pet for the DSH web GUI: an inline-SVG whale that bobs, blinks and sways, can be dragged anywhere and remembers where it was. | ✅ active |
 | [dsh-pet-qqmusic](resources/dsh-pet-qqmusic.md) | ⭐1 | 鲸歌：让 dsh-pet 跟着 QQ 音乐 / 网易云音乐逐行显示歌词。QQ 音乐走 Windows SMTC，网易云读本地 cloudmusic.elog（无需 BetterNCM、支持 seek），延迟可调、翻译、桌面悬浮模式不切动画。 | ✅ active |
+| [dsh-pet-remielle](resources/dsh-pet-remielle-1.md) | ⭐1 | 蕾米埃尔桌宠：常驻 Windows 桌面的全帧透明桌宠，能在桌面上直接和 DSH 智能体对话、派活。绝区零同人 · 754 帧原画动画 · 图片/emoji · 四向自适应。A transparent desktop pet for DeepSeek Harness on Windows. | ✅ active |
 | [dsh-pet-restnow](resources/dsh-pet-restnow.md) | ⭐1 | 基于番茄工作法&马斯克时间块理论开发的DSH 桌面宠物&歇会儿 RestNow互动插件，增加DSH 桌面宠物番茄钟功能，强调休息但提高效率 | ✅ active |
 | [dsh-petpal](resources/dsh-petpal.md) | ⭐1 | PetPal: petdex.dev desktop pets for DeepSeek Harness | ✅ active |
 | [dsh-pets](resources/dsh-pets-1.md) | ⭐1 | Codex Pets–style desktop pet + live task panel plugin for DeepSeek Harness (DSH) Web UI | ✅ active |
@@ -1203,6 +1239,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-plugin-context](resources/dsh-plugin-context.md) | ⭐1 | Context visualization plugins for DeepSeek Harness Desktop | ✅ active |
 | [dsh-plugin-cyrene-live2d](resources/dsh-plugin-cyrene-live2d.md) | ⭐1 | A pink-white Cyrene (HSR) Live2D desktop pet for DeepSeek Harness: full-page theme, persona and worldbook injection, relationship memory, plus reminder and notes subplugins. Code MIT; character assets belong to miHoYo. | ✅ active |
 | [dsh-plugin-desktop](resources/dsh-plugin-desktop.md) | ⭐1 | deepseek harness desktop Tauri Rust DSH 桌面端 | ✅ active |
+| [dsh-plugin-desktop-control](resources/dsh-plugin-desktop-control.md) | ⭐1 | DeepSeek Harness 桌面操控插件：截图 + 系统 OCR + 鼠标键盘 + 窗口管理 + UI Automation，让智能体像人一样操作 Windows 桌面（Windows only, zero dependency） | ✅ active |
 | [dsh-plugin-desktop-notify](resources/dsh-plugin-desktop-notify.md) | ⭐1 | Codex-style macOS notifications + Dock unread badge for the DeepSeek Harness desktop app (click the banner to jump back to the session) | ✅ active |
 | [dsh-plugin-eva-unit01](resources/dsh-plugin-eva-unit01.md) | ⭐1 | EVA Unit-01 desktop pet for the DSH web GUI: draggable Unit-01 overlay, NERV sync-rate HUD driven by live session state, 32 actions, and a 50-kind Web Audio synthesizer with optional drop-in real audio. | ✅ active |
 | [dsh-plugin-garmin](resources/dsh-plugin-garmin.md) | ⭐1 | dsh-plugin-garmin 是专为佳明表盘开发的 DeepSeek Harness (dsh) 插件。用户只需在聊天窗口中通过自然语言对话，即可完成针对 Garmin Fenix 7 系列（260×260、64 色 MIP 显示屏）的表盘设计、矢量仿真预览、资源合规校验、Monkey C 源码生成以及最终 .prg 安装二进制的编译打包 | ✅ active |
@@ -1256,15 +1293,19 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-qwen-connect](resources/dsh-qwen-connect-1.md) | ⭐1 | DeepSeek Harness (DSH) 插件：零配置复用千问办公（QwenWorkCN）桌面 App 的登录态，把它注册为 DSH 模型 Provider，支持流式对话、工具调用、图片输入与实时积分读数，无需 API Key。A DSH plugin that reuses your QwenWorkCN desktop login as a model provider — streaming, tool calls, image input and live credits, no API key. | ✅ active |
 | [dsh-raccoon-connect](resources/dsh-raccoon-connect.md) | ⭐1 | 商汤小浣熊桌面 App 的模型接入 DeepSeek Harness（DSH）| 支持 DSH 0.2.x 内核的 fork。Bring SenseTime xiaohuanxiong desktop-app models into DeepSeek Harness, with DSH 0.2.x support. | ✅ active |
 | [dsh-re](resources/dsh-re.md) | ⭐1 | Adds a refresh button to the DeepSeek Harness desktop title bar next to the Edit menu; reloads the UI without restarting the app. | ✅ active |
+| [dsh-rea](resources/dsh-rea-9.md) | ⭐1 | REA (Reverse Engineer Anything) for DeepSeek Harness: rea MCP bridge with a supported-Node launcher, bundled REA skill, readiness self-check and update/compatibility check | ✅ active |
 | [dsh-ready](resources/dsh-ready.md) | ⭐1 | One-click desktop launcher for DeepSeek Harness: install, run, upgrade. DeepSeek Harness 一键桌面启动器：装好、启动、升级。 | ✅ active |
 | [dsh-real-fish-pet](resources/dsh-real-fish-pet.md) | ⭐1 | A 3D whale desktop pet for the dsh web UI: free swimming, attention animations and whale-call sounds on task events. | ✅ active |
 | [dsh-reasonix-desktop](resources/dsh-reasonix-desktop.md) | ⭐1 | Reasonix v1.38.2 前端的 Wails 外壳，桥接到 DSH 后端（127.0.0.1:3080）。 | ✅ active |
 | [dsh-rebooter](resources/dsh-rebooter.md) | ⭐1 | A lightweight plugin. The default web UI opens in its own window and does not need a browser. A desktop panel starts, stops, restarts, and updates DeepSeek Harness. Closing either window does not stop the service. | 轻量插件。默认打开的页面是独立窗口，不依赖浏览器。桌面面板用来开启、关闭、重启、更新。关掉窗口不会停掉服务。 | ✅ active |
+| [dsh-reed-pet](resources/dsh-reed-pet.md) | ⭐1 | 明日方舟小人桌宠（dsh-reed-pet）是一个运行在 DeepSeek Harness 里的桌面宠物插件：小人会站在对话输入框的上边框，自己走动、坐下、打盹，被戳时会回应，也能拖到框内任意位置；支持菜单配色、逐条台词单独配语音，以及按状态整套替换小人素材。插件同时接管余额显示，实时余额、峰谷时段、今日消耗、预算和每轮提示都在本地完成（余额相关功能参考DSH 小鲸鱼记账挂件（DeepSeek Balance Whale Widget）故有更好的余额显示功能请支持此插件，感谢B站@月匠老师授权） | ✅ active |
 | [DSH-Reflex](resources/dsh-reflex.md) | ⭐1 | ChatGPT-like right-click menu for links and file references in DeepSeek Harness (DSH) desktop messages. | ✅ active |
 | [dsh-refresh](resources/dsh-refresh.md) | ⭐1 | Restart, quit and hot-reload the DSH desktop app from two sidebar icons and a conversation-header button. | ✅ active |
 | [dsh-reloader](resources/dsh-reloader-1.md) | ⭐1 | DeepSeek Harness 桌面版插件：不关程序热重载插件与界面（类似 Ctrl+F5），或彻底结束程序并由独立重启器立即拉起。 | ✅ active |
 | [dsh-remielle-pet](resources/dsh-remielle-pet.md) | ⭐1 | 蕾米埃尔桌宠 · DSH（DeepSeek Harness）插件：跟随会话状态自动切换 GIF，支持 Web UI 与桌面版。 | ✅ active |
 | [dsh-remote](resources/dsh-remote-9.md) | ⭐1 | Operate DeepSeek Harness from your phone: self-hosted relay + desktop plugin tunnel with a mobile-adapted web UI. MIT | ✅ active |
+| [dsh-remote-client](resources/dsh-remote-client.md) | ⭐1 | Use the DeepSeek Harness desktop app with DSH running on your own servers over SSH: Settings → Remote servers, multi-server switching, one-click server setup. | ✅ active |
+| [DSH-Remote-Desktop](resources/dsh-remote-desktop.md) | ⭐1 | DSH 远程桌面插件：从另一台电脑连接主机 DSH，支持远程审批、任务事件提醒及本机与远程切换；1.5.0 起支持远程文件共享（网页 / WebDAV） | ✅ active |
 | [dsh-remote-hosts](resources/dsh-remote-hosts.md) | ⭐1 | DeepSeek Harness (DSH) remote hosts / remote plugin / multi-host Web & Desktop. DSH 远程插件、多主机远程开发。0.1.5-rc.2 Preview; not stable 0.1.5. Contact: catcatchcatast@gmail.com | ✅ active |
 | [DSH-Remote-plugin](resources/dsh-remote-plugin-2.md) | ⭐1 | DeepSeek Harness desktop plugin that exposes a local harness to your own relay over a single outbound WebSocket - no inbound ports, works behind NAT. Forwards a fixed op allowlist, session events, prompts and attachments, and relays approvals or questions to the companion mobile app. Node ESM, zero runtime dependencies. | ✅ active |
 | [dsh-remote-ssh-tools](resources/dsh-remote-ssh-tools.md) | ⭐1 | 为 DeepSeek Harness（含 DSH Desktop）而生的 SSH 会话管理插件：集中保存连接档案，让 Agent 能一键连服务器执行命令、开交互终端、传文件——所有秘密只存 DSH 凭据中心，界面与对话中永不出现明文。 | ✅ active |
@@ -1287,6 +1328,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-rss-news-flash-kuaixun](resources/dsh-rss-news-flash-kuaixun.md) | ⭐1 | dsh 插件：实时财经快讯聚合 —— 财联社/金十/华尔街见闻/东方财富/同花顺/新浪六源 60 秒轮询，多源互证 + AI 快报 + 桌面通知 | ✅ active |
 | [dsh-rst](resources/dsh-rst.md) | ⭐1 | 用 /rst 一条命令重启 DSH：由进程外启动器关掉当前进程并拉起新的，重启完成后把回执写回你发起重启的那条会话。| Use the /rst command to restart DSH: Start a new process from an external launcher and shut down the current one. After the restart is complete, write the response back to the session from which you initiated the restart. | ✅ active |
 | [dsh-schedule-view](resources/dsh-schedule-view.md) | ⭐1 | A cron-based scheduled task plugin for DeepSeek Harness (dsh) desktop: create / edit / delete / fire-now tasks from the settings panel, with cross-session agent follow-up and multi-level notifications. Zero LLM tools — purely human-driven scheduling. | ✅ active |
+| [dsh-screen-guard](resources/dsh-screen-guard.md) | ⭐1 | DSH desktop-operation screen indicator, audit log, and one-key pause/stop for Windows. | ✅ active |
 | [dsh-seekbuddy](resources/dsh-seekbuddy.md) | ⭐1 | Desktop pet peer client for DeepSeek Harness (DSH): /api + WebSocket client, MCP server, desktop shell (Electron). | ✅ active |
 | [dsh-select-translate](resources/dsh-select-translate.md) | ⭐1 | Select text in any Windows app and get a translation-only always-on-top card. DSH plugin (Windows only, zero deps, no build). | ✅ active |
 | [dsh-self-restart](resources/dsh-self-restart.md) | ⭐1 | DSH 桌面端插件：改完插件后由 AI 自己触发重启，重启完在同一条会话里接着往下做，并补上打包版桌面端缺失的「刷新界面」入口 | DSH (DeepSeek Harness) desktop plugin: restarts the app from a tool call, resumes the same conversation, and adds the page-reload entry point the packaged desktop build lacks | ✅ active |
@@ -1322,6 +1364,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-squares](resources/dsh-squares.md) | ⭐1 | DSH Squares: An all-in-one sidebar for managing plugins / experts / skills / connectors / (compatible with both web and desktop).  DSH Squares（广场）：侧边栏一体化管理插件 / 专家 / 技能 / 连接器 / （Web 端与桌面端通用） | ✅ active |
 | [dsh-ssh-workspace](resources/dsh-ssh-workspace-1.md) | ⭐1 | Transparent SSH workspaces for DeepSeek Harness Desktop 0.2: local runtime, remote files, search and Bash. | ✅ active |
 | [dsh-start](resources/dsh-start-1.md) | ⭐1 | DSH（DeepSeek Harness）的自动安装与自启动托管桌面应用 · 跨平台 · 中英双语 | ✅ active |
+| [dsh-status-bark](resources/dsh-status-bark.md) | ⭐1 | 监测 DeepSeek Harness 运行状态（运行中/等待处理/运行结束/运行故障）并通过 Bark 推送到 iPhone：DSH 原生插件 + tkinter 桌面窗口 | ✅ active |
 | [dsh-sumika-widget](resources/dsh-sumika-widget.md) | ⭐1 | A desktop character for DeepSeek Harness: shows the agent's state, plays waiting and completion sounds, and turns its questions and approvals into a pixel-art card you can answer without switching windows. | ✅ active |
 | [dsh-superagent-desktop](resources/dsh-superagent-desktop.md) | ⭐1 | Desktop bundle of the dsh-superagent research prototype for DeepSeek Harness | ✅ active |
 | [dsh-superagent-windows](resources/dsh-superagent-windows.md) | ⭐1 | dsh-superagent prototype, Windows adaptation: DeepSeek Harness Desktop + Feishu Source ready (upstream + windows-compat + worker TLS fix) | ✅ active |
@@ -1330,6 +1373,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-task-alerts](resources/dsh-task-alerts.md) | ⭐1 | DSH 插件：长任务结束、或停下来等你操作时，可以“主动发送桌面通知”，让你不用一直盯着 DSH 页面。支持Windows / macOS 等多个系统。 | ✅ active |
 | [dsh-task-ask-notify](resources/dsh-task-ask-notify.md) | ⭐1 | DSH 桌面端插件：任务完成或模型向你提问时，弹出 Windows 系统通知并播放提示音，提示音可自定义 | DSH (DeepSeek Harness) desktop plugin: pops up a Windows system notification and plays a customizable alert sound when a task completes or the model asks you a question | ✅ active |
 | [dsh-task-chime-badge](resources/dsh-task-chime-badge.md) | ⭐1 | Chime and a taskbar overlay badge when a DeepSeek Harness turn finishes or waits for your answer (Windows desktop shell). | ✅ active |
+| [dsh-task-lisk](resources/dsh-task-lisk.md) | ⭐1 | DSH Desktop 任务管理插件：浮动看板、跨会话任务表、子任务/周期/分级/deadline、agent 门控与放行 | ✅ active |
 | [dsh-task-monitor](resources/dsh-task-monitor.md) | ⭐1 | 给 DeepSeek Harness（DSH） 官方桌面版加的本地插件：在窗口右侧挂一个独立任务监控面板（不是侧边栏标签页），按会话显示五块只读信息——环境信息（变更统计 / 工作区 / 分支 / 未推送提交）、后台进程、技能与 MCP、产出、网页查阅；并带一个「提交或推送」对话框：分支切换、提交、推送、一键发布 / 重新发布到 GitHub（可换仓库名、可选私有公开）、令牌两步登录。 | ✅ active |
 | [dsh-task-progress-notifier](resources/dsh-task-progress-notifier.md) | ⭐1 | A DeepSeek Harness plugin that tracks the agent's todo_write task list and pops a native desktop reminder in the bottom-right corner whenever a task completes. | ✅ active |
 | [dsh-tauri-notify-webhook](resources/dsh-tauri-notify-webhook.md) | ⭐1 | DSH Tauri plugin: forward a task notification to email (SMTP) or pushplus when a task stops abnormally or completes, and only while the window is not in front of you. | ✅ active |
@@ -1350,6 +1394,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-tray-windows](resources/dsh-tray-windows.md) | ⭐1 | 把 DeepSeek Harness (dsh web) 变成真正的 Windows 桌面应用：托盘控制、独立应用窗口、退出即彻底停止后端（无残留进程）。非官方项目。 | ✅ active |
 | [dsh-turn-toc](resources/dsh-turn-toc.md) | ⭐1 | Turn section outline (TOC) plugin for the DeepSeek Harness Web & Desktop GUI | ✅ active |
 | [dsh-ui-desktop-pet](resources/dsh-ui-desktop-pet.md) | ⭐1 | deepseek harness 桌宠模块 | ✅ active |
+| [dsh-ui-polish](resources/dsh-ui-polish-1.md) | ⭐1 | DeepSeek Harness 桌面端界面质感精修插件：去边框微分层 / 暗色字重补偿 / 双环聚焦 / 等宽数字 / 弹性动效 / 流式水墨（含思考输出）。纯展示层，零依赖，不碰 app.asar。 | ✅ active |
 | [dsh-ui-scale](resources/dsh-ui-scale.md) | ⭐1 | Interface scale setting (50% to 200%) for the DeepSeek Harness (dsh) Web UI and desktop app | ✅ active |
 | [dsh-ui-visibility](resources/dsh-ui-visibility.md) | ⭐1 | Unofficial per-viewport (desktop/mobile) visibility rules for DeepSeek Harness Web UI elements, with a settings page. | ✅ active |
 | [dsh-unified-desktop](resources/dsh-unified-desktop.md) | ⭐1 | 两个 Windows 桌面自动化 MCP，44 个工具里 15 个是重复或危险的——合成一个 29 工具的统一面，内建危险调用拦截。 | ✅ active |
@@ -1359,6 +1404,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-update-guard](resources/dsh-update-guard.md) | ⭐1 | DSH 桌面端更新守卫：更新前查出会崩的插件，更新后自动恢复被清空的 runtime。Update guard for DeepSeek Harness — pre-flight plugin compatibility, self-healing runtime. | ✅ active |
 | [dsh-update-guard](resources/dsh-update-guard-1.md) | ⭐1 | 接管 DeepSeek Harness 桌面版在 Windows 上失败的自动安装：应用内更新因「优雅退出超时」放弃后，由计划任务把已下载的安装包静默装完。 | ✅ active |
 | [dsh-updater](resources/dsh-updater-5.md) | ⭐1 | DeepSeek Harness 自动检测与更新器：Windows 桌面小工具 + DSH 网页版插件（会话标题栏「检测 / 回滚 / 版本」） | ✅ active |
+| [dsh-usage-stats](resources/dsh-usage-stats-8.md) | ⭐1 | DSH 官方桌面版「使用统计」插件：设置页新增使用统计分区——五格摘要条 / 52 周 Token 热力图（每日·每周·累计三档）/ 今日·近 7 日·近 30 日趋势折线 / 模型用量环形图。全本地 JSONL 落盘，零上传、零运行时依赖，支持历史会话回填。 | ✅ active |
 | [dsh-use-computer](resources/dsh-use-computer.md) | ⭐1 | DSH 插件：让模型直接操作 Windows 桌面——坐标不进对话，先用 UIA 控件树、再用专用 2B 定位模型；支持脚本化连续操作和连按三次 ESC 急停。 | ✅ active |
 | [dsh-user-code-block](resources/dsh-user-code-block.md) | ⭐1 | Syntax highlighting, copy button and monochrome mode for code blocks in DeepSeek Harness Desktop (DSH) chat user messages. No dependencies, no build step. | ✅ active |
 | [dsh-valley-pixel-skin](resources/dsh-valley-pixel-skin.md) | ⭐1 | A cozy farm pixel skin for DeepSeek Harness Desktop and Web UI. | ✅ active |
@@ -1366,6 +1412,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-vesna-theme](resources/dsh-vesna-theme.md) | ⭐1 | 薇斯纳主题：DeepSeek Harness Desktop 插件，含全窗口壁纸、明暗配色与日常表情。 | ✅ active |
 | [dsh-via-workbuddy](resources/dsh-via-workbuddy.md) | ⭐1 | 把 WorkBuddy 桌面 App 里已登录的模型接入 DeepSeek Harness，修复上游 WAF 11128 对系统提示词的拦截（基于 corrinehu/dsh-workbuddy-connect） | ✅ active |
 | [DSH-Virtual](resources/dsh-virtual.md) | ⭐1 | Manage multiple isolated DeepSeek Harness (dsh) instances like virtual machines. Rust/egui native desktop app. | ✅ active |
+| [dsh-vision-control](resources/dsh-vision-control.md) | ⭐1 | DSH 插件：实时视觉感知 + 精确桌面操控——给 AI 一双眼睛和一双手。Real-time screen perception (computer_watch) + full desktop control tool family for DeepSeek Harness. | ✅ active |
 | [dsh-voice-shortcut](resources/dsh-voice-shortcut.md) | ⭐1 | Keyboard shortcut (Alt+V) for the built-in voice input in DSH (DeepSeek Harness) desktop | ✅ active |
 | [dsh-waibao](resources/dsh-waibao.md) | ⭐1 | DSH 外包：Codex 分配任务，DSH 桌面执行；可见会话、连续上下文、完成回调。 | ✅ active |
 | [dsh-wake](resources/dsh-wake.md) | ⭐1 | dsh-wake 是一个 DeepSeek Harness 宿主插件（Host + Client），为 Windows 上的 dsh Web GUI 提供一套"开机即用"的桌面体验： | ✅ active |
@@ -1381,7 +1428,9 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-web-start](resources/dsh-web-start.md) | ⭐1 | dsh web start for win  by desktop icon .DeepSeek Harness Web 快捷启动器，一键启动 dsh web 服务，简化 DeepSeek Harness 本地启动流程。 | ✅ active |
 | [dsh-web-tailscale](resources/dsh-web-tailscale.md) | ⭐1 | Remote access to the DeepSeek Harness (dsh) Web UI over Tailscale with dsh-web-auth password gate: overlay patch, PowerShell launcher, docs | ✅ active |
 | [dsh-webview](resources/dsh-webview.md) | ⭐1 | 在 DSH 桌面端直接打开 chat.deepseek.com：会话视图标签、左上角面板、主区域面板三处入口共享同一已登录页面，切走不卸载、重启保持登录；仅放行 deepseek.com，零注入、不代发请求。仅桌面端。English README: README.en.md | ✅ active |
+| [dsh-wechatbot](resources/dsh-wechatbot.md) | ⭐1 | 微信 iLink 私聊与 DSH 桌面接入，附 Windows 环境自检。WeChat integration and desktop diagnostics for DeepSeek Harness. | ✅ active |
 | [dsh-wen_xiang](resources/dsh-wen-xiang.md) | ⭐1 | divination plugin for DeepSeek Harness desktop | ✅ active |
+| [dsh-whale-assistant](resources/dsh-whale-assistant.md) | ⭐1 | 🐳 DeepSeek Harness（DSH）的小鲸鱼助手：Windows 桌面小鲸鱼（三种形态）+ DSH 侧边栏面板页。DSH 挂在后台时，任务通知照常送达——开工、完成、需要审核或回答、失败、中止、截断，双击通知就能重新拉起主窗口、直达对话；每轮 token 用量与上下文压力报告、周报、历史搜索与导出、定时提醒、装扮与好感度养成。只读事件流，不拦截任务行为，数据全在本机。 | ✅ active |
 | [dsh-whale-desktop](resources/dsh-whale-desktop.md) | ⭐1 | 桌面级鲸鱼娘桌宠：基于dsh-whale-widget（DSH 插件版），做成透明置顶、可点击穿透的 Windows 桌面挂件（Electron） | ✅ active |
 | [dsh-whale-pixel-pet](resources/dsh-whale-pixel-pet.md) | ⭐1 | A whale-girl desktop pet for DeepSeek Harness (DSH): in-window overlay + standalone Electron transparent always-on-top window. 鲸鱼娘桌宠。 | ✅ active |
 | [dsh-whale-startup](resources/dsh-whale-startup.md) | ⭐1 | DSH / DeepSeek Harness 桌面端独立鲸鱼娘开场插件：原生加载联动，拍走提示、放大漫画欢呼开工，再淡出消失。 | ✅ active |
@@ -1393,6 +1442,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-win-notifier](resources/dsh-win-notifier-1.md) | ⭐1 | DSH plugin · a bottom-right, always-on-top desktop toast for DeepSeek Harness: it alerts you when an approval or question is pending, or when a turn ends. · 待确认、待回答或任务结束时，在屏幕右下角弹出置顶提醒卡片。 | ✅ active |
 | [dsh-win-tools](resources/dsh-win-tools.md) | ⭐1 | Windows desktop-control plugin for DeepSeek Harness: accessibility refs, SendInput pixel actions, GDI screenshots, browser DOM, clipboard, notifications, in-process waits and an operator pause switch. | ✅ active |
 | [dsh-window-bounds](resources/dsh-window-bounds.md) | ⭐1 | Remember the DeepSeek Harness desktop window size and position between launches (dsh plugin) | ✅ active |
+| [dsh-window-fusion](resources/dsh-window-fusion.md) | ⭐1 | 把 ChatGPT、Gemini、豆包、WorkBuddy 等 AI 桌面客户端收进同一个窗口的桌面整理插件（DeepSeek Harness 插件） | ✅ active |
 | [dsh-window-keeper](resources/dsh-window-keeper.md) | ⭐1 | 记住 DeepSeek Harness 桌面窗口的位置/大小/最大化状态；脚本本体不依赖客户端版本。 | ✅ active |
 | [dsh-window-size](resources/dsh-window-size-1.md) | ⭐1 | 记住 DeepSeek Harness 桌面版的窗口尺寸：重启后自动恢复、默认水平垂直居中，并提供设置页手动调整。 | ✅ active |
 | [dsh-window-size-keeper](resources/dsh-window-size-keeper.md) | ⭐1 | Keeps the DSH desktop window the size you left it: host half + a settings-page section, zero external dependencies. | ✅ active |
@@ -1402,6 +1452,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-windows-notification](resources/dsh-windows-notification.md) | ⭐1 | Native Windows toast notifications for DeepSeek Harness (DSH): smart turn summaries, actionable approvals and agent-question options under the DSH desktop app identity. 零依赖纯本机，可在通知里直接审批/回答。 | ✅ active |
 | [dsh-windows-notify](resources/dsh-windows-notify.md) | ⭐1 | Windows-grade notifications for DeepSeek Harness: system toasts, custom sounds, and a taskbar tray badge — a native DSH profile plugin (zero patching). | ✅ active |
 | [dsh-windows-remote-ssh](resources/dsh-windows-remote-ssh.md) | ⭐1 | Control a remote Windows desktop over SSH from DeepSeek Harness | ✅ active |
+| [dsh-wiremagic](resources/dsh-wiremagic.md) | ⭐1 | DeepSeek Harness plugin for the WireMagic desktop canvas: Agent Bridge tools, native flowcharts and architecture diagrams, and a live canvas panel. | ✅ active |
 | [dsh-work](resources/dsh-work-1.md) | ⭐1 | A plugin-native AI desktop for real work, built on DeepSeek Harness. | ✅ active |
 | [dsh-work](resources/dsh-work-2.md) | ⭐1 | 人机协作的办公专注层：桌面置顶小条 + 任务面板 + 框选识别，人类执行、AI 建议。DSH 插件 + C++ 伴随层。 | ✅ active |
 | [dsh-workbuddy-connect](resources/dsh-workbuddy-connect-2.md) | ⭐1 | 把 WorkBuddy / WorkBuddy AI 桌面 App 的订阅模型接入 DeepSeek Harness（个人自用方案） | ✅ active |
@@ -1410,6 +1461,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-workspace-auto-sort](resources/dsh-workspace-auto-sort.md) | ⭐1 | 为 DSH（DeepSeek Harness）Web / 桌面端新增工作区自动排序：会话收到新的用户消息时， | ✅ active |
 | [dsh-workspace-categories](resources/dsh-workspace-categories-2.md) | ⭐1 | 把dsh桌面端侧边栏的工作区归入自定义分类。 每个分类是一个圆角矩形框，里面放着归入它的工作区和各自的会话； 长按标题即可拖动归类与排序，便于管理对话 | ✅ active |
 | [dsh-workspace-migrate](resources/dsh-workspace-migrate-1.md) | ⭐1 | 备份与迁移：按工作区打包 DeepSeek Harness 的会话、项目文件与附件，在新电脑还原并重写历史路径（fork of lij0000-arch/dsh-workspace-migrate） | ✅ active |
+| [dsh-workstyle](resources/dsh-workstyle.md) | ⭐1 | 把一个人的工作方式（规则、技能、预设、模板）打包成可安装、可版本化、可度量的 DeepSeek Harness 插件。 | ✅ active |
 | [dsh-wsl](resources/dsh-wsl-2.md) | ⭐1 | WSL run mode for DeepSeek Harness Desktop: run projects, sessions and plugins inside WSL, managed from the Desktop window | ✅ active |
 | [dsh-wsl-docker](resources/dsh-wsl-docker.md) | ⭐1 | Report Docker Desktop vs WSL docker context confusion. | ✅ active |
 | [dsh-wsl-launch](resources/dsh-wsl-launch.md) | ⭐1 | DeepSeek Harness tool: launch allowlisted Windows apps from WSL. | ✅ active |
@@ -1425,6 +1477,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-xp-luna](resources/dsh-xp-luna.md) | ⭐1 | Windows XP Luna skin for DeepSeek Harness — Bliss desktop, blue taskbar sidebar, glass window and Luna titlebar. | ✅ active |
 | [dsh-zcode-coding-plan](resources/dsh-zcode-coding-plan.md) | ⭐1 | DeepSeek Harness desktop plugin: dispatch GLM Coding Plan tasks through the official ZCode CLI (1.5x plan credits, native agent tools, quota-aware auto-routing) | ✅ active |
 | [dsh-zcode-native](resources/dsh-zcode-native.md) | ⭐1 | DSH 原生插件：把 ZCode(Z.ai) 桌面端接成状态看板 + CDP 派活闭环 + 原生子代理 subagent_zcode | ✅ active |
+| [dsh-zotero-flow](resources/dsh-zotero-flow.md) | ⭐1 | DSH Desktop 插件：在机构登录会话下取回文献全文，并连同条目一起归档进 Zotero 分类 | ✅ active |
 | [dsh-zspace](resources/dsh-zspace.md) | ⭐1 | 极空间 (ZSpace) NAS plugin for DeepSeek Harness — cross-network agent tools over the desktop client's relay: no LAN, no WebDAV, no SSH. | ✅ active |
 | [Dsh_Desktop](resources/dsh-desktop-74.md) | ⭐1 | Dsh_Desktop is a desktop version of deepseek-harness packaged in Rust, which is designed to be easy for beginners to install, use and update. No modifications have been made to the dsh code. | ✅ active |
 | [DSH_Desktop](resources/dsh-desktop-76.md) | ⭐1 | DeepSeek桌面版，支持Windows 10/11（x64）、macOS、Linux（x64）不同操作系统一键安装 | ✅ active |
@@ -1457,6 +1510,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [LyricDisplay](resources/lyricdisplay.md) | ⭐1 | 洛雪音乐桌面歌词浮窗 + DSH Web GUI 插件 | ✅ active |
 | [mcp-hub](resources/mcp-hub.md) | ⭐1 | One TUI to manage all your MCP servers. Discover, monitor, and audit MCP server configurations across Claude Desktop, Cursor, VS Code, and more. | ✅ active |
 | [memory-lattice](resources/memory-lattice.md) | ⭐1 | 忆枢 Memory Lattice：会遗忘的记忆插件。短期记忆 48h 过期、长期记忆按艾宾浩斯曲线复习、久不用进沉睡区；本地优先，含向量语义召回、审核中心、3D 记忆星云与加密增量备份。Memory that forgets on purpose — local-first, spaced repetition, DSH Desktop plugin. | ✅ active |
+| [miniapp-game-offline](resources/miniapp-game-offline.md) | ⭐1 | 从小程序游戏链接核对原版构建、检查资源并打包为离线版的 Agent Skill。 | ✅ active |
 | [mino-plugins](resources/mino-plugins.md) | ⭐1 | DeepSeek Harness (DSH) 精选插件集 + 索引 — Mino 桌面发行版插件源 | ✅ active |
 | [multiPlatform-desktopPet](resources/multiplatform-desktoppet.md) | ⭐1 | Raven & Suki 双角色 Windows 透明桌宠，一个 Tauri 应用内切换；包含 DSH 插件版本。 | ✅ active |
 | [myterm](resources/myterm.md) | ⭐1 | Remote Ops for DeepSeek Harness: shared SSH/Telnet terminals, SFTP, browser automation, RESTful API environments and Windows desktop operations. | ✅ active |
@@ -1474,6 +1528,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [starlite-dsh](resources/starlite-dsh.md) | ⭐1 | A lightweight VRM companion for DeepSeek Harness on Windows. One plugin for the desktop app, native CLI/Web and WSL2, with animation mapping and interactive bubbles. | ✅ active |
 | [tavern-launcher](resources/tavern-launcher.md) | ⭐1 | SillyTavern（酒馆）一键安装 + 启动 桌面启动器，内置 角色卡市场（类脑索引 / Opz-Hub 双站搜索、下载、一键导入酒馆）。 | ✅ active |
 | [Thaliris-dsh](resources/thaliris-dsh.md) | ⭐1 | Thaliris plugin for DeepSeek Harness using native agents, subagents, Settings and shared Web/Desktop client extensions. | ✅ active |
+| [TimeMachine-dsh-plugin](resources/timemachine-dsh-plugin.md) | ⭐1 | DSH 一键还原点（Time Machine）。它把 DSH 客户端的会话、工作区、配置与插件清单打包成一个可迁移的还原点，并在需要时把整台机器上的 DSH 恢复成还原点里的样子。 | ✅ active |
 | [ui-dsh-updater](resources/ui-dsh-updater.md) | ⭐1 | 在 DSH Web GUI 左侧边栏「设置」上方提供版本检测与一键升级入口：源码 checkout 比较 git tag/commit 与 GitHub，桌面打包版比较应用清单版本与桌面应用的发布通道；版本事实不全时只报「无法判断」，绝不谎报有更新。 | ✅ active |
 | [united_nation_skin_deepseek_harness](resources/united-nation-skin-deepseek-harness.md) | ⭐1 | DSH × UN：一个面向 DeepSeek Harness 的联合国风格主题皮肤，支持 WebUI 与桌面 GUI（Linux / macOS / Windows）。内置覆盖上千种语言的母语搜索语言切换器，不改变任何核心功能按键。非商业、社区驱动，致力于让 AI 以每个人的母语抵达每个人。A UN-style skin for DSH with a native-name, searchable language switcher covering 1,000+ languages. Non-commercial, | ✅ active |
 | [web-desktop](resources/web-desktop.md) | ⭐1 | web服务桌面启动器 | ✅ active |
@@ -1519,7 +1574,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh_desktop](resources/dsh-desktop-47.md) | – | 把 DeepSeek Harness 封装为开箱即用的 Windows 桌面客户端，支持便携版与安装版，无需命令行即可快速使用。 | ✅ active |
 | [dshdesktop](resources/dshdesktop-1.md) | – | DeepSeek Harness desktop shell (WinForms + WebView2) | ✅ active |
 
-**Mobile (137)**
+**Mobile (144)**
 
 | Project | Stars | Description | Status |
 |---|---|---|---|
@@ -1529,6 +1584,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [Droy](resources/droy.md) | ⭐328 | An Android AI Agent built on DeepSeek Harness, with Android Use tools, voice and a cat companion. | ✅ active |
 | [dsh-mobile-apk](resources/dsh-mobile-apk.md) | ⭐309 | dsh 安卓壳 APK——WebView UI + 内嵌 Termux 运行时快照（解压即跑），为dsh本地运行设计的高性能方案 | ✅ active |
 | [ds-harness-remote](resources/ds-harness-remote.md) | ⭐190 | 一个基于 DeepSeek Harness 插件机制构建的多端远程访问方案，通过安全、低延迟、端到端加密的 P2P 优先网络，支持从 PC、Android 和 Web 随时访问并操作远程 Harness 和 CodeX。 (A multi-device remote access solution built on the DeepSeek Harness plugin system, enabling PC, Android, and Web clients to securely access and operate remote Harness and CodeX over a low-latency, end-to-end encrypted, P2P-first network.) | ✅ active |
+| [dsh-android](resources/dsh-android-5.md) | ⭐186 | Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB APK, Kotlin + Compose | ✅ active |
 | [deepseek-harness-android-app](resources/deepseek-harness-android-app.md) | ⭐159 | DeepSeek Harness 手机版：可直接安装的 Android APK，AI 免 Root 操作手机（Shizuku/root 可选），文件编辑只需所有文件访问权限，前台保活 + AI 通知 | ✅ active |
 | [dsh-android](resources/dsh-android.md) | ⭐133 | DeepSeek Harness plugin for Android — build, run, and interact with a live emulator or USB device stream inside a conversation, driven entirely through adb. | ✅ active |
 | [deepseek-harness-remote](resources/deepseek-harness-remote.md) | ⭐124 | 基于 DeepSeek Harness 插件机制的多端远程访问方案，让桌面端与 Android 端安全连接并操作远程 Harness。（A multi-device remote access solution built on the DeepSeek Harness plugin system, enabling desktop and Android clients to securely connect to and operate a remote Harness.） | ✅ active |
@@ -1577,6 +1633,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-dot](resources/dsh-dot.md) | ⭐6 | 住在自己手机上的角色，DeepSeek Harness (dsh) 插件：自带 Android 手机、她自己的 QQ、来自真实事件的记忆与日记、两次对话之间的生活（幕间）、可选 VM 电脑。A character who lives on her own phone, for DSH. | ✅ active |
 | [dsh-logcat](resources/dsh-logcat.md) | ⭐6 | Android Logcat viewer for the DeepSeek Harness (DSH) Web GUI: auto-connect adb devices, live logcat stream with level/keyword filters, pause/clear/export, plus the logcat_recent agent tool. | ✅ active |
 | [dsh-mobile](resources/dsh-mobile-10.md) | ⭐6 | Android client and Host pairing plugin for DeepSeek Harness | ✅ active |
+| [LittlePress](resources/littlepress.md) | ⭐6 | Open Intelligent UI for your agent: turn AI answers into interactive UI on Web, Android, and iOS with LP-MDX, Widgets, Reports, and sandboxed Aegis programs. Self-hosted, Apache-2.0. | ✅ active |
 | [deepseek-harness-android](resources/deepseek-harness-android-1.md) | ⭐5 | 该程序是一个独立的 Capacitor Android 应用，用于管理本机 DeepSeek Harness Ubuntu 用户空间。它提供运行时安装与重置、Ubuntu 终端、可选的 Shizuku 设备 Shell 访问、设置，以及仅限回环地址的内嵌 Harness Web 界面。 | ✅ active |
 | [dotfiles](resources/dotfiles.md) | ⭐5 | My dotfiles on macOS and Termux, managed with Chezmoi. | ✅ active |
 | [dsh-cetus](resources/dsh-cetus.md) | ⭐5 | Android companion for DeepSeek Harness: trusted-LAN pairing, mobile sessions, SSE approvals, experimental tunnels, and DeepLinks Relay (private testing). | ✅ active |
@@ -1594,6 +1651,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-plugin-midscene](resources/dsh-plugin-midscene.md) | ⭐3 | Midscene-based AI UI automation plugin for DeepSeek Harness (android_ui + web_ui) | ✅ active |
 | [dsh-pwa](resources/dsh-pwa.md) | ⭐3 | Phone-first PWA for DeepSeek Harness — sessions, streaming chat, approvals on iOS and Android. No app install. | ✅ active |
 | [dsh-qa](resources/dsh-qa-1.md) | ⭐3 | DeepSeek Harness plugin that does QA: an agent explores your app like a real user and leaves evidence, then the explored path is exported as a deterministic replay scenario you run every release. Orchestrates the browser, macOS desktop, iOS and Android drivers — never a false green. | ✅ active |
+| [dshgo-vmbridge](resources/dshgo-vmbridge.md) | ⭐3 | 让 AI 直接操控 AndVM 里的 Android 虚拟机：看屏幕、点按钮、敲键盘、跑 root shell、装 APK、截图 | ✅ active |
 | [phone-eye](resources/phone-eye.md) | ⭐3 | Let your AI agent see and operate a real Android phone — vision + UI-tree fusion over adb, for any MCP client (Claude Code, Codex, dsh…) | ✅ active |
 | [android-adb-direct](resources/android-adb-direct.md) | ⭐2 | 让 AI 在手机内部拿到真 adb shell（uid 2000，无 root、不踢掉 Shizuku、关 Wi-Fi 也能用）。DSH Go 插件，adb 客户端和 adbd 都在同一台手机上走回环。 | ✅ active |
 | [apk-reverse-skill](resources/apk-reverse-skill.md) | ⭐2 | 手机版逆向skill —— 手机端 Android APK 逆向研究技能包（解包/反编译/广告清理/补丁重签/真机验证） | ✅ active |
@@ -1623,6 +1681,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-android-scrcpy](resources/dsh-android-scrcpy.md) | ⭐1 | DSH 的安卓投屏 provider —— 通过 adb（USB 调试或已配对的无线调试）把安卓设备接进对话： 多设备实时投屏、鼠标点按滑动、返回/主页与音量电源按键、控件树读取、UHID 虚拟外接键盘（PC 键盘直接变设备键盘）； AI 可以截图识别画面、读控件清单、按坐标点击与长按、注入文字。界面与 AI 工具在 dsh-scrcpy-core，两个平台可同时投屏。 | ✅ active |
 | [dsh-apk-vm](resources/dsh-apk-vm.md) | ⭐1 | Preview and debug Android APKs inside DeepSeek Harness: a local rooted AOSP VM with up to 60 fps H.264/WebCodecs streaming, drag-and-drop install, UIAutomator automation, and isolated VMs per Agent. | ✅ active |
 | [dsh-app](resources/dsh-app.md) | ⭐1 | DeepSeek Harness desktop + Android shell (Tauri 2): embedded dsh runtime, remote gateway nodes, launcher self-update | ✅ active |
+| [dsh-auto-reasoning-go](resources/dsh-auto-reasoning-go.md) | ⭐1 | Native Android dsh-Go auto reasoning plugin with model templates and upstream level sync | ✅ active |
 | [dsh-companion](resources/dsh-companion-12.md) | ⭐1 | DSH 的 Android 伴侣端（fork 自 Hakunm/dsh-android-app）：连接你自己的 DSH 服务端。镜像自 Gitee，主站见 gitee.com/westanke/dsh-companion。 | ✅ active |
 | [dsh-float](resources/dsh-float-1.md) | ⭐1 | Android 悬浮窗：把 DeepSeek Harness 的手机页面置顶显示，边打字边看 AI 回复。零第三方依赖，APK 约 33 KB。 | ✅ active |
 | [dsh-go-android-app](resources/dsh-go-android-app.md) | ⭐1 | A DeepSeek Harness plugin for building and testing Android apps on your phone. | ✅ active |
@@ -1633,8 +1692,10 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-mobile](resources/dsh-mobile-14.md) | ⭐1 | Unofficial Android client for DeepSeek Harness: chats, tasks and live agent replies from your phone. The agent stays on your PC; pairing by QR code. | ✅ active |
 | [dsh-mobile](resources/dsh-mobile-16.md) | ⭐1 | Bring your local DeepSeek Harness WebUI to your phone: LAN proxy bridge, mobile UI adaptation, device approval, and a native Android shell. | ✅ active |
 | [dsh-mobile-android-test](resources/dsh-mobile-android-test.md) | ⭐1 | Android app testing inside DeepSeek Harness: run an APK in a managed emulator, mirror the screen, drive it with mouse and keyboard, and inspect decrypted HTTPS requests. | ✅ active |
+| [dsh-mobile-mirror](resources/dsh-mobile-mirror.md) | ⭐1 | DSH plugin: mirror and drive an Android phone from inside DeepSeek Harness — H.264 stream, UI-tree tools, input lease | ✅ active |
 | [DSH-mobile-remote-mode-plugin](resources/dsh-mobile-remote-mode-plugin.md) | ⭐1 | DSH (DeepSeek Harness) mobile remote mode plugin - LAN discovery, QR pairing, Level-1 observer and Level-2 remote prompt from Android/iOS phones and any browser. Multi-platform, early development (Dev0.1). | ✅ active |
 | [dsh-mobile-ux](resources/dsh-mobile-ux.md) | ⭐1 | DeepSeek Harness mobile: CSS-only UI plugin, password-protected Cloudflare tunnel and a tiny Android WebView app - use DSH on your phone. | ✅ active |
+| [dsh-model-dial](resources/dsh-model-dial.md) | ⭐1 | Native dsh-go plugin: context-window & reasoning-effort sliders, one-tap compaction, and a leaner compaction prompt. Built for dsh-go; developed and published on Android inside dsh-go itself. | ✅ active |
 | [dsh-peak-chip](resources/dsh-peak-chip.md) | ⭐1 | DeepSeek 峰谷指示灯：会话头部一个圆点，面板显示本日消耗与余额。特色是自修复设计——算错的数字自己退回去，不用手工清零。dsh 插件（DSHA / Android）。 | ✅ active |
 | [dsh-pet-android](resources/dsh-pet-android.md) | ⭐1 | dsh-pet 的 Android 上层显示衍生插件：多载体自动探测（尽力适配所以安卓移植dsh / 宿主悬浮窗契约），不含上游代码，MIT | ✅ active |
 | [dsh-pet-android-community](resources/dsh-pet-android-community.md) | ⭐1 | 修复安卓桌宠输入框无法输入、聊天发不出去、回复看不见的社区补丁版（dsh-pet 插件 + 自签名壳 APK） | ✅ active |
@@ -1644,6 +1705,7 @@ keywords: "deepseek harness, dsh, clients, plugin, awesome"
 | [dsh-plugin-pinky](resources/dsh-plugin-pinky.md) | ⭐1 | DeepSeek Harness plugin: connect Pinky's phone-control MCP server so the agent can operate a real Android phone or iPhone with you approving risky steps. | ✅ active |
 | [dsh-plugins](resources/dsh-plugins-76.md) | ⭐1 | Plugins for DeepSeek Harness (dsh) — 18 build-free ESM bundles: model-facing tools, runtime wrappers and web UI extensions. Installable by name, URL or local path from the dsh CLI, dsh Desktop or dsh Android. | ✅ active |
 | [dsh-purge-fixed](resources/dsh-purge-fixed.md) | ⭐1 | dsh-purge 1.1.75+upstream.1.1.71 — 基于上游 dsh-purge 1.1.71（作者 小杨，MIT）的修复分支，专为 DSH Go 手机版（Android + proot）适配：84 条补丁，能按 7 种状态看、能整批回滚、每条写明原因和怎么处理；另有两个 dsh-go 原生界面插件。 Fixed fork of dsh-purge 1.1.71 for DSH Go. | ✅ active |
+| [dsh-purge-go](resources/dsh-purge-go.md) | ⭐1 | dsh-purge 的 dsh-Go / Android 移植版（原作者 YuJunZhiXue，Apache-2.0） | ✅ active |
 | [dsh-remote](resources/dsh-remote-10.md) | ⭐1 | DSH 桌面 Web GUI 的单管理员局域网远程访问插件 + Android WebView 外壳 | ✅ active |
 | [dsh-remote-gateway](resources/dsh-remote-gateway.md) | ⭐1 | DeepSeek Harness 远程控制套件：网页、Windows 桌面端、Android App 三形态，安全网关 + 实时推送 + 多端会话管理，出门在外也能监控、回复、答题。 | ✅ active |
 | [dsh-remote-host](resources/dsh-remote-host.md) | ⭐1 | Installable DeepSeek Harness plugin: pair an Android phone to a DSH Host over LAN | ✅ active |

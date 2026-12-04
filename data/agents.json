@@ -1470,6 +1470,24 @@
     "license": "MIT"
   },
   {
+    "id": "dsh-zui",
+    "name": "DSH-Zui",
+    "type": "agent",
+    "category": "multi-agent",
+    "repository": "https://github.com/DanMo661/DSH-Zui",
+    "description": "DSH-Zui — ZCode-style UI pack for DeepSeek Harness: two-pane model picker with thought-effort slider (ported from zai-org/ZCode), agent-team switch, status capsules with live subagent cards",
+    "description_zh": "DSH-Zui — ZCode-style UI pack for DeepSeek Harness: two-pane model picker with thought-effort slider (ported from zai-org/ZCode), agent-team switch, status capsules with live subagent cards",
+    "capabilities": [
+      "coding",
+      "multi-agent",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 5,
+    "license": "MIT"
+  },
+  {
     "id": "dsh-agent-relay",
     "name": "dsh-agent-relay",
     "type": "agent",
@@ -2482,6 +2500,24 @@
     "description": "A DeepSeek Harness (dsh) plugin bundle combining pi-better's codebase-grounded prompt deepening (/better) and subagent brief verification with DSH's Cordis host/web-client architecture.",
     "description_zh": "A DeepSeek Harness (dsh) plugin bundle combining pi-better's codebase-grounded prompt deepening (/better) and subagent brief verification with DSH's Cordis host/web-client architecture.",
     "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 3,
+    "license": "MIT"
+  },
+  {
+    "id": "cua-hub",
+    "name": "cua-hub",
+    "type": "agent",
+    "category": "multi-agent",
+    "repository": "https://github.com/jsshwqz/cua-hub",
+    "description": "Rust multi-engine Computer Use Agent orchestration platform",
+    "description_zh": "Rust multi-engine Computer Use Agent orchestration platform",
+    "capabilities": [
+      "browser",
       "coding",
       "multi-agent"
     ],
@@ -3838,6 +3874,55 @@
     "capabilities": [
       "coding",
       "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-multi-agent-gateway",
+    "name": "dsh-multi-agent-gateway",
+    "type": "agent",
+    "category": "multi-agent",
+    "repository": "https://github.com/a1141171521/dsh-multi-agent-gateway",
+    "description": "Free Token —— 把各平台的免费额度，装进 DSH 的模型选择器。",
+    "description_zh": "Free Token —— 把各平台的免费额度，装进 DSH 的模型选择器。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-superagent-2",
+    "name": "dsh-superagent",
+    "type": "agent",
+    "category": "multi-agent",
+    "repository": "https://github.com/OmegaLab2026/dsh-superagent",
+    "description": "DSH 侧栏里的多智能体工作台：需求变工单、Router 决策、Worker 执行、人工审批 | Multi-agent workbench for DeepSeek Harness (DSH)",
+    "description_zh": "DSH 侧栏里的多智能体工作台：需求变工单、Router 决策、Worker 执行、人工审批 | Multi-agent workbench for DeepSeek Harness (DSH)",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-antigravity-preset",
+    "name": "dsh-antigravity-preset",
+    "type": "agent",
+    "category": "multi-agent",
+    "repository": "https://github.com/DawnFz/dsh-antigravity-preset",
+    "description": "Google Antigravity 行为规范与工具集，支持双模型 Orchestrator、原生 Swarm 协作与 9 段式压缩。",
+    "description_zh": "Google Antigravity 行为规范与工具集，支持双模型 Orchestrator、原生 Swarm 协作与 9 段式压缩。",
+    "capabilities": [
+      "coding"
     ],
     "status": "active",
     "verified": false,
@@ -7535,6 +7620,207 @@
     "repository": "https://github.com/xiaobaijiadepugongyingpai-coder/dsh-crew-x",
     "description": "Production-grade DeepSeek Harness (DSH) worker orchestrator: persistent sessions, dynamic port discovery, 4-tier permissions, Windows worktree fallback & auto-offload.",
     "description_zh": "Production-grade DeepSeek Harness (DSH) worker orchestrator: persistent sessions, dynamic port discovery, 4-tier permissions, Windows worktree fallback & auto-offload.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-subagent-pi-plus",
+    "name": "dsh-subagent-pi-plus",
+    "type": "agent",
+    "category": "multi-agent",
+    "repository": "https://github.com/february2015/dsh-subagent-pi-plus",
+    "description": "Pi true-gateway plugin for DeepSeek Harness (DSH): /pi-lock direct connection to a durable Pi session — queued/steered conversation, live output, durable binding + auto-reattach. Personal fork of @deepseek-ai/dsh-subagent-codex.",
+    "description_zh": "Pi true-gateway plugin for DeepSeek Harness (DSH): /pi-lock direct connection to a durable Pi session — queued/steered conversation, live output, durable binding + auto-reattach. Personal fork of @deepseek-ai/dsh-subagent-codex.",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-codex-standby",
+    "name": "dsh-codex-standby",
+    "type": "agent",
+    "category": "multi-agent",
+    "repository": "https://github.com/americano-h/dsh-codex-standby",
+    "description": "Delegate with context; Continuable Codex Subagents; DSH original interaction",
+    "description_zh": "Delegate with context; Continuable Codex Subagents; DSH original interaction",
+    "capabilities": [
+      "coding",
+      "context",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-session-purger-1",
+    "name": "dsh-session-purger",
+    "type": "agent",
+    "category": "multi-agent",
+    "repository": "https://github.com/RicardoYan/dsh-session-purger",
+    "description": "Delete a DSH session together with all its subagent sessions · 永久删除 DSH 会话及其派生的所有子代理会话",
+    "description_zh": "Delete a DSH session together with all its subagent sessions · 永久删除 DSH 会话及其派生的所有子代理会话",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-antigravity-5",
+    "name": "dsh-antigravity",
+    "type": "agent",
+    "category": "multi-agent",
+    "repository": "https://github.com/Pref2rence/dsh-antigravity",
+    "description": "Antigravity (agy) subagent backend for DeepSeek Harness: delegate through the agy print mode (-p), with an account and quota panel",
+    "description_zh": "Antigravity (agy) subagent backend for DeepSeek Harness: delegate through the agy print mode (-p), with an account and quota panel",
+    "capabilities": [
+      "coding",
+      "multi-agent",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-token2biq",
+    "name": "dsh-token2biq",
+    "type": "agent",
+    "category": "multi-agent",
+    "repository": "https://github.com/SSRYLJRSS/dsh-token2biq",
+    "description": "Token 2b IQ — a multi-agent orchestration controller for DeepSeek Harness (DSH): tiers, receipts, token ledger and run panel. Trades measurable token spend for first-pass correctness, on top of the official Agent Teams.",
+    "description_zh": "Token 2b IQ — a multi-agent orchestration controller for DeepSeek Harness (DSH): tiers, receipts, token ledger and run panel. Trades measurable token spend for first-pass correctness, on top of the official Agent Teams.",
+    "capabilities": [
+      "coding",
+      "multi-agent",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-orchestra",
+    "name": "dsh-orchestra",
+    "type": "agent",
+    "category": "multi-agent",
+    "repository": "https://github.com/theBeautifulIce/dsh-orchestra",
+    "description": "从 Agent 的会话管理，迈向任务流程管理。",
+    "description_zh": "从 Agent 的会话管理，迈向任务流程管理。",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-shiori-driver",
+    "name": "dsh-shiori-driver",
+    "type": "agent",
+    "category": "multi-agent",
+    "repository": "https://github.com/Lh1314-China/dsh-shiori-driver",
+    "description": "汐儿的闹钟 + 包工头：读手写的 today.json，一次一件把活派给工人会话，有界摘要收卷，崩溃后靠 requestId 对账不重复派。Agent task driver for DeepSeek Harness.",
+    "description_zh": "汐儿的闹钟 + 包工头：读手写的 today.json，一次一件把活派给工人会话，有界摘要收卷，崩溃后靠 requestId 对账不重复派。Agent task driver for DeepSeek Harness.",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-multi-agent",
+    "name": "dsh-multi-agent",
+    "type": "agent",
+    "category": "multi-agent",
+    "repository": "https://github.com/gufch3/dsh-multi-agent",
+    "description": "在DeepSeek Harness中运行Antigravity和Codex，使用SSH远程工作空间、跨引擎子代理以及只读 /btw 线程。",
+    "description_zh": "在DeepSeek Harness中运行Antigravity和Codex，使用SSH远程工作空间、跨引擎子代理以及只读 /btw 线程。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-rewind-chat",
+    "name": "dsh-rewind-chat",
+    "type": "agent",
+    "category": "multi-agent",
+    "repository": "https://github.com/Nioyastra/dsh-rewind-chat",
+    "description": "Edit and resend your latest message in the same DeepSeek Harness chat, including supported subagent history.",
+    "description_zh": "Edit and resend your latest message in the same DeepSeek Harness chat, including supported subagent history.",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-skills-manage",
+    "name": "dsh-skills-manage",
+    "type": "agent",
+    "category": "multi-agent",
+    "repository": "https://github.com/tachec/dsh-skills-manage",
+    "description": "在 DeepSeek Harness（dsh）的「设置 → Skills」集中管理本机已安装的 Skills，可选在左侧栏放一个快捷入口。插件自动扫描默认技能目录和自定义存储目录，DSH 监听文件变化并自动刷新会话技能目录。",
+    "description_zh": "在 DeepSeek Harness（dsh）的「设置 → Skills」集中管理本机已安装的 Skills，可选在左侧栏放一个快捷入口。插件自动扫描默认技能目录和自定义存储目录，DSH 监听文件变化并自动刷新会话技能目录。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-run2skill-1",
+    "name": "dsh-run2skill",
+    "type": "agent",
+    "category": "multi-agent",
+    "repository": "https://github.com/duma520/dsh-run2skill",
+    "description": "dsh-run2skill：把 DSH 会话里你明确表达的做事方式，沉淀成可审核、可回滚的原生 Skill。带自有 JSONL 日志、运行代际自检（改了没重启会提示）、技能召回遥测（近 30 天谁被喂给过模型）、发布历史快照（每个 Skill 留 3 版可回滚），左侧栏有「技能沉淀」面板。适合长期用 DSH 干活、反复交代同一套做法的人。",
+    "description_zh": "dsh-run2skill：把 DSH 会话里你明确表达的做事方式，沉淀成可审核、可回滚的原生 Skill。带自有 JSONL 日志、运行代际自检（改了没重启会提示）、技能召回遥测（近 30 天谁被喂给过模型）、发布历史快照（每个 Skill 留 3 版可回滚），左侧栏有「技能沉淀」面板。适合长期用 DSH 干活、反复交代同一套做法的人。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-bmad-orchestrator",
+    "name": "dsh-bmad-orchestrator",
+    "type": "agent",
+    "category": "multi-agent",
+    "repository": "https://github.com/lihangmissu/dsh-bmad-orchestrator",
+    "description": "DeepSeek Harness 插件：DSH中运行BMAD v7，支持LOOP和BMAD双模式，侧栏看板查看所有项目进度。",
+    "description_zh": "DeepSeek Harness 插件：DSH中运行BMAD v7，支持LOOP和BMAD双模式，侧栏看板查看所有项目进度。",
     "capabilities": [
       "coding"
     ],

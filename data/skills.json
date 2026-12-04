@@ -975,6 +975,22 @@
     "license": "MIT"
   },
   {
+    "id": "teamlead",
+    "name": "teamlead",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/LittleChenLiya/teamlead",
+    "description": "DeepSeek Harness plugin: one goal becomes parallel task lines across sessions. Progress, artifacts and the merged report stay in one conversation, and a run resumes after the host restarts. 给一句目标，拆成并行的任务线，最后汇总成一份结果。",
+    "description_zh": "DeepSeek Harness plugin: one goal becomes parallel task lines across sessions. Progress, artifacts and the merged report stay in one conversation, and a run resumes after the host restarts. 给一句目标，拆成并行的任务线，最后汇总成一份结果。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 68,
+    "license": "MIT"
+  },
+  {
     "id": "recruiting-copilot",
     "name": "recruiting-copilot",
     "type": "skill",
@@ -1619,6 +1635,25 @@
     "license": "Apache-2.0"
   },
   {
+    "id": "researchzy-academic-skills",
+    "name": "Researchzy-academic-skills",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/Researchzy/Researchzy-academic-skills",
+    "description": "Agent skills for academic research: search 250M real papers, get lawful full text, read papers closely, build Paper Cards, review statistics and draft reviewer responses. For Claude Code, Codex, Cursor and any Agent Skills host.",
+    "description_zh": "Agent skills for academic research: search 250M real papers, get lawful full text, read papers closely, build Paper Cards, review statistics and draft reviewer responses. For Claude Code, Codex, Cursor and any Agent Skills host.",
+    "capabilities": [
+      "coding",
+      "multi-agent",
+      "search",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 22,
+    "license": "Apache-2.0"
+  },
+  {
     "id": "dsh-breaklimit",
     "name": "dsh-breaklimit",
     "type": "skill",
@@ -1700,6 +1735,24 @@
     "status": "active",
     "verified": false,
     "stars": 19
+  },
+  {
+    "id": "sage-med-harness",
+    "name": "Sage-Med-Harness",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/uni-medical/Sage-Med-Harness",
+    "description": "An open component ecosystem for medical AI agents: discover capabilities, build agents, improve through task feedback.",
+    "description_zh": "An open component ecosystem for medical AI agents: discover capabilities, build agents, improve through task feedback.",
+    "capabilities": [
+      "coding",
+      "multi-agent",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 19,
+    "license": "CC0-1.0"
   },
   {
     "id": "agent-stash",
@@ -3357,6 +3410,23 @@
     "license": "MIT"
   },
   {
+    "id": "dsh-task-card",
+    "name": "dsh-task-card",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/CodeEx222/dsh-task-card",
+    "description": "文本优先任务卡框架：任务数据是 git 里的 Markdown，配一个可选的 DSH 只读看板插件。",
+    "description_zh": "文本优先任务卡框架：任务数据是 git 里的 Markdown，配一个可选的 DSH 只读看板插件。",
+    "capabilities": [
+      "coding",
+      "git"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 6,
+    "license": "MIT"
+  },
+  {
     "id": "academic-research-graph",
     "name": "academic-research-graph",
     "type": "skill",
@@ -3764,6 +3834,39 @@
     "status": "active",
     "verified": false,
     "stars": 5
+  },
+  {
+    "id": "dsh-progress-2",
+    "name": "dsh-progress",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/HimLeoing/dsh-progress",
+    "description": "Task progress for DeepSeek Harness. Local execution evidence, teammate progress, and optional AI observations.",
+    "description_zh": "Task progress for DeepSeek Harness. Local execution evidence, teammate progress, and optional AI observations.",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 5,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-creative-taste-showcase",
+    "name": "dsh-creative-taste-showcase",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/QiNuoTu/dsh-creative-taste-showcase",
+    "description": "六个审美技能与十二个像素展示，含可试玩游戏与中文插件 | Six taste skills, twelve pixel showcases, a playable game and a DSH plugin.",
+    "description_zh": "六个审美技能与十二个像素展示，含可试玩游戏与中文插件 | Six taste skills, twelve pixel showcases, a playable game and a DSH plugin.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 5,
+    "license": "MIT"
   },
   {
     "id": "agent-skills",
@@ -6646,6 +6749,23 @@
     "license": "MIT"
   },
   {
+    "id": "dsh-purge-plus-4",
+    "name": "dsh-purge-plus",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/Nadims29/dsh-purge-plus",
+    "description": "Unlock DeepSeek Harness with this plugin: 83 host patches, 27-layer self-checks, prompt/rule/skill management, full-page sidebar settings.",
+    "description_zh": "Unlock DeepSeek Harness with this plugin: 83 host patches, 27-layer self-checks, prompt/rule/skill management, full-page sidebar settings.",
+    "capabilities": [
+      "coding",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 3,
+    "license": "MIT"
+  },
+  {
     "id": "3d-fabric",
     "name": "3d-fabric",
     "type": "skill",
@@ -9214,6 +9334,125 @@
     "verified": false,
     "stars": 2,
     "license": "Apache-2.0"
+  },
+  {
+    "id": "dsh-grill-deck",
+    "name": "dsh-grill-deck",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/ZYL-star-source/dsh-grill-deck",
+    "description": "It bundles the grilling, grill-me and grill-with-docs skills behind a selector built on DSH's native option cards. You stop typing answers one by one; you click them.",
+    "description_zh": "It bundles the grilling, grill-me and grill-with-docs skills behind a selector built on DSH's native option cards. You stop typing answers one by one; you click them.",
+    "capabilities": [
+      "coding",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "skills-6",
+    "name": "skills",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/astrakhantseva/skills",
+    "description": "Навыки DeepSeek Harness для оценки недвижимости",
+    "description_zh": "Навыки DeepSeek Harness для оценки недвижимости",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "tidy-up-your-thoughts",
+    "name": "tidy-up-your-thoughts",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/Uniterra-Solutions/tidy-up-your-thoughts",
+    "description": "Six skills that take a vague idea to a cited report and diagrams — Socratic questioning, lens-based refine, mermaid visualisation, report writing, text diagnosis, and retrospection on the process itself. Packaged for Hermes Agent, Muse, Claude Code, Codex and Grok Build.",
+    "description_zh": "Six skills that take a vague idea to a cited report and diagrams — Socratic questioning, lens-based refine, mermaid visualisation, report writing, text diagnosis, and retrospection on the process itself. Packaged for Hermes Agent, Muse, Claude Code, Codex and Grok Build.",
+    "capabilities": [
+      "coding",
+      "multi-agent",
+      "multimodal",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-swarm-2",
+    "name": "dsh-swarm",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/AiLunSin/dsh-swarm",
+    "description": "Controlled agent swarm for DeepSeek Harness: task market, isolated worktrees, review gates, and a three-level token budget.",
+    "description_zh": "Controlled agent swarm for DeepSeek Harness: task market, isolated worktrees, review gates, and a three-level token budget.",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-skill-switchboard",
+    "name": "dsh-skill-switchboard",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/ZZR-rui-997/dsh-skill-switchboard",
+    "description": "Sidebar skill switchboard for the DSH web client: list your own skills, switch model/user invocation, check and fix spec problems, edit SKILL.md, import, move, tag, and restore deleted ones.",
+    "description_zh": "Sidebar skill switchboard for the DSH web client: list your own skills, switch model/user invocation, check and fix spec problems, edit SKILL.md, import, move, tag, and restore deleted ones.",
+    "capabilities": [
+      "coding",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2
+  },
+  {
+    "id": "pdd-software-development",
+    "name": "pdd-software-development",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/Uniterra-Solutions/pdd-software-development",
+    "description": "PDD (Proposition-Driven Development) — eleven skills for business-first specs, typed task decomposition and flow-level verification, packaged for Hermes Agent, Muse, Claude Code, Codex and Grok Build.",
+    "description_zh": "PDD (Proposition-Driven Development) — eleven skills for business-first specs, typed task decomposition and flow-level verification, packaged for Hermes Agent, Muse, Claude Code, Codex and Grok Build.",
+    "capabilities": [
+      "coding",
+      "multi-agent",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-mac-island",
+    "name": "dsh-Mac-island",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/Daaaaavid-zhou/dsh-Mac-island",
+    "description": "macOS dynamic island as a DSH plugin: music control, scrolling lyrics, drag-to-AirDrop, calendar, weather, and live DSH task progress in the notch.",
+    "description_zh": "macOS dynamic island as a DSH plugin: music control, scrolling lyrics, drag-to-AirDrop, calendar, weather, and live DSH task progress in the notch.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
   },
   {
     "id": "academic-research-skills-dsh",
@@ -18119,6 +18358,630 @@
     "description_zh": "Official DeepSeek Harness (dsh) plugin for Solgrid — discover and run paid third-party tools and skills with zero setup.",
     "capabilities": [
       "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "one-person-hedge-fund",
+    "name": "one-person-hedge-fund",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/leecyno1/one-person-hedge-fund",
+    "description": "金融投决会 Agent 协作系统：并行投研、动态推理画布、可配置 Soul/Memory/Skills，支持外部 Agent、大模型与 LLMVK 群体知识库。",
+    "description_zh": "金融投决会 Agent 协作系统：并行投研、动态推理画布、可配置 Soul/Memory/Skills，支持外部 Agent、大模型与 LLMVK 群体知识库。",
+    "capabilities": [
+      "coding",
+      "memory",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-ui-web-1",
+    "name": "dsh-UI-web",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/MFWTW/dsh-UI-web",
+    "description": "工作流UI弹窗",
+    "description_zh": "工作流UI弹窗",
+    "capabilities": [
+      "coding",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-plugin-cnki-assist",
+    "name": "dsh-plugin-cnki-assist",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/violin-i/dsh-plugin-cnki-assist",
+    "description": "知网(CNKI)文献工作流助手 for DeepSeek Harness：检索链接生成 + 题录导出解析",
+    "description_zh": "知网(CNKI)文献工作流助手 for DeepSeek Harness：检索链接生成 + 题录导出解析",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-task-center-1",
+    "name": "dsh-task-center",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/Platato-DA/dsh-task-center",
+    "description": "Scheduled Agent execution for DeepSeek Harness: per-task models, workspaces, durable run history and artifacts. Community plugin · public beta.",
+    "description_zh": "Scheduled Agent execution for DeepSeek Harness: per-task models, workspaces, durable run history and artifacts. Community plugin · public beta.",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "BSD-3-Clause"
+  },
+  {
+    "id": "dsh-ppt-master-1",
+    "name": "dsh-ppt-master",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/DASHAN-0079/dsh-ppt-master",
+    "description": "把 PPT Master（上游 v6.8.0，MIT）的整套 skill 原样封装成一个 DeepSeek Harness 插件（bundle）：装进任意一台装了 DSH 的机器，/ppt-master 就能用，生成的仍然是原生可编辑的 .pptx。",
+    "description_zh": "把 PPT Master（上游 v6.8.0，MIT）的整套 skill 原样封装成一个 DeepSeek Harness 插件（bundle）：装进任意一台装了 DSH 的机器，/ppt-master 就能用，生成的仍然是原生可编辑的 .pptx。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-canvas-2",
+    "name": "dsh-canvas",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/aiShuiJiaoDeXioShou/dsh-canvas",
+    "description": "Figma-style infinite canvas for DeepSeek Harness with an AI UI design skill, open JSON schema, design audit and image generation.",
+    "description_zh": "Figma-style infinite canvas for DeepSeek Harness with an AI UI design skill, open JSON schema, design audit and image generation.",
+    "capabilities": [
+      "coding",
+      "multimodal",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-cyberrelic",
+    "name": "dsh-CyberRelic",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/cyy0906/dsh-CyberRelic",
+    "description": "Cross-device sync for DeepSeek Harness: fish memory, skills, plugin settings, tasks and workspaces. Folder or WebDAV channel, optional AES-256-GCM passphrase, one-click install to DSH Go over USB.",
+    "description_zh": "Cross-device sync for DeepSeek Harness: fish memory, skills, plugin settings, tasks and workspaces. Folder or WebDAV channel, optional AES-256-GCM passphrase, one-click install to DSH Go over USB.",
+    "capabilities": [
+      "coding",
+      "memory"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "audio-transcript-skill",
+    "name": "audio-transcript-skill",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/chengfeiai/audio-transcript-skill",
+    "description": "把录音转成可点时间码回听的交互纪要：本地 mlx-whisper 转写 + 双栏阅读器 + 六套皮肤（WorkBuddy 版 Skill）",
+    "description_zh": "把录音转成可点时间码回听的交互纪要：本地 mlx-whisper 转写 + 双栏阅读器 + 六套皮肤（WorkBuddy 版 Skill）",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-az8",
+    "name": "dsh-az8",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/simonxluo/dsh-az8",
+    "description": "AZ8 Studio generation plugin for DeepSeek Harness: in-chat image/video generation via the az8 CLI with quote gate, run journal, asset panel and skill packs",
+    "description_zh": "AZ8 Studio generation plugin for DeepSeek Harness: in-chat image/video generation via the az8 CLI with quote gate, run journal, asset panel and skill packs",
+    "capabilities": [
+      "coding",
+      "multimodal",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "mont-bidcopilot",
+    "name": "mont-BidCopilot",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/royrao2007/mont-BidCopilot",
+    "description": "Dual-mode tender and bid drafting engine for DeepSeek Harness: 32 callable mont_* tools, code-enforced compliance (T-B1 to T-B5), offline Chinese policy library, rejection-item checks, multi-lot outlines, task progress, human gates with tamper-evident audit chain, pure-JS .docx export.",
+    "description_zh": "Dual-mode tender and bid drafting engine for DeepSeek Harness: 32 callable mont_* tools, code-enforced compliance (T-B1 to T-B5), offline Chinese policy library, rejection-item checks, multi-lot outlines, task progress, human gates with tamper-evident audit chain, pure-JS .docx export.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-visual-reply",
+    "name": "dsh-visual-reply",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/MYiYang/dsh-visual-reply",
+    "description": "Rich visual replies for DeepSeek Harness: a visual_render tool plus a sandboxed in-conversation figure (title, chart, provenance) and a bundled skill that decides when a figure earns its place.",
+    "description_zh": "Rich visual replies for DeepSeek Harness: a visual_render tool plus a sandboxed in-conversation figure (title, chart, provenance) and a bundled skill that decides when a figure earns its place.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-skill-order",
+    "name": "dsh-skill-order",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/yjnmedia/dsh-skill-order",
+    "description": "DSH 技能控制（别名技能管家）：分组排序、行内改名、导入本机目录或 zip，改完斜杠菜单立刻生效。",
+    "description_zh": "DSH 技能控制（别名技能管家）：分组排序、行内改名、导入本机目录或 zip，改完斜杠菜单立刻生效。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-skill-center-3",
+    "name": "dsh-skill-center",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/double-coding-lab/dsh-skill-center",
+    "description": "DeepSeek Harness plugin: a skill center to browse, install, import and manage Agent Skills.",
+    "description_zh": "DeepSeek Harness plugin: a skill center to browse, install, import and manage Agent Skills.",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-conch",
+    "name": "dsh-conch",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/4Nz/dsh-conch",
+    "description": "Connect DSH with local Claude Code, Codex, and Antigravity sessions to track progress, relay messages, and hand off tasks across agents.",
+    "description_zh": "Connect DSH with local Claude Code, Codex, and Antigravity sessions to track progress, relay messages, and hand off tasks across agents.",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "dsh-gitpub",
+    "name": "dsh-gitpub",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/QSH2/dsh-gitpub",
+    "description": "GitHub 安全发布工具（DSH 插件）：仓库检查、Release 校验、Actions 发版工作流、设置页与内置多文件指南。",
+    "description_zh": "GitHub 安全发布工具（DSH 插件）：仓库检查、Release 校验、Actions 发版工作流、设置页与内置多文件指南。",
+    "capabilities": [
+      "coding",
+      "git"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-edge-pilot",
+    "name": "dsh-edge-pilot",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/3309602454/dsh-edge-pilot",
+    "description": "Drive the system Microsoft Edge from DeepSeek Harness: observe, click, type, scroll, screenshot, save-as, download, and replay saved skills.",
+    "description_zh": "Drive the system Microsoft Edge from DeepSeek Harness: observe, click, type, scroll, screenshot, save-as, download, and replay saved skills.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-taxscale",
+    "name": "dsh-taxscale",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/flying-ovaltine/dsh-taxscale",
+    "description": "TaxScale for DeepSeek Harness: enterprise and individual tax compliance diagnosis, voucher review, and tax computation/filing — three bundled skills.",
+    "description_zh": "TaxScale for DeepSeek Harness: enterprise and individual tax compliance diagnosis, voucher review, and tax computation/filing — three bundled skills.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-skill-eval-1",
+    "name": "dsh-skill-eval",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/carlslin/dsh-skill-eval",
+    "description": "Skill execution telemetry, scoring and evidence-backed advice for DeepSeek Harness",
+    "description_zh": "Skill execution telemetry, scoring and evidence-backed advice for DeepSeek Harness",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-confluence",
+    "name": "dsh-confluence",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/liujia1128/dsh-confluence",
+    "description": "A DeepSeek Harness bundle that puts Atlassian Confluence into every DSH session: 29 typed confluence_* tools, a confluence skill, and a Settings page for the connection and the write policy.",
+    "description_zh": "A DeepSeek Harness bundle that puts Atlassian Confluence into every DSH session: 29 typed confluence_* tools, a confluence skill, and a Settings page for the connection and the write policy.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-agent-behavior-analyst",
+    "name": "dsh-agent-behavior-analyst",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/Iwen-source/dsh-agent-behavior-analyst",
+    "description": "A skill to diagnose AI agent session logs (DSH v4 / generic JSONL): goal drift, wasted retries, tool inefficiency, context decay, constraint loss - evidence-anchored fixes (R01-R20).",
+    "description_zh": "A skill to diagnose AI agent session logs (DSH v4 / generic JSONL): goal drift, wasted retries, tool inefficiency, context decay, constraint loss - evidence-anchored fixes (R01-R20).",
+    "capabilities": [
+      "coding",
+      "context",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-link",
+    "name": "dsh-link",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/lsit27/dsh-link",
+    "description": "Cross-device DSH mesh: signed messaging, task dispatch, session continuity and collaboration across DSH instances.",
+    "description_zh": "Cross-device DSH mesh: signed messaging, task dispatch, session continuity and collaboration across DSH instances.",
+    "capabilities": [
+      "coding",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-task-panel-local",
+    "name": "dsh-task-panel-local",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/heiyedehen/dsh-task-panel-local",
+    "description": "脚本与计划：只看、不乱动的计划任务与脚本面板——列出本机 Windows 计划任务和你指定的目录里的脚本，能手动跑一次、看日志尾巴；不起停、不删除。Scripts & Schedules: a read-only panel for Windows scheduled tasks and your script folders — run one by hand, peek at the log tail.",
+    "description_zh": "脚本与计划：只看、不乱动的计划任务与脚本面板——列出本机 Windows 计划任务和你指定的目录里的脚本，能手动跑一次、看日志尾巴；不起停、不删除。Scripts & Schedules: a read-only panel for Windows scheduled tasks and your script folders — run one by hand, peek at the log tail.",
+    "capabilities": [
+      "coding",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-diagram-design-1",
+    "name": "dsh-diagram-design",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/BNViking/dsh-diagram-design",
+    "description": "Self-provisioning DeepSeek Harness bundle for the diagram-design skill: 52 diagram types, draw.io/Mermaid import, SVG/PNG/PDF export, inline diagrams in chat.",
+    "description_zh": "Self-provisioning DeepSeek Harness bundle for the diagram-design skill: 52 diagram types, draw.io/Mermaid import, SVG/PNG/PDF export, inline diagrams in chat.",
+    "capabilities": [
+      "coding",
+      "multimodal"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-team-room",
+    "name": "dsh-team-room",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/fubai-fenzhi/dsh-team-room",
+    "description": "DSH team room as a plugin: chat, tasks, release requests, members, ownership and unread receipts, mounted on DSH webServer.",
+    "description_zh": "DSH team room as a plugin: chat, tasks, release requests, members, ownership and unread receipts, mounted on DSH webServer.",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-mobile-agent-remote",
+    "name": "DSH-Mobile-Agent-Remote",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/GamePlayer-1001/DSH-Mobile-Agent-Remote",
+    "description": "DSH Mobile-Agent Remote: phone console for DeepSeek Harness — send tasks, watch progress, get notifications and approve actions from your phone. Independent; not affiliated with or endorsed by DeepSeek.",
+    "description_zh": "DSH Mobile-Agent Remote: phone console for DeepSeek Harness — send tasks, watch progress, get notifications and approve actions from your phone. Independent; not affiliated with or endorsed by DeepSeek.",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-response-injector",
+    "name": "dsh-response-injector",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/aaaLittleCloud/dsh-response-injector",
+    "description": "Arm a canned reply for the next user turn in DeepSeek Harness: it is returned verbatim without calling the model. Simple mode adds a bar under the composer; free mode stages thinking, code, file and skill steps like Scratch blocks. Zero runtime dependencies.",
+    "description_zh": "Arm a canned reply for the next user turn in DeepSeek Harness: it is returned verbatim without calling the model. Simple mode adds a bar under the composer; free mode stages thinking, code, file and skill steps like Scratch blocks. Zero runtime dependencies.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-phone-link",
+    "name": "dsh-phone-link",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/Whx060401/dsh-phone-link",
+    "description": "Phone control for DeepSeek Harness: scannable QR panel, automatic Cloudflare tunnel, and phone tasks that continue your most recently used session.",
+    "description_zh": "Phone control for DeepSeek Harness: scannable QR panel, automatic Cloudflare tunnel, and phone tasks that continue your most recently used session.",
+    "capabilities": [
+      "coding",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-im-debox",
+    "name": "dsh-im-debox",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/agrnk0110-create/dsh-im-debox",
+    "description": "Connect DeBox private chats and groups to DeepSeek Harness as an in-process IM channel: send a message to run a DSH task and get the answer back in the same chat.",
+    "description_zh": "Connect DeBox private chats and groups to DeepSeek Harness as an in-process IM channel: send a message to run a DSH task and get the answer back in the same chat.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-skill-shelf",
+    "name": "dsh-skill-shelf",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/Yituojuanjuana/dsh-skill-shelf",
+    "description": "DSH 技能中枢插件（本地开发分支持久化）",
+    "description_zh": "DSH 技能中枢插件（本地开发分支持久化）",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-progress-union",
+    "name": "dsh-progress-union",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/drscrewdriver/dsh-progress-union",
+    "description": "进度结合原型：board 槽位真相源 × 鲸程时间/ETA 引擎，并向压缩类插件暴露只读 progressAnchor 三层锚点（service + HTTP 双平面）。基于 l3j3y3/dsh-progress-board (MIT) 与 uuhihj/task-progress-bar (MIT)。",
+    "description_zh": "进度结合原型：board 槽位真相源 × 鲸程时间/ETA 引擎，并向压缩类插件暴露只读 progressAnchor 三层锚点（service + HTTP 双平面）。基于 l3j3y3/dsh-progress-board (MIT) 与 uuhihj/task-progress-bar (MIT)。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-task-notify-6",
+    "name": "dsh-task-notify",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/pinb9668/dsh-task-notify",
+    "description": "每个回合结束后，把 任务概要 + 耗时 + token 消耗 推送到你配置的群机器人；",
+    "description_zh": "每个回合结束后，把 任务概要 + 耗时 + token 消耗 推送到你配置的群机器人；",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-plugin-slide-studio",
+    "name": "dsh-plugin-slide-studio",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/z1roce/dsh-plugin-slide-studio",
+    "description": "Dual-mode HTML2PPTX presentation studio plugin & skill for DeepSeek Harness (dsh)",
+    "description_zh": "Dual-mode HTML2PPTX presentation studio plugin & skill for DeepSeek Harness (dsh)",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "pointpdf-builder",
+    "name": "pointPdf-builder",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/zz19940402/pointPdf-builder",
+    "description": "This repository is also a DeepSeek Harness skill bundle (pointpdf-dsh). Install it with:",
+    "description_zh": "This repository is also a DeepSeek Harness skill bundle (pointpdf-dsh). Install it with:",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "linwei-prompt-enhancer",
+    "name": "linwei-prompt-enhancer",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/clwforluv-cloud/linwei-prompt-enhancer",
+    "description": "DSH 插件：把随手写的草稿改写成带边界的任务书 | Rewrites composer drafts into bounded task briefs (goal / facts / scope / red lines / acceptance / cadence / decision points)",
+    "description_zh": "DSH 插件：把随手写的草稿改写成带边界的任务书 | Rewrites composer drafts into bounded task briefs (goal / facts / scope / red lines / acceptance / cadence / decision points)",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-antigravity-mode",
+    "name": "dsh-antigravity-mode",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/Ringophilia/dsh-antigravity-mode",
+    "description": "DeepSeek Harness native mode plugin for delegating tasks to local Antigravity CLI (agy)",
+    "description_zh": "DeepSeek Harness native mode plugin for delegating tasks to local Antigravity CLI (agy)",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-skill-hub-1",
+    "name": "dsh-skill-hub",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/xiaoen-07/dsh-skill-hub",
+    "description": "Skills and plugins panel for DeepSeek Harness: list skills and plugins, get per-conversation skill suggestions, activate a skill by inlining it, search, re-detect, enable/disable and remove bundles.",
+    "description_zh": "Skills and plugins panel for DeepSeek Harness: list skills and plugins, get per-conversation skill suggestions, activate a skill by inlining it, search, re-detect, enable/disable and remove bundles.",
+    "capabilities": [
+      "coding",
+      "search",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-douyin-open-cli",
+    "name": "dsh-douyin-open-cli",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/zjy365/dsh-douyin-open-cli",
+    "description": "Douyin Open CLI connector plugin for DeepSeek Harness (dsh): managed CLI installation, QR account login, skills & tools",
+    "description_zh": "Douyin Open CLI connector plugin for DeepSeek Harness (dsh): managed CLI installation, QR account login, skills & tools",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-task-inbox",
+    "name": "dsh-task-inbox",
+    "type": "skill",
+    "category": "learning",
+    "repository": "https://github.com/CJYLZS/dsh-task-inbox",
+    "description": "Turn a DeepSeek Harness conversation into a file-driven worker for another agent: tasks arrive as files, the harness does the work, and only the summary goes back.",
+    "description_zh": "Turn a DeepSeek Harness conversation into a file-driven worker for another agent: tasks arrive as files, the harness does the work, and only the summary goes back.",
+    "capabilities": [
+      "coding",
+      "multi-agent"
     ],
     "status": "active",
     "verified": false,

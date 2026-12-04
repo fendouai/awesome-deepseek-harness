@@ -1,6 +1,6 @@
 ---
 title: "Tutorials & Learning"
-description: "DeepSeek Harness (dsh) 精选 tutorials & learning：🔥 Top 10 与完整列表（207 条）。"
+description: "DeepSeek Harness (dsh) 精选 tutorials & learning：🔥 Top 10 与完整列表（228 条）。"
 keywords: "deepseek harness, dsh, tutorials learning, plugin, awesome"
 ---
 # Tutorials & Learning
@@ -30,10 +30,10 @@ keywords: "deepseek harness, dsh, tutorials learning, plugin, awesome"
 | 9 | [dshfind](resources/dshfind.md) | ⭐200 | DSH 原理学习、插件市场与最佳实践：从 Cordis 论文逐章精读到插件自动聚合市场。 | ✅ 活跃 |
 | 10 | [NamiDSH](resources/namidsh.md) | ⭐189 | 对照 DeepSeek Harness 的迷你学习项目：迷你版 Cordis + 迷你版 DSH + 网页端 Agent | ✅ 活跃 |
 
-## 完整列表（207）
+## 完整列表（228）
 
 
-**学习（207）**
+**学习（228）**
 
 | 项目 | 星数 | 说明 | 状态 |
 |---|---|---|---|
@@ -89,20 +89,24 @@ keywords: "deepseek harness, dsh, tutorials learning, plugin, awesome"
 | [dsh-learning-mode](resources/dsh-learning-mode.md) | ⭐6 | A DeepSeek Harness (DSH) agent preset that teaches while coding — concrete scenario-grounded explanations, Socratic guidance, and TODO(你) practice blanks, modeled on Claude Code's Learning output style. 学习模式 | ✅ 活跃 |
 | [arch-lens](resources/arch-lens.md) | ⭐5 | 一个基于代码事实的，ai画图、ai 讲解的代码架构学习台插件(An AI drawing and AI explanation code architecture learning platform plugin) | ✅ 活跃 |
 | [dsh-docs-panel](resources/dsh-docs-panel.md) | ⭐5 | DSH WebUI 里的「随身手册」：全局 Markdown 笔记，任何工作区随时可读。 | ✅ 活跃 |
+| [dsh-doubao-signin](resources/dsh-doubao-signin.md) | ⭐5 | DeepSeek Harness 豆包（Doubao）插件与本机 OpenAI/Anthropic 兼容网关：支持 15 模型、无痕低留痕对话、多账号池与桌面端安全签到（无 Playwright）。⚠️ 仅限个人学习与技术研究，严禁用于任何违法违规行为，一切后果由使用者自负；部分核心实现技术保留不予公开。 | ✅ 活跃 |
 | [dsh-learn-everything](resources/dsh-learn-everything.md) | ⭐5 | 费曼学习模式：教→复述→评判→重讲循环，渲染为富 HTML 课程卡片。 | ✅ 活跃 |
 | [mini-dsh](resources/mini-dsh.md) | ⭐5 | 🚀 Educational & minimalist DeepSeek Harness (DSH) architecture implementation powered by Cordis microkernel. 极简版 DeepSeek Harness 架构实现与学习指南。 | ✅ 活跃 |
+| [dsh-deeptutor-study](resources/dsh-deeptutor-study.md) | ⭐4 | 把 Deeptutor 变成 DSH 的学习模式：深度讲解、出题判分、写书、知识库与错题本等 | ✅ 活跃 |
 | [dsh-plugin-lookatstudy](resources/dsh-plugin-lookatstudy.md) | ⭐4 | dsh community plugin: turn any markdown/folder/GitHub learning repo into a guided AI-tutor course (gated skill tree, BKT mastery, SM-2 reviews) inside DeepSeek Harness | ✅ 活跃 |
 | [dsh-qfish](resources/dsh-qfish.md) | ⭐4 | DSH-QQ bot 插件（OneBot v11 / NapCat）for DeepSeek Harness：人设、记忆、心情、学习表、联网、看b站，自带网页控制台。 | ✅ 活跃 |
 | [dsh-zju-lecture-note](resources/dsh-zju-lecture-note.md) | ⭐4 | 让 dsh 拉取智云课堂字幕及课件并整理课程学习资料 | ✅ 活跃 |
 | [gitlearnos](resources/gitlearnos.md) | ⭐4 | Git-native AI learning OS with a GitLearnOS-exclusive DeepSeek Harness panel, targeted practice, local RAG, and learner-owned memory. | ✅ 活跃 |
 | [kitten-punch-screenwriting](resources/kitten-punch-screenwriting.md) | ⭐4 | kitten-punch-screenwriting，是生产级中文编剧创作与剧本诊断系统，覆盖概念超短片、短片、电影长片、剧集/连续剧与竖屏短剧/微短剧。内置主角驱动因果、场景价值转折、潜台词、中文去AI味、故事状态机、人物知识边界、关系连续性、承诺-兑现机制、14道证据式QC、单调修复与长篇记忆快照，支持从零开发、续写、改戏、对白打磨与剧本医生诊断。 | ✅ 活跃 |
 | [mini-deepseek-harness-python](resources/mini-deepseek-harness-python.md) | ⭐4 | Educational re-implementation of DeepSeek Harness in pure Python stdlib — event sourcing, plugin bus, agent loop. For learning only. | ✅ 活跃 |
+| [Nautilus](resources/nautilus.md) | ⭐4 | The learning layer for DeepSeek Harness — cross-session memory, group chat, external experts, compounding skill cards, and a whitebox dashboard. Same model, better with use.DeepSeek Harness 的「学习层」：跨会话记忆、微聊群、外置专家、可复利技能卡与白箱观测。同一模型，越用越熟练。 | ✅ 活跃 |
 | [avoid-ai-writing-cn](resources/avoid-ai-writing-cn.md) | ⭐3 | 知乎"去AI味写作技巧"社区免费提供：中文写作去 AI 味插件。说"去掉AI味"即重写，说"写的不错"自动学习新 AI 词。 | ✅ 活跃 |
 | [deepseek-servant](resources/deepseek-servant.md) | ⭐3 | 基于 DeepSeek Harness 的自主 AI 助理插件，支持目标规划、持续执行、多 Agent 协作、任务接续、故障恢复与技能学习。 | ✅ 活跃 |
 | [dsh-course-assistant](resources/dsh-course-assistant.md) | ⭐3 | DeepSeek Harness 插件：课程文件（PPTX/PDF/DOCX/MD）→ 目录识别 · 分章知识点 · B 站网课推荐 · Markdown/PDF 学习报告 | ✅ 活跃 |
 | [dsh-cx-learn](resources/dsh-cx-learn.md) | ⭐3 | DSH 插件：超星学习通自动看课（CDP 驱动真实 Chromium） | ✅ 活跃 |
 | [dsh-deeptutor](resources/dsh-deeptutor.md) | ⭐3 | Learning assistant extension for DeepSeek Harness (dsh): brings DeepTutor tutoring to your agent — deep explanations, self-test questions, learning paths, personal knowledge-base search (RAG), and note archiving. | 面向 DeepSeek Harness 的学习辅助扩展:为 agent 接入 DeepTutor 辅导能力 —— 深度讲解、自测题、学习路径规划、个人知识库检索(RAG)与笔记归档。 | ✅ 活跃 |
 | [dsh-english-cards](resources/dsh-english-cards.md) | ⭐3 | Save English learning cards while interacting with DeepSeek Harness. 在DeepSeek Harness里使用英文时，自动保存英语学习卡片，利用和Agent的日常交互提高英语。 | ✅ 活跃 |
+| [dsh-novel-image](resources/dsh-novel-image.md) | ⭐3 | 脑海里的角色和场景，终于可以变成看得见的画面。从小说正文提取角色与场景设定，保留原文依据；用多种格式编写生图提示词，导入图片后还能让 AI 帮你分析、修改和完善。管理角色设定图、角色变体与参考素材，学习自己喜欢的视觉风格，还能设计小说封面、排版书名。支持连接 ComfyUI 和 OpenAI 兼容服务。设定由你掌控，画面由你决定。 | ✅ 活跃 |
 | [dsh-okf-memory](resources/dsh-okf-memory.md) | ⭐3 | dsh-okf-memory: 会话记忆 → OKF 知识沉淀插件(神经自我学习驱动)。Session-to-OKF memory plugin: predictive recall, uncertainty-driven capture, reinforcement feedback, consolidation & forgetting. | ✅ 活跃 |
 | [dsh-plugin-companion-memory](resources/dsh-plugin-companion-memory.md) | ⭐3 | DSH 情感陪伴记忆插件：人也记不住每次闲聊。主动学习用户画像，提炼你在意、会自己记住的经历；三层渐进披露、缓存与总结复用。 | ✅ 活跃 |
 | [dsh-plugin-dev-tutorial](resources/dsh-plugin-dev-tutorial.md) | ⭐3 | 《从 0 到 1 开发 DSH Plugin》—— 完整教程，从概念到实战，从小白到大神，11 章 55,000 字，26 个可运行代码文件。 | ✅ 活跃 |
@@ -113,16 +117,21 @@ keywords: "deepseek harness, dsh, tutorials learning, plugin, awesome"
 | [dsh-study-coach](resources/dsh-study-coach.md) | ⭐3 | DSH 的学习教练插件：把一门课拆成知识地图，逐单元记掌握度、排每日任务，并给学生一个看得见进度的网页面板。 | ✅ 活跃 |
 | [learning-skills](resources/learning-skills.md) | ⭐3 | Learning skills for Codex and DeepSeek Harness: course notes, conceptual explanations, and self-contained lectures. | ✅ 活跃 |
 | [Project-Memory-Agent](resources/project-memory-agent.md) | ⭐3 | Project Memory gives coding agents a single, trustworthy memory for a software repository — so they stop re-learning the same facts and stop writing conflicting "memory" files. | ✅ 活跃 |
+| [tomato-todo](resources/tomato-todo.md) | ⭐3 | 番茄 Todo：基于 Rust、Tauri 与 TypeScript 的原生桌面专注与学习规划应用，提供番茄钟、专注保护、任务/习惯/课表/应试规划、本地资料库与随包学习助手，数据保存在本机。 | ✅ 活跃 |
 | [agent-feedback-loop](resources/agent-feedback-loop.md) | ⭐2 | Local prompt-time feedback learning for | ✅ 活跃 |
+| [aimcram-agent](resources/aimcram-agent.md) | ⭐2 | AimCram 学习库生成 Agent：DeepSeek Harness 插件 + CLI（学习库包生成/校验/组包） | ✅ 活跃 |
 | [De-AI-Writing-Skill](resources/de-ai-writing-skill.md) | ⭐2 | De-AI Writing · 中文写作去 AI 味总控｜中文写作去 AI 味总控。两大功能：①修改已有文章——先定文体，再把 AI 生成感量化为客观指标（词表密度、句式重复率、模板腔密度、结构指纹），逐处核对后给改写方案，附完整性守卫；②从零生成文案——先逐步与用户确认文体、文风、受众、篇幅等全部要素，严禁擅自推测补料，确认完才动笔。判定标准分层：主矛盾（结论先行、防御性写作、伪排比、细节不服务上下文）优先于次要矛盾（词表句式）。覆盖七大类中文文体（实用说明、专业论证、商务事务、营销转化、叙事创作、社交表达、法规制度）四十余个子类。触发词：去 AI 味、降 AI 率、AI 感、太像 AI 写的、人机味、不像人话、润色、改写、humanize、论文降AI率、公众号文案、帮 | ✅ 活跃 |
 | [deepseek-protocol-doctor](resources/deepseek-protocol-doctor.md) | ⭐2 | 检查 DeepSeek 工具循环、reasoning_content、严格 schema 与捕获的 SSE，也可作为 DSH 插件。 | ✅ 活跃 |
 | [dsh-agent-memory](resources/dsh-agent-memory-3.md) | ⭐2 | Self-evolving memory for DeepSeek Harness: capture → dream consolidation → retrieval injection → evolve. User profile, project memory, correction learning, resume narrative — with provenance back to the replayable session log. 自进化记忆插件。 | ✅ 活跃 |
+| [dsh-better-wps-for-study](resources/dsh-better-wps-for-study.md) | ⭐2 | 面向大学学习的 DeepSeek Harness（DSH）插件：一份 Markdown 提纲一次成稿，直接输出 16:9 PPTX、可编辑 Word 与 PDF。梁的受力/剪力/弯矩图、桁架内力、公式、分子结构式、实验数据图表、机械电子示意图全部由算法求解并自动校核（每次返回 checks[] 与可引用的数值），图与数不会互相打架。另含由文档提炼 PPT、实验报告抬头表单、正文字体（楷体/宋体/黑体/Times）与关键词搜图。安装：dsh plugin --profile web add dsh-better-wps-for-study。依赖随包，Windows x64 离线可用；不含任何学校专用模板。 | ✅ 活跃 |
 | [dsh-coding-plugin](resources/dsh-coding-plugin.md) | ⭐2 | 代码学习插件 — DSH 动态 Cordis 插件：悬浮窗代码编辑器/多语言执行/课程关卡评判/分析直投对话 | ✅ 活跃 |
 | [dsh-companion-one](resources/dsh-companion-one.md) | ⭐2 | 自包含 DSH 陪伴插件：五区可塑人格、七层记忆、上下文压缩、记忆合并、B 站文风学习、陪伴分寸与心声；零额外模型调用，省 token。A self-contained DSH companion plugin: five-region persona, seven-layer memory, compression, memory merge, style learning, token-frugal by design. | ✅ 活跃 |
 | [dsh-habit](resources/dsh-habit.md) | ⭐2 | Self-learning habit engine for DeepSeek Harness: correction signals, threshold judgment, two-level human gate · 自学习习惯引擎：观察纠正信号、阈值判断、两级人工门控 | ✅ 活跃 |
 | [dsh-hermes-memory](resources/dsh-hermes-memory-1.md) | ⭐2 | DSH (DeepSeek Harness) agent preset + plugin: Hermes-style cross-session memory & autonomous skill learning. | ✅ 活跃 |
 | [dsh-homeassistant](resources/dsh-homeassistant.md) | ⭐2 | DSH 插件：用 Home Assistant 接管米家（小米智能家居）设备 —— 灯 / 空调 / 风扇 / 红外遥控，带设置页与完整教程。 | ✅ 活跃 |
+| [dsh-learning-coach](resources/dsh-learning-coach.md) | ⭐2 | Plan-driven learning coach for DeepSeek Harness: per-subject plans, runnable acceptance checks, and mistake tracking. | ✅ 活跃 |
 | [dsh-memory_rollout](resources/dsh-memory-rollout.md) | ⭐2 | DSH 的每个会话都从零开始。你开一个新会话，Agent 不知道上一轮定了什么、你偏好什么、踩过哪些坑。dsh-memory_rollout 给 Agent 一份有组织、只在必要时才写的持久记忆：事实、偏好、决策、项目笔记能跨会话活下来，并在需要时被想起、给出来源。 | ✅ 活跃 |
+| [dsh-novel-punctuation](resources/dsh-novel-punctuation.md) | ⭐2 | 从你喜欢的小说和你的作品中，学习独特的标点习惯。写前生成标点简报，写后检查全文，支持按章批量体检、指纹对比和规则调整。无论是分号、破折号、对话提示语，还是省略号、引号和括号，都可以按照你的标点指纹进行调整。只改标点，不改字词，每条修改都能单独撤销。全程本地运行，不联网、不调用模型，语料不保存整本原文。规范硬错误始终保留，不会因为个人偏好而被忽略。 | ✅ 活跃 |
 | [dsh-plugin-context-trim](resources/dsh-plugin-context-trim.md) | ⭐2 | 会话注入门控：按会话裁剪注入模型的 skill / tool / 提示词段落 · Per-session injection gate for DeepSeek Harness (dsh) | ✅ 活跃 |
 | [dsh-plugin-tomato-todo](resources/dsh-plugin-tomato-todo.md) | ⭐2 | 番茄 Todo：DeepSeek Harness (DSH) 插件形态的专注与学习工具——整站番茄皮肤、番茄钟与专注保护、任务/课表/应试教育、本地资料库索引，数据全在本机（TypeScript 核心 + Node runtime + Rust 原生守卫）。 | ✅ 活跃 |
 | [dsh-ppap-check](resources/dsh-ppap-check.md) | ⭐2 | 给供应商质量/质量工程师：按 PPAP 手册与提交等级核对生产件批准（PPAP）资料的要素齐备与版本填写。 PPAP submission level and element check. | ✅ 活跃 |
@@ -132,6 +141,7 @@ keywords: "deepseek harness, dsh, tutorials learning, plugin, awesome"
 | [dsh-red-alert](resources/dsh-red-alert.md) | ⭐2 | A real Red Alert 2 AI battlefield plugin for DeepSeek Harness with fog-safe control, live DSH Chat, and post-match learning. | ✅ 活跃 |
 | [dsh-seekword](resources/dsh-seekword.md) | ⭐2 | 捕获英语生词 · AI 驱动的生词预习与闪卡学习 dsh 插件：多来源捕获（粘贴/YouTube 字幕/本地字幕/网页）→ agent 筛选制卡 → 单词本面板。移植自 SeekWord。deepseek harness插件，先学再看（Pre-exposure）：从任意语言内容里先捕获高价值生词、生成学习卡片，再带着上下文去阅读/观看——学得更快、记得更牢。 | ✅ 活跃 |
 | [dsh-talent-tree](resources/dsh-talent-tree.md) | ⭐2 | DeepSeek Harness 插件：把想学的知识拆成游戏天赋树，学会一个点亮一个 · A game-like learning talent tree for DeepSeek Harness | ✅ 活跃 |
+| [dsh-video-lecture-note](resources/dsh-video-lecture-note.md) | ⭐2 | DeepSeek Harness 插件：把 B 站 / YouTube 学习视频整理成带图讲义，字幕与语音识别全部在本机完成 | ✅ 活跃 |
 | [dsh-video-to-notes](resources/dsh-video-to-notes.md) | ⭐2 | Opt-in DeepSeek Harness skill bundle that turns course, lecture, tutorial, documentary, meeting, and talk videos into structured study notes. | ✅ 活跃 |
 | [dsh-zhihu-tools](resources/dsh-zhihu-tools.md) | ⭐2 | 知乎数据开放平台 DSH 静态双面插件:17工具+精美卡片+串行化限流。QQ群1017854502 https://qm.qq.com/q/RAHJuyhQQ | ✅ 活跃 |
 | [omni-learning-anything](resources/omni-learning-anything.md) | ⭐2 | Omni Learning Anything: portable Agent Skill for personalized learning plans and daily PDF lessons. 通用学习助手。 | ✅ 活跃 |
@@ -145,16 +155,21 @@ keywords: "deepseek harness, dsh, tutorials learning, plugin, awesome"
 | [deepseek-harness-leetcode](resources/deepseek-harness-leetcode.md) | ⭐1 | LeetCode Hot 100 learning plugin for DeepSeek Harness (DSH): lessons, sandboxed judge, AI tutor, spaced review, and an AI agent that adds LeetCode problems from a plain description. 力扣热题 100 学习插件。 | ✅ 活跃 |
 | [deepseek-harness-plugins](resources/deepseek-harness-plugins-5.md) | ⭐1 | Personal DeepSeek Harness plugins, designs, and learning notes | ✅ 活跃 |
 | [DeepSeek-Harness-Principles-and-Practice](resources/deepseek-harness-principles-and-practice.md) | ⭐1 | DeepSeek Harness 插件开发实战 —— 从零到一编写 Harness 插件的结构化教程，基于官方 65+ 篇文档整理而成，包含完整代码示例与实战案例。插件经理prd模式可以让agent先生成需求文档，随后进行插件生成 | ✅ 活跃 |
+| [deepseek-v4-1-1017-flash](resources/deepseek-v4-1-1017-flash.md) | ⭐1 | deepseek-v4-1-1017-flash runs the DeepSeek V4.1 1017 Flash model in a local desktop chat pane with 1M-token thread routing, raw vision inputs, OpenRouter fallback, and Ollama sessions. | ✅ 活跃 |
 | [dsh-academic-research-plugin](resources/dsh-academic-research-plugin.md) | ⭐1 | DeepSeek Harness 学术研究插件：文献核验、论据核验表、复现记录与投稿前准入门槛（11 个工具 + 3 个方法论 skill，零运行时依赖）。Literature verification, claim–source register, reproduction runs and pre-submission gates. | ✅ 活跃 |
 | [dsh-agent-growth](resources/dsh-agent-growth.md) | ⭐1 | 大肥鱼成长插件：让 AI 从真实素材中学习、形成选题、复盘作品并积累可追溯记忆。适用于 DeepSeek Harness，可自定义角色。 | ✅ 活跃 |
+| [dsh-ai-study-kit](resources/dsh-ai-study-kit.md) | ⭐1 | AI 学习教练 for DeepSeek Harness：五个学习教练 skill + 内嵌答题学习台（首页/答题/闪卡/全景），直读学习项目 examples/ 源 JSON、原子写回 progress.json，无需单独起服务。 | ✅ 活跃 |
 | [dsh-attune](resources/dsh-attune.md) | ⭐1 | 让 DSH 根据当前情境生成小测试，在确认、纠正和删除中学习协作偏好。 | ✅ 活跃 |
 | [dsh-autodidact](resources/dsh-autodidact.md) | ⭐1 | Go learn it instead of guessing — task-driven self-education for DeepSeek Harness. 8 keyless engines, WeChat / Bilibili / academic search. Zero cookies, no browser automation. · 不会就去学：给 DeepSeek Harness 的任务驱动自学能力（行为技能 + 数据源 + 本地知识库） | ✅ 活跃 |
 | [dsh-become-human](resources/dsh-become-human.md) | ⭐1 | 面向 DSH Web 的单会话自主 Agent：人格、分层记忆、自主学习、任务看板、目标推进与主动交流；Web 与 IM 共享会话。Apache-2.0，测试版本，尚未开发完成。 | ✅ 活跃 |
 | [dsh-besson-tools](resources/dsh-besson-tools.md) | ⭐1 | DSH 插件（bundle 形态）：北山Besson Minecraft 模组开发教程 7 工具 — 适配 DSH 0.2.1-rc.2+，插件栏一键安装 | ✅ 活跃 |
 | [dsh-bili-lesson](resources/dsh-bili-lesson.md) | ⭐1 | 星火课堂 — DSH 插件：B 站少儿科普片库 + 每周排片 + 课卡答题 + 错题本 + 勋章盲盒 + 家长锁 | Spark Classroom — a DSH plugin for curated Bilibili learning: weekly schedule, quiz cards, mistakes review, medals, parent lock | ✅ 活跃 |
+| [dsh-burp-mcp](resources/dsh-burp-mcp.md) | ⭐1 | DeepSeek Harness 的 Burp MCP 插件：默认通过 Burp Proxy 发送测试请求，可选原扩展 HTTP API，附中文使用手册。 | ✅ 活跃 |
+| [dsh-chaoxing](resources/dsh-chaoxing.md) | ⭐1 | DSH plugin: reads a whole Chaoxing assignment, answers it, fills the options and blanks, then stops before Submit. 学习通答题填充，永不提交。 | ✅ 活跃 |
 | [dsh-code-taste](resources/dsh-code-taste.md) | ⭐1 | 让鲸鱼持续学习你的代码品味、审美风格和各种习惯 | ✅ 活跃 |
 | [dsh-connect-deveco](resources/dsh-connect-deveco.md) | ⭐1 | 非官方 DSH 插件，通过本地 opencode-deveco 代理使用 DevEco Code 的 GLM 模型，提供状态胶囊、启停/重启、华为登录登出与看门狗。仅供个人学习研究。 | ✅ 活跃 |
 | [dsh-continue](resources/dsh-continue-2.md) | ⭐1 | DeepSeek Harness plugin for fail-closed network recovery, recommended answers, decision learning, and unattended continuation. | ✅ 活跃 |
+| [dsh-control-study-workbench](resources/dsh-control-study-workbench.md) | ⭐1 | 把测控→控制考研的学习流程做成 DSH 插件：五个右侧栏面板、15 个功能开关、7 个学习技能与可移植工作台模板。 | ✅ 活跃 |
 | [dsh-desk-pet-yami](resources/dsh-desk-pet-yami.md) | ⭐1 | DSH 桌面宠物插件 — 金色暗影 Yami（To Love-Ru）皮肤版。非营利，仅供学习交流，侵权请联系下架。 | ✅ 活跃 |
 | [dsh-dev](resources/dsh-dev.md) | ⭐1 | DeepSeek Harness 扩展开发脚手架：dshdev CLI（agent preset / 插件 bundle / MCP 一键生成与校验）+ Claude Code 中文导航 Skill。Complements official tutorials, no restating. | ✅ 活跃 |
 | [dsh-diagnostic-tutor](resources/dsh-diagnostic-tutor.md) | ⭐1 | Diagnosis-first AI learning runtime for DeepSeek Harness — map what you need, learn interactively, and move to the next best step. | ✅ 活跃 |
@@ -168,6 +183,7 @@ keywords: "deepseek harness, dsh, tutorials learning, plugin, awesome"
 | [dsh-gongwei](resources/dsh-gongwei.md) | ⭐1 | 工作日打卡 + 每日学习记录 + 周报。DeepSeek Harness 插件，可选接入 dsh-pet 桌宠。 | ✅ 活跃 |
 | [Dsh-gpt-auto-proxy](resources/dsh-gpt-auto-proxy.md) | ⭐1 | 把自有订阅凭证在本机转成 OpenAI 兼容接口的 DSH 插件；非官方项目，与任何上游服务无关联，仅供个人学习研究。 | ✅ 活跃 |
 | [dsh-gui-handoff](resources/dsh-gui-handoff.md) | ⭐1 | A DeepSeek Harness skill: hand a command-line-verified operation over to the user's GUI — drive it once, verify with ground truth, hand back a self-contained illustrated tutorial. | ✅ 活跃 |
+| [dsh-hindsight-workbench](resources/dsh-hindsight-workbench.md) | ⭐1 | Hindsight 记忆工作台｜为 DeepSeek Harness 提供跨会话长期记忆、选择性学习、任务复盘、Skill 草稿和 AI 知识库。 | ✅ 活跃 |
 | [dsh-idle-scholar](resources/dsh-idle-scholar.md) | ⭐1 | Idle-time micro-learning for DeepSeek Harness: turns agent waiting gaps into study cards. Ships English, Japanese, and 法考 (Chinese National Judicial Examination) seed decks; extensible with JSON course packs. | ✅ 活跃 |
 | [dsh-illustrated-teaching](resources/dsh-illustrated-teaching.md) | ⭐1 | 图解教学：DeepSeek Harness 插件——把任何知识点自动渲染成精美图解画廊（8 套小红书科普风模板，专为本科学习设计） | ✅ 活跃 |
 | [dsh-incidental-learn](resources/dsh-incidental-learn.md) | ⭐1 | 在日常与 Agent 协作中顺手攒经验、沉淀个人技能库的 DeepSeek Harness 插件（对话末尾低调学习卡 + 后台自动存档 + 右侧边聊边学） | ✅ 活跃 |
@@ -194,6 +210,7 @@ keywords: "deepseek harness, dsh, tutorials learning, plugin, awesome"
 | [dsh-plugin-tutorial](resources/dsh-plugin-tutorial-1.md) | ⭐1 | Hands-on, screenshot-rich bilingual guide to DeepSeek Harness plugin development. DSH 插件开发实战指南（中英双语，全真实截图）。 | ✅ 活跃 |
 | [dsh-plugin-yushe](resources/dsh-plugin-yushe.md) | ⭐1 | 鱼社（dafeiyu / 大肥鱼）：点几下，就能养一条自己的大肥鱼。DSH 插件，可视化引导、一键配置，孵一条会聊天、会成长、会去 B站学习的 AI 鱼 | ✅ 活跃 |
 | [dsh-plugin-zhuoyu-ppt](resources/dsh-plugin-zhuoyu-ppt.md) | ⭐1 | DeepSeek Harness plugin · 琢玉PPT工坊：用川大模板从零做学术汇报 PPT（模板继承、四级字号、逐页参考文献、逐页渲染自检），零第三方运行时依赖 | ✅ 活跃 |
+| [dsh-plugin-zove-poses](resources/dsh-plugin-zove-poses.md) | ⭐1 | 任意姿势 POSE STUDIO —— DeepSeek Harness 插件：姿势库 + 本地 ComfyUI(Qwen-Image 2.1) 出图，内置交互式教程 | ✅ 活跃 |
 | [dsh-plugins-examples](resources/dsh-plugins-examples.md) | ⭐1 | DeepSeek Harness 本地插件开发示例 - 学习如何创建自定义 DSH 插件 | ✅ 活跃 |
 | [dsh-preset-scaffold](resources/dsh-preset-scaffold.md) | ⭐1 | DeepSeek Harness Agent 预设：从零搭建标准化、可运行、可验证的项目骨架（架构师人设 + 六套模板资产 + 严格初始化流程）。 | ✅ 活跃 |
 | [dsh-project-knowledge-review](resources/dsh-project-knowledge-review.md) | ⭐1 | 中文 DSH 知识复习插件：有证据才回答、资料缺失提醒补充学习视频。 | ✅ 活跃 |
@@ -216,6 +233,7 @@ keywords: "deepseek harness, dsh, tutorials learning, plugin, awesome"
 | [dsh-tcm-xueli](resources/dsh-tcm-xueli.md) | ⭐1 | 装上以后，DSH 里多出一个「中医 · 经方（学习版）」预设，功能：点评现有处方， 问诊，辨证，讲方讲穴，治则与调护，会话归档。只讲思路，不给剂量，不出处方笺。npm 包名 dsh-tcm-xueli。 | ✅ 活跃 |
 | [dsh-teach-me](resources/dsh-teach-me.md) | ⭐1 | DeepSeek Harness 教学模式：交互课程、练习评估与学习档案 | ✅ 活跃 |
 | [DSH-Translate](resources/dsh-translate-2.md) | ⭐1 | English translation and learning plugin for DeepSeek Harness: bilingual reasoning, selection translation, composer polish, offline dictionary, pronunciation, vocabulary notebook | ✅ 活跃 |
+| [dsh-tutorflow](resources/dsh-tutorflow.md) | ⭐1 | 一次一个知识点、一个问题地教，本地绘制数学 SVG，并把学习进度写在本机。DeepSeek Harness 插件。 | ✅ 活跃 |
 | [dsh-video-studio-skill](resources/dsh-video-studio-skill.md) | ⭐1 | DeepSeek Harness 技能插件：用代码从零生成中文视频。  写剧本 → edge-tts 旁白 → 实测时长排时间轴 → 提示点驱动配乐与音效 → PIL 或浏览器逐帧渲染 → ffmpeg 编码 → 采样级混音 → 四层质检（容器 / 信号 / 时间 / 页面）+ 四道新闸 （渲前资源预检 G0 / 词级时间戳 G10 / 全片 VMAF G11 / ASR 回读 G12）。 零素材、可复现、可断点续跑、可脚本化验收；装成插件后，整片生产流程随技能一起进入每个会话。 | ✅ 活跃 |
 | [dsh-volc-mem0](resources/dsh-volc-mem0.md) | ⭐1 | 为 DeepSeek Harness（DSH）接入火山引擎 Mem0，支持跨会话记忆、自动召回、后台学习与经验自进化，并提供多项目管理和原生设置页面。 | ✅ 活跃 |
 | [dsh-Webroad](resources/dsh-webroad.md) | ⭐1 | DeepSeek Harness 手机访问一体化插件：设置页内嵌「📱 手机访问」，扫码即用（局域网+公网+固定域名），8 位 PIN 认证、零配置信任围栏；含 Tailscale Funnel 手动教程。 | ✅ 活跃 |
@@ -237,9 +255,12 @@ keywords: "deepseek harness, dsh, tutorials learning, plugin, awesome"
 | [prompt-spark](resources/prompt-spark.md) | ⭐1 | Prompt Spark · 提示词火花：DSH 原生提示词强化插件，支持可编辑预览、强化人格，以及经用户确认的项目级偏好学习；提供跨工具适配器。 | A native DSH prompt enhancer with editable previews, reusable personas, and user-confirmed project-scoped preference learning, plus cross-tool adapters. | ✅ 活跃 |
 | [Repo_Tutor](resources/repo-tutor.md) | ⭐1 | An interactive repository learning tutor for DeepSeek Harness. Learn unfamiliar codebases through guided exploration, implementation-level explanations and adaptive questioning. | ✅ 活跃 |
 | [runtime-self-learning-harness](resources/runtime-self-learning-harness.md) | ⭐1 | Native DeepSeek Harness bundle for standalone long-term memory and provenance tools. | ✅ 活跃 |
+| [self-improvement-loop](resources/self-improvement-loop.md) | ⭐1 | Turn recurring Claude Code mistakes into reusable skills, hooks, rules and agents. Background learning, human-reviewed changes. | ✅ 活跃 |
+| [starhub-user-profile](resources/starhub-user-profile.md) | ⭐1 | DeepSeek Harness 的独立 AI 用户画像插件。从对话中学习用户的长期偏好与工作习惯，在每次新对话中读取最新画像，并支持在设置中查看、编辑、锁定和清空。 | ✅ 活跃 |
 | [technical-english-companion](resources/technical-english-companion.md) | ⭐1 | Technical English Companion · 专业英语术语伴学。帮助开发者在 Codex 和 DeepSeek Harness 的中文对话中学习专业英语。 | ✅ 活跃 |
 | [think-zh](resources/think-zh.md) | ⭐1 | 让 AI 的英文推理流实时变中文：75,353 句 DeepSeek 精修库随包、本地 1.8B 实时 + 7B 空闲校正的三层质量、OpenAI 兼容端点一键接入，数据不出你的显卡。MIT，附 22 条踩坑实录的智能体自举手册。 | ✅ 活跃 |
 | [tiaforge-plugins](resources/tiaforge-plugins.md) | ⭐1 | 西门子博途（TIA Portal）工程自动化的一套插件：五个工具技能 + 一个学习教练 + 四个斜杠指令 + 一条 MCP 连接。 | ✅ 活跃 |
+| [witty](resources/witty.md) | ⭐1 | Witty - 英语学习工具：逐句打字与翻译、阅读出题、AI 精读、作文训练（DSH 插件 + Electron 桌面版） | ✅ 活跃 |
 | [xiaofeiyu-academy](resources/xiaofeiyu-academy.md) | ⭐1 | 小肥鱼主导的AI学习台，针对小学生特化，可以学习挣小鱼干喂养我们的小肥鱼 | ✅ 活跃 |
 | [yanshifu-plugin-cn](resources/yanshifu-plugin-cn.md) | ⭐1 | 偃师傅八号：把《偃师傅的 SO-101 落地指南》等四份资料做成一个能问的 DSH 插件（中文版）。英文版见 yanshifu-plugin，尚未开放。 | ✅ 活跃 |
 | [DeepSeek Harness Brain](resources/deepseek-harness-brain.md) | – | 带来源引用的 Obsidian 知识库，包含浅显指南、架构笔记、可安装助手技能，以及 DeepSeek Harness 可移植性指南。 | ✅ 活跃 |

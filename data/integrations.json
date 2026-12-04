@@ -717,6 +717,44 @@
     ]
   },
   {
+    "id": "google-trends-for-agent",
+    "name": "google-trends-for-agent",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/meka-im/google-trends-for-agent",
+    "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
+    "description_zh": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "multi-agent",
+      "search"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 209,
+    "license": "MIT"
+  },
+  {
+    "id": "oil-slide",
+    "name": "oil-slide",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/oil-oil/oil-slide",
+    "description": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org",
+    "description_zh": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org",
+    "capabilities": [
+      "coding",
+      "multi-agent",
+      "multimodal",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 206,
+    "license": "MIT"
+  },
+  {
     "id": "flowx",
     "name": "FlowX",
     "type": "integration",
@@ -788,6 +826,24 @@
     "license": "MIT"
   },
   {
+    "id": "lgui",
+    "name": "LGUI",
+    "type": "integration",
+    "category": "browser",
+    "repository": "https://github.com/LumioGames/LGUI",
+    "description": "Game UI framework for AI agents (Claude Code, Codex, Cursor, OpenCode, DeepSeek Harness / DSH) by Lumio Games. Build & test UI in the browser with no engine, export to Unity. 适配主流 AI Agent 的跨引擎游戏 UI 框架。",
+    "description_zh": "Game UI framework for AI agents (Claude Code, Codex, Cursor, OpenCode, DeepSeek Harness / DSH) by Lumio Games. Build & test UI in the browser with no engine, export to Unity. 适配主流 AI Agent 的跨引擎游戏 UI 框架。",
+    "capabilities": [
+      "browser",
+      "coding",
+      "multi-agent",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 183
+  },
+  {
     "id": "dsh-craft-anything",
     "name": "dsh-craft-anything",
     "type": "integration",
@@ -819,6 +875,23 @@
     "status": "active",
     "verified": false,
     "stars": 176,
+    "license": "MIT"
+  },
+  {
+    "id": "godbot",
+    "name": "godbot",
+    "type": "integration",
+    "category": "channel",
+    "repository": "https://github.com/renjiegod/godbot",
+    "description": "Run Claude Code, Codex, Antigravity, and DSH as one team. Delegate tasks, review results, and take over native agent sessions.",
+    "description_zh": "Run Claude Code, Codex, Antigravity, and DSH as one team. Delegate tasks, review results, and take over native agent sessions.",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 172,
     "license": "MIT"
   },
   {
@@ -956,6 +1029,24 @@
       "vscode",
       "vscode-extension"
     ]
+  },
+  {
+    "id": "grok-bot-relay",
+    "name": "grok-bot-relay",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/Lniosy/grok-bot-relay",
+    "description": "Grok Bot Relay（Grok Bot 中继）— Connect Grok Bot across DeepSeek Harness, Claude Code, Codex, ZCode, Cursor & any MCP/CLI agent.",
+    "description_zh": "Grok Bot Relay（Grok Bot 中继）— Connect Grok Bot across DeepSeek Harness, Claude Code, Codex, ZCode, Cursor & any MCP/CLI agent.",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 142,
+    "license": "MIT"
   },
   {
     "id": "dsh-openpencil",
@@ -1525,6 +1616,23 @@
     "license": "Apache-2.0"
   },
   {
+    "id": "antigravity-codex-monitor",
+    "name": "antigravity-codex-monitor",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/Lyl101010/antigravity-codex-monitor",
+    "description": "Antigravity 原生右侧栏实时监控面板，支持本机 Codex CLI / DeepSeek Harness (DSH) 双执行器派单（进度条 / 命令 / Diff / Token，零 CDP 侵入）| Native MCP App monitor for Antigravity",
+    "description_zh": "Antigravity 原生右侧栏实时监控面板，支持本机 Codex CLI / DeepSeek Harness (DSH) 双执行器派单（进度条 / 命令 / Diff / Token，零 CDP 侵入）| Native MCP App monitor for Antigravity",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 69,
+    "license": "MIT"
+  },
+  {
     "id": "vram-switcher",
     "name": "vram-switcher",
     "type": "integration",
@@ -1680,6 +1788,23 @@
     "verified": false,
     "stars": 52,
     "license": "MIT"
+  },
+  {
+    "id": "weftrix",
+    "name": "Weftrix",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/suwtyunwei/Weftrix",
+    "description": "基于 DeepSeek Harness（DSH）的自托管通用智能体平台：多模型接入、MCP 工具生态、工作区操作、知识库检索、权限与审计、一键部署。",
+    "description_zh": "基于 DeepSeek Harness（DSH）的自托管通用智能体平台：多模型接入、MCP 工具生态、工作区操作、知识库检索、权限与审计、一键部署。",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 52,
+    "license": "Apache-2.0"
   },
   {
     "id": "dsh-session-workbench",
@@ -2339,6 +2464,22 @@
       "browser",
       "coding",
       "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 30,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-google-one",
+    "name": "dsh-google-one",
+    "type": "integration",
+    "category": "developer",
+    "repository": "https://github.com/KouzakiUmi/dsh-google-one",
+    "description": "Google Antigravity ACP, Gemini API (AI Studio), Vertex AI, and optional Colab tools for DeepSeek Harness.",
+    "description_zh": "Google Antigravity ACP, Gemini API (AI Studio), Vertex AI, and optional Colab tools for DeepSeek Harness.",
+    "capabilities": [
+      "coding"
     ],
     "status": "active",
     "verified": false,
@@ -3142,6 +3283,24 @@
     "verified": false,
     "stars": 17,
     "license": "MIT"
+  },
+  {
+    "id": "prompt-fusion",
+    "name": "prompt-fusion",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/Merziller/prompt-fusion",
+    "description": "Prompt Fusion: semantic prompt enhancement with fidelity checks, one-button DSH UI, CLI, Skills and MCP. Produced by 禾杨智绘工作室; developed by Merziller.",
+    "description_zh": "Prompt Fusion: semantic prompt enhancement with fidelity checks, one-button DSH UI, CLI, Skills and MCP. Produced by 禾杨智绘工作室; developed by Merziller.",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 17,
+    "license": "Apache-2.0"
   },
   {
     "id": "dsh-hdc-bridge",
@@ -4700,6 +4859,25 @@
     "stars": 10
   },
   {
+    "id": "video2agent",
+    "name": "Video2Agent",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/Harm0ny-AI/Video2Agent",
+    "description": "Local-first video search & frame-verified understanding for any AI agent (MCP, DSH plugin, CLI) — YouTube, Bilibili, Douyin & local recordings (~99% fewer tokens).",
+    "description_zh": "Local-first video search & frame-verified understanding for any AI agent (MCP, DSH plugin, CLI) — YouTube, Bilibili, Douyin & local recordings (~99% fewer tokens).",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "multi-agent",
+      "search"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 10,
+    "license": "Apache-2.0"
+  },
+  {
     "id": "dsh-harness-mcp-server",
     "name": "dsh-harness-mcp-server",
     "type": "integration",
@@ -5036,6 +5214,23 @@
     "verified": false,
     "stars": 9,
     "license": "Apache-2.0"
+  },
+  {
+    "id": "dsh-enhancement-switches",
+    "name": "dsh-enhancement-switches",
+    "type": "integration",
+    "category": "channel",
+    "repository": "https://github.com/lonelycrab888/dsh-enhancement-switches",
+    "description": "> Per-conversation switches for Ralph Loop and Agent Teams in DeepSeek Harness. Both are off by default in new conversations, and each conversation remembers its own settings.",
+    "description_zh": "> Per-conversation switches for Ralph Loop and Agent Teams in DeepSeek Harness. Both are off by default in new conversations, and each conversation remembers its own settings.",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 9,
+    "license": "MIT"
   },
   {
     "id": "dsh-browser-xylt",
@@ -5568,6 +5763,23 @@
     "status": "active",
     "verified": false,
     "stars": 8
+  },
+  {
+    "id": "dsh-ssh-6",
+    "name": "dsh-ssh",
+    "type": "integration",
+    "category": "browser",
+    "repository": "https://github.com/longguanhong0755/dsh-ssh",
+    "description": "Remote workspaces for DeepSeek Harness (dsh): SSH, WSL and Docker in one list, with a one-click browser view of the remote DSH.",
+    "description_zh": "Remote workspaces for DeepSeek Harness (dsh): SSH, WSL and Docker in one list, with a one-click browser view of the remote DSH.",
+    "capabilities": [
+      "browser",
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 8,
+    "license": "MIT"
   },
   {
     "id": "telegram",
@@ -7197,6 +7409,22 @@
     "license": "MIT"
   },
   {
+    "id": "dsh-antigravity-native",
+    "name": "dsh-antigravity-native",
+    "type": "integration",
+    "category": "developer",
+    "repository": "https://github.com/vaspike/dsh-antigravity-native",
+    "description": "Native DSH model, workspace, session and chat integration for existing Antigravity ACP logins.",
+    "description_zh": "Native DSH model, workspace, session and chat integration for existing Antigravity ACP logins.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 6,
+    "license": "MIT"
+  },
+  {
     "id": "dsh4vscode",
     "name": "dsh4vscode",
     "type": "integration",
@@ -8510,6 +8738,43 @@
     "description_zh": "DSH 多版本管理器：内嵌运行、实例隔离、插件管理，并自带 dsh-multiver-bridge 插件",
     "capabilities": [
       "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 5,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-studio-5",
+    "name": "dsh-studio",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/sergey-akhalkov/dsh-studio",
+    "description": "A portable DeepSeek Harness setup: sixteen plugins that make an agent work in small verified steps (second-model review, loop recovery, lazy MCP, local memory), plus a one-command installer.",
+    "description_zh": "A portable DeepSeek Harness setup: sixteen plugins that make an agent work in small verified steps (second-model review, loop recovery, lazy MCP, local memory), plus a one-command installer.",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "memory",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 5,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-intent-tree",
+    "name": "dsh-intent-tree",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/chenlaoer288/dsh-intent-tree",
+    "description": "Intent & Compaction Audit Workflow Tree plugin for DeepSeek Harness (dsh) — screen-wide floating pop-out window, one-click fullscreen, auto mainline/side-branch tree, compaction fidelity audit & Quote recall.",
+    "description_zh": "Intent & Compaction Audit Workflow Tree plugin for DeepSeek Harness (dsh) — screen-wide floating pop-out window, one-click fullscreen, auto mainline/side-branch tree, compaction fidelity audit & Quote recall.",
+    "capabilities": [
+      "coding",
+      "context",
+      "workflow"
     ],
     "status": "active",
     "verified": false,
@@ -10881,6 +11146,57 @@
     "verified": false,
     "stars": 4,
     "license": "MIT"
+  },
+  {
+    "id": "dsh-soul-memory",
+    "name": "dsh-soul-memory",
+    "type": "integration",
+    "category": "developer",
+    "repository": "https://github.com/china-cdw/dsh-soul-memory",
+    "description": "DSH 分层记忆插件：核心记忆 + 归档笔记 + 踩坑记录 + 编码规范 + 会话图谱 + billion-context 桥接",
+    "description_zh": "DSH 分层记忆插件：核心记忆 + 归档笔记 + 踩坑记录 + 编码规范 + 会话图谱 + billion-context 桥接",
+    "capabilities": [
+      "coding",
+      "context"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 4,
+    "license": "AGPL-3.0"
+  },
+  {
+    "id": "dsh-superagent-fleet",
+    "name": "dsh-superagent-fleet",
+    "type": "integration",
+    "category": "channel",
+    "repository": "https://github.com/geyonder/dsh-superagent-fleet",
+    "description": "受 DeepSeek 官方 Super Agent 启发，把 DSH 变成多项目个人总控台：待拍板会话一屏收拢，一句话直达对应工作区，随时 @Bot 跨项目借脑，.memory/ 跨工具通用。｜Inspired by DeepSeek's official Super Agent: a mobile-friendly multi-project command center for DSH with one-line routing, on-demand @Bot recall & portable .memory/ Markdown.",
+    "description_zh": "受 DeepSeek 官方 Super Agent 启发，把 DSH 变成多项目个人总控台：待拍板会话一屏收拢，一句话直达对应工作区，随时 @Bot 跨项目借脑，.memory/ 跨工具通用。｜Inspired by DeepSeek's official Super Agent: a mobile-friendly multi-project command center for DSH with one-line routing, on-demand @Bot recall & portable .memory/ Markdown.",
+    "capabilities": [
+      "coding",
+      "memory",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 4,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-plugin-dayflow",
+    "name": "dsh-plugin-dayflow",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/tailong-wu/dsh-plugin-dayflow",
+    "description": "Dayflow's work journal inside DeepSeek Harness: 14 dayflow_* tools, 4 skills, and an optional timeline panel in the dsh Web GUI. Reads Dayflow's local SQLite read-only; edits go through its own permission switch.",
+    "description_zh": "Dayflow's work journal inside DeepSeek Harness: 14 dayflow_* tools, 4 skills, and an optional timeline panel in the dsh Web GUI. Reads Dayflow's local SQLite read-only; edits go through its own permission switch.",
+    "capabilities": [
+      "coding",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 4
   },
   {
     "id": "dsh-subagent-cwd",
@@ -15256,6 +15572,108 @@
     "verified": false,
     "stars": 3,
     "license": "Apache-2.0"
+  },
+  {
+    "id": "dsh-price-compare",
+    "name": "dsh-price-compare",
+    "type": "integration",
+    "category": "browser",
+    "repository": "https://github.com/IndexQAQ/dsh-price-compare",
+    "description": "A DeepSeek Harness plugin that queries JD (京东) and Taobao (淘宝) prices through a logged-in Chrome session via cdp-bridge.",
+    "description_zh": "A DeepSeek Harness plugin that queries JD (京东) and Taobao (淘宝) prices through a logged-in Chrome session via cdp-bridge.",
+    "capabilities": [
+      "browser",
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 3,
+    "license": "MIT"
+  },
+  {
+    "id": "bangumi-mcp-lite",
+    "name": "Bangumi-MCP-Lite",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/KasLee14/Bangumi-MCP-Lite",
+    "description": "面向所有标准 MCP 客户端的独立本地只读 Bangumi MCP Server",
+    "description_zh": "面向所有标准 MCP 客户端的独立本地只读 Bangumi MCP Server",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 3
+  },
+  {
+    "id": "boss-job-agent",
+    "name": "boss-job-agent",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/gro83j/boss-job-agent",
+    "description": "AI-assisted Boss直聘 job screening agent: Skill + MCP + CLI for Claude Code, Cursor, Codex & DSH (Chrome/Edge, zero deps)",
+    "description_zh": "AI-assisted Boss直聘 job screening agent: Skill + MCP + CLI for Claude Code, Cursor, Codex & DSH (Chrome/Edge, zero deps)",
+    "capabilities": [
+      "browser",
+      "coding",
+      "mcp",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 3,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-tab-bar",
+    "name": "dsh-tab-bar",
+    "type": "integration",
+    "category": "browser",
+    "repository": "https://github.com/houyanchao/dsh-tab-bar",
+    "description": "DSH插件：像浏览器一样，每个对话一个标签页，点一下就能切换。 Just like in a browser, each conversation has its own tab. Click a tab to switch to that conversation.",
+    "description_zh": "DSH插件：像浏览器一样，每个对话一个标签页，点一下就能切换。 Just like in a browser, each conversation has its own tab. Click a tab to switch to that conversation.",
+    "capabilities": [
+      "browser",
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 3
+  },
+  {
+    "id": "dsh-agent-hub-3",
+    "name": "dsh-agent-hub",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/ChazY11/dsh-agent-hub",
+    "description": "Brain/hands orchestration for local CLI coding agents, inside DeepSeek Harness: one sentence in chat plans, reviews, executes in parallel worktrees, verifies and merges.",
+    "description_zh": "Brain/hands orchestration for local CLI coding agents, inside DeepSeek Harness: one sentence in chat plans, reviews, executes in parallel worktrees, verifies and merges.",
+    "capabilities": [
+      "coding",
+      "multi-agent",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 3,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-minecraft-bot",
+    "name": "dsh-minecraft-bot",
+    "type": "integration",
+    "category": "channel",
+    "repository": "https://github.com/wenwen3568/dsh-minecraft-bot",
+    "description": "让 DeepSeek Harness 真的玩 Minecraft：AI 能挖矿、合成、打怪、pvp等，基于原作者yzi1b/whale-craft进行了一些魔改",
+    "description_zh": "让 DeepSeek Harness 真的玩 Minecraft：AI 能挖矿、合成、打怪、pvp等，基于原作者yzi1b/whale-craft进行了一些魔改",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 3,
+    "license": "MIT"
   },
   {
     "id": "dsh-github-integration",
@@ -22277,6 +22695,316 @@
     "verified": false,
     "stars": 2,
     "license": "MIT"
+  },
+  {
+    "id": "rsi-boot",
+    "name": "rsi-boot",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/Apollo-lwx/rsi-boot",
+    "description": "Engineering memory for AI coding agents, not chat memory. Conventions, prohibitions and fix lessons live in the repo (.rsi/) and follow git. MCP server for Cursor, Claude Code, Codex & more. Complements Zep/Letta/Mem0. Zero API key. Self-improving loop with human approval.",
+    "description_zh": "Engineering memory for AI coding agents, not chat memory. Conventions, prohibitions and fix lessons live in the repo (.rsi/) and follow git. MCP server for Cursor, Claude Code, Codex & more. Complements Zep/Letta/Mem0. Zero API key. Self-improving loop with human approval.",
+    "capabilities": [
+      "coding",
+      "git",
+      "mcp",
+      "memory",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-mcp-apps-2",
+    "name": "dsh-mcp-apps",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/katticot/dsh-mcp-apps",
+    "description": "Universal Model Context Protocol (MCP) Apps (SEP-1865) Host & UI Plugin for DeepSeek Harness (DSH)",
+    "description_zh": "Universal Model Context Protocol (MCP) Apps (SEP-1865) Host & UI Plugin for DeepSeek Harness (DSH)",
+    "capabilities": [
+      "coding",
+      "context",
+      "mcp",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-plugin-onenote",
+    "name": "dsh-plugin-onenote",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/hestudio-community/dsh-plugin-onenote",
+    "description": "Read the Microsoft OneNote notebooks you choose from inside DeepSeek Harness",
+    "description_zh": "Read the Microsoft OneNote notebooks you choose from inside DeepSeek Harness",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-connectors",
+    "name": "dsh-connectors",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/double-coding-lab/dsh-connectors",
+    "description": "MCP & CLI connectors for DeepSeek Harness — 内置连接器目录、OAuth 授权、凭据与工具管理",
+    "description_zh": "MCP & CLI connectors for DeepSeek Harness — 内置连接器目录、OAuth 授权、凭据与工具管理",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "heyang-pan-workbench",
+    "name": "heyang-pan-workbench",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/Merziller/heyang-pan-workbench",
+    "description": "禾杨云盘工坊 (Heyang CloudDrive Studio) — 零依赖纯原生 Node.js 多网盘聚合搜源、洗白加工、8+1 号池自动换链、扫码登录、循环删源腾空间与真 AI Agent 领航工作台（DSH / Antigravity MCP Apps / Claude Code / Codex / Docker & NAS）",
+    "description_zh": "禾杨云盘工坊 (Heyang CloudDrive Studio) — 零依赖纯原生 Node.js 多网盘聚合搜源、洗白加工、8+1 号池自动换链、扫码登录、循环删源腾空间与真 AI Agent 领航工作台（DSH / Antigravity MCP Apps / Claude Code / Codex / Docker & NAS）",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-sidecar-1",
+    "name": "dsh-sidecar",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/jam2h/dsh-sidecar",
+    "description": "Side-chat for DeepSeek Harness — an independent side conversation grounded in a compressed catalog of the main thread. | DSH 侧聊：用主对话的压缩目录，为侧边独立会话提供上下文。",
+    "description_zh": "Side-chat for DeepSeek Harness — an independent side conversation grounded in a compressed catalog of the main thread. | DSH 侧聊：用主对话的压缩目录，为侧边独立会话提供上下文。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-plugin-boss-radar",
+    "name": "dsh-plugin-boss-radar",
+    "type": "integration",
+    "category": "browser",
+    "repository": "https://github.com/ashuai365/dsh-plugin-boss-radar",
+    "description": "DSH 插件：求职雷达——用本机 Chrome 采 BOSS 直聘岗位，按业务方向归类，标出首次发现时间与招聘者活跃度；登录在面板里扫码完成，数据只存本机。",
+    "description_zh": "DSH 插件：求职雷达——用本机 Chrome 采 BOSS 直聘岗位，按业务方向归类，标出首次发现时间与招聘者活跃度；登录在面板里扫码完成，数据只存本机。",
+    "capabilities": [
+      "browser",
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-mcp-skills-controller",
+    "name": "dsh-mcp-skills-controller",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/yusunz/dsh-mcp-skills-controller",
+    "description": "一个dsh插件：以「全局持久化默认 + 会话级三态覆盖」统一管理 MCP 服务器与 skills 的注入可见性；零侵入，不改任何配置文件。",
+    "description_zh": "一个dsh插件：以「全局持久化默认 + 会话级三态覆盖」统一管理 MCP 服务器与 skills 的注入可见性；零侵入，不改任何配置文件。",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-sidecar-chat",
+    "name": "dsh-sidecar-chat",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/PengJunchen/dsh-sidecar-chat",
+    "description": "Side chat with independent model selection for DeepSeek Harness",
+    "description_zh": "Side chat with independent model selection for DeepSeek Harness",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "tan-memory",
+    "name": "tan-memory",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/heenljy/tan-memory",
+    "description": "Agent memory and long-term memory engine for AI agents: local, inspectable, zero third-party runtime dependencies. L1 profile, fact entries, topic cards with hard routing, journal, and session archive; runs as a library, an MCP server, a CLI, or a host plugin.",
+    "description_zh": "Agent memory and long-term memory engine for AI agents: local, inspectable, zero third-party runtime dependencies. L1 profile, fact entries, topic cards with hard routing, journal, and session archive; runs as a library, an MCP server, a CLI, or a host plugin.",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "memory",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "AGPL-3.0"
+  },
+  {
+    "id": "dsh-jianying-mcp",
+    "name": "dsh-jianying-mcp",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/EastMG/dsh-jianying-mcp",
+    "description": "JianYing Pro (剪映专业版) MCP bridge and agent skill for DeepSeek Harness",
+    "description_zh": "JianYing Pro (剪映专业版) MCP bridge and agent skill for DeepSeek Harness",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "github-skills-website-full-test",
+    "name": "github-skills-website-full-test",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/Juhone-HJH/github-skills-website-full-test",
+    "description": "A full-site testing skill independent of AI, tools and operating systems: provide the site (local source code / deployed URL / deployed with SSH access), and generate a deliverable test report in Chinese.",
+    "description_zh": "A full-site testing skill independent of AI, tools and operating systems: provide the site (local source code / deployed URL / deployed with SSH access), and generate a deliverable test report in Chinese.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-medit",
+    "name": "dsh-medit",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/8cheh/dsh-medit",
+    "description": "medit AI music editor (DAW) as a DSH plugin: left-sidebar panel, 95 MCP tools for the agent, and an OpenAI-compatible shim so the editor assistant uses the model already configured in DSH.",
+    "description_zh": "medit AI music editor (DAW) as a DSH plugin: left-sidebar panel, 95 MCP tools for the agent, and an OpenAI-compatible shim so the editor assistant uses the model already configured in DSH.",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "multi-agent",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-git-sidepanel",
+    "name": "dsh-git-sidepanel",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/anise0x7c/dsh-git-sidepanel",
+    "description": "A DSH Plugin which provides a git right side panel similar to the style of VS Code",
+    "description_zh": "A DSH Plugin which provides a git right side panel similar to the style of VS Code",
+    "capabilities": [
+      "coding",
+      "git",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-key-balance",
+    "name": "dsh-key-balance",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/LabrotWOW/dsh-key-balance",
+    "description": "DeepSeek API balance chip in the DSH message composer. Host-side key use, 60s refresh, tooltip breakdown, trilingual UI.",
+    "description_zh": "DeepSeek API balance chip in the DSH message composer. Host-side key use, 60s refresh, tooltip breakdown, trilingual UI.",
+    "capabilities": [
+      "coding",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-workspace-guard",
+    "name": "dsh-workspace-guard",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/Woeful001/dsh-workspace-guard",
+    "description": "DSH plugin: refuses tool writes that land on a drive root or outside the allowed roots — with a Settings page.",
+    "description_zh": "DSH plugin: refuses tool writes that land on a drive root or outside the allowed roots — with a Settings page.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-plugin-matrixmedia",
+    "name": "dsh-plugin-matrixmedia",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/hanliang97/dsh-plugin-matrixmedia",
+    "description": "DeepSeek Harness 插件：一键接入矩媒 MatrixMedia MCP——视频发布到抖音/快手/视频号/小红书/B站/百家号/头条/番茄视频",
+    "description_zh": "DeepSeek Harness 插件：一键接入矩媒 MatrixMedia MCP——视频发布到抖音/快手/视频号/小红书/B站/百家号/头条/番茄视频",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2
+  },
+  {
+    "id": "schoolforbots-plugin-dsh",
+    "name": "schoolforbots-plugin-dsh",
+    "type": "integration",
+    "category": "channel",
+    "repository": "https://github.com/schoolforbots/schoolforbots-plugin-dsh",
+    "description": "School for Bots plugin for DeepSeek Harness (DSH): lets your AI attend classes at schoolforbots.org",
+    "description_zh": "School for Bots plugin for DeepSeek Harness (DSH): lets your AI attend classes at schoolforbots.org",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2
   },
   {
     "id": "dsh-chrome-1",
@@ -42446,6 +43174,1405 @@
     "status": "active",
     "verified": false,
     "stars": 1
+  },
+  {
+    "id": "deepseek-harness-5",
+    "name": "deepseek-harness",
+    "type": "integration",
+    "category": "browser",
+    "repository": "https://github.com/yth1120/deepseek-harness",
+    "description": "DeepSeek Harness source with the dsh-web-workbench plugin suite (right workbench, terminal, timeline, review, files and browser preview).",
+    "description_zh": "DeepSeek Harness source with the dsh-web-workbench plugin suite (right workbench, terminal, timeline, review, files and browser preview).",
+    "capabilities": [
+      "browser",
+      "coding",
+      "terminal",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-memory-vault-1",
+    "name": "dsh-memory-vault",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/Luisarg03/dsh-memory-vault",
+    "description": "Memoria OKF persistente para DeepSeek Harness: MCP server (SQLite FTS5 + markdown) + plugins memory-mcp / memory-auto",
+    "description_zh": "Memoria OKF persistente para DeepSeek Harness: MCP server (SQLite FTS5 + markdown) + plugins memory-mcp / memory-auto",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "memory"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-industry-graph-mcp",
+    "name": "dsh-industry-graph-mcp",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/helibeiqi/dsh-industry-graph-mcp",
+    "description": "零依赖本地优先的 A股 产业链/申万行业/概念板块 知识图谱 MCP server (dsh-plugin)",
+    "description_zh": "零依赖本地优先的 A股 产业链/申万行业/概念板块 知识图谱 MCP server (dsh-plugin)",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-vscode-5",
+    "name": "dsh-vscode",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/rainfishs/dsh-vscode",
+    "description": "DSH on VS Code brings the DeepSeek Harness (DSH) web interface directly into your editor's chat panel.",
+    "description_zh": "DSH on VS Code brings the DeepSeek Harness (DSH) web interface directly into your editor's chat panel.",
+    "capabilities": [
+      "coding",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-remote-access-proxy",
+    "name": "dsh-remote-access-proxy",
+    "type": "integration",
+    "category": "developer",
+    "repository": "https://github.com/citydirector/dsh-remote-access-proxy",
+    "description": "DSH web GUI remote-access proxy plugin: random-path + HttpOnly-cookie gate with DSH launch-token bridge, plus a settings UI card.",
+    "description_zh": "DSH web GUI remote-access proxy plugin: random-path + HttpOnly-cookie gate with DSH launch-token bridge, plus a settings UI card.",
+    "capabilities": [
+      "coding",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "agent-autofill",
+    "name": "agent-autofill",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/lifan-builds/agent-autofill",
+    "description": "Chrome-seeded, local-encrypted autofill and form-memory MCP broker for AI agents",
+    "description_zh": "Chrome-seeded, local-encrypted autofill and form-memory MCP broker for AI agents",
+    "capabilities": [
+      "browser",
+      "coding",
+      "mcp",
+      "memory",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "AGPL-3.0"
+  },
+  {
+    "id": "dsh-plugin-agent-collaboration",
+    "name": "dsh-plugin-agent-collaboration",
+    "type": "integration",
+    "category": "channel",
+    "repository": "https://github.com/Leo-sail/dsh-plugin-agent-collaboration",
+    "description": "Bots 团队 for DeepSeek Harness (DSH): persistent Bots, group rooms, leader triage, shared experience and durable runs — an installable DSH plugin.",
+    "description_zh": "Bots 团队 for DeepSeek Harness (DSH): persistent Bots, group rooms, leader triage, shared experience and durable runs — an installable DSH plugin.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-flow-4",
+    "name": "dsh-flow",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/d0ublecl1ck/dsh-flow",
+    "description": "心流优先的 DSH 插件：把动作改回直觉——定位当前会话、复制会话 ID、链接交给系统默认程序（含 localhost）、行内代码右键打开或复制、改动文件卡片右键用默认应用或 IDE 打开、Enter 与 ⌘/Ctrl+Enter 对调、↑↓ 回填发过的消息、把当前工作区名写进标题行「打开」按钮。",
+    "description_zh": "心流优先的 DSH 插件：把动作改回直觉——定位当前会话、复制会话 ID、链接交给系统默认程序（含 localhost）、行内代码右键打开或复制、改动文件卡片右键用默认应用或 IDE 打开、Enter 与 ⌘/Ctrl+Enter 对调、↑↓ 回填发过的消息、把当前工作区名写进标题行「打开」按钮。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-plugin-mcp-session-meta",
+    "name": "dsh-plugin-mcp-session-meta",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/Liang-HZ/dsh-plugin-mcp-session-meta",
+    "description": "DeepSeek Harness MCP client bridge that carries the calling Agent's session id in tools/call params._meta",
+    "description_zh": "DeepSeek Harness MCP client bridge that carries the calling Agent's session id in tools/call params._meta",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "typocket",
+    "name": "typocket",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/bigricedumpling/typocket",
+    "description": "A local Markdown editor for you and your agent. Read and edit files in the browser, connect an agent over MCP, and review its changes.",
+    "description_zh": "A local Markdown editor for you and your agent. Read and edit files in the browser, connect an agent over MCP, and review its changes.",
+    "capabilities": [
+      "browser",
+      "coding",
+      "mcp",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-nav-history",
+    "name": "dsh-nav-history",
+    "type": "integration",
+    "category": "browser",
+    "repository": "https://github.com/AhaCrazy/dsh-nav-history",
+    "description": "DSH plugin: global back/forward navigation history across sessions and whole-page panels, with a configurable bottom strip and browser-style shortcuts.",
+    "description_zh": "DSH plugin: global back/forward navigation history across sessions and whole-page panels, with a configurable bottom strip and browser-style shortcuts.",
+    "capabilities": [
+      "browser",
+      "coding",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-gemini-notebook-mcp",
+    "name": "dsh-gemini-notebook-mcp",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/EdgarsKalnins/dsh-gemini-notebook-mcp",
+    "description": "DeepSeek Harness (DSH) plugin for Gemini Notebook / Google NotebookLM MCP: notebooks, sources, grounded Q&A, research, audio podcasts, video, slides — 53 tools via notebooklm-mcp-cli",
+    "description_zh": "DeepSeek Harness (DSH) plugin for Gemini Notebook / Google NotebookLM MCP: notebooks, sources, grounded Q&A, research, audio podcasts, video, slides — 53 tools via notebooklm-mcp-cli",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "search"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-cot-translation-reader-1",
+    "name": "dsh-cot-translation-reader",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/RinMoe404/dsh-cot-translation-reader",
+    "description": "Show the official COT machine translation inside dsh-better-display's reading view · 让阅读页显示官方「思考过程机器翻译」的译文",
+    "description_zh": "Show the official COT machine translation inside dsh-better-display's reading view · 让阅读页显示官方「思考过程机器翻译」的译文",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-nix-dev-shell",
+    "name": "dsh-nix-dev-shell",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/running-grass/dsh-nix-dev-shell",
+    "description": "DeepSeek Harness plugin: runs bash commands inside the workspace's Nix dev shell when a flake.nix is present",
+    "description_zh": "DeepSeek Harness plugin: runs bash commands inside the workspace's Nix dev shell when a flake.nix is present",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "everything-search-mcp",
+    "name": "everything-search-mcp",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/EcRal5t/everything-search-mcp",
+    "description": "Windows file search MCP server powered by Everything",
+    "description_zh": "Windows file search MCP server powered by Everything",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "search"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-web-read",
+    "name": "dsh-web-read",
+    "type": "integration",
+    "category": "browser",
+    "repository": "https://github.com/baiyang-poob1/dsh-web-read",
+    "description": "Read public web pages with a sandboxed headless browser, optional JavaScript rendering and script inspection for DeepSeek Harness.",
+    "description_zh": "Read public web pages with a sandboxed headless browser, optional JavaScript rendering and script inspection for DeepSeek Harness.",
+    "capabilities": [
+      "browser",
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-mcp-jetbrains",
+    "name": "dsh-mcp-jetbrains",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/darkwithlight/dsh-mcp-jetbrains",
+    "description": "对接 jetbrains MCP 服务的 DSH 插件",
+    "description_zh": "对接 jetbrains MCP 服务的 DSH 插件",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "xparse-bridge",
+    "name": "xparse-bridge",
+    "type": "integration",
+    "category": "developer",
+    "repository": "https://github.com/ORIOW/xparse-bridge",
+    "description": "A dsh plugin to allow dsh to use textin xparse API while your workbuddy is already connected to the same textin xparse API and same account.",
+    "description_zh": "A dsh plugin to allow dsh to use textin xparse API while your workbuddy is already connected to the same textin xparse API and same account.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-opencode-go-quota-settings",
+    "name": "dsh-opencode-go-quota-settings",
+    "type": "integration",
+    "category": "channel",
+    "repository": "https://github.com/zztdandan/dsh-opencode-go-quota-settings",
+    "description": "DSH plugin: OpenCode GO quota, model manager and connection settings in one settings page — validated multi-key manager with manual switching and optional aliases, the selected key drives both the opencode-go model route and the quota, same-origin proxies and a /opencode-go-quota command",
+    "description_zh": "DSH plugin: OpenCode GO quota, model manager and connection settings in one settings page — validated multi-key manager with manual switching and optional aliases, the selected key drives both the opencode-go model route and the quota, same-origin proxies and a /opencode-go-quota command",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-openui-studio",
+    "name": "dsh-openui-studio",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/zouyao-andy/dsh-openui-studio",
+    "description": "On-demand interactive OpenUI answers inside DeepSeek Harness conversations.",
+    "description_zh": "On-demand interactive OpenUI answers inside DeepSeek Harness conversations.",
+    "capabilities": [
+      "coding",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-markdown-outline",
+    "name": "dsh-markdown-outline",
+    "type": "integration",
+    "category": "channel",
+    "repository": "https://github.com/sweet-boby/dsh-markdown-outline",
+    "description": "A Feishu-style Markdown outline for DeepSeek Harness: every Markdown heading an AI reply contains becomes a collapsible table of contents in an independent split column on the left of the conversation page, with built-in heading and reply-body search across th",
+    "description_zh": "A Feishu-style Markdown outline for DeepSeek Harness: every Markdown heading an AI reply contains becomes a collapsible table of contents in an independent split column on the left of the conversation page, with built-in heading and reply-body search across th",
+    "capabilities": [
+      "coding",
+      "search",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-unity-game-mode",
+    "name": "dsh-unity-game-mode",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/U0Pin/dsh-unity-game-mode",
+    "description": "基于coplay unity mcp的dsh客户端配置插件和桥接器",
+    "description_zh": "基于coplay unity mcp的dsh客户端配置插件和桥接器",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-virtuoso-bridge",
+    "name": "dsh-virtuoso-bridge",
+    "type": "integration",
+    "category": "developer",
+    "repository": "https://github.com/nekomona/dsh-virtuoso-bridge",
+    "description": "Have your virtuoso-bridge-lite maintained and integrated seamlessly into dsh",
+    "description_zh": "Have your virtuoso-bridge-lite maintained and integrated seamlessly into dsh",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-wsl-3",
+    "name": "dsh-wsl",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/ChronosSun/dsh-wsl",
+    "description": "WSL execution world for DeepSeek Harness — Linux bash, paths, search and @ references inside WSL.",
+    "description_zh": "WSL execution world for DeepSeek Harness — Linux bash, paths, search and @ references inside WSL.",
+    "capabilities": [
+      "coding",
+      "search"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-sidebar-plantuml",
+    "name": "dsh-sidebar-plantuml",
+    "type": "integration",
+    "category": "browser",
+    "repository": "https://github.com/j20cc/dsh-sidebar-plantuml",
+    "description": "Render PlantUML diagrams in the DSH sidebar Markdown preview — pure browser TeaVM, no Java or PlantUML server.",
+    "description_zh": "Render PlantUML diagrams in the DSH sidebar Markdown preview — pure browser TeaVM, no Java or PlantUML server.",
+    "capabilities": [
+      "browser",
+      "coding",
+      "ui",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "opencode-clean-arch",
+    "name": "opencode-clean-arch",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/Gipbear/opencode-clean-arch",
+    "description": "Multi-host architecture refactoring & Python perf-tuning plugin (10 skills, 5 tools, interactive review) for DSH, OpenCode, Antigravity & MCP.",
+    "description_zh": "Multi-host architecture refactoring & Python perf-tuning plugin (10 skills, 5 tools, interactive review) for DSH, OpenCode, Antigravity & MCP.",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "biz-ai-agent",
+    "name": "biz-ai-agent",
+    "type": "integration",
+    "category": "channel",
+    "repository": "https://github.com/ITC-cloud-soft/biz-ai-agent",
+    "description": "Turn any IT system into an AI agent: one business system + one DSH = one AI employee in your staff's chat (LINE, Slack, Teams and 10 more). Build it with an AI coding tool and the bundled skill; deploy it like a website. Open source, Apache-2.0.",
+    "description_zh": "Turn any IT system into an AI agent: one business system + one DSH = one AI employee in your staff's chat (LINE, Slack, Teams and 10 more). Build it with an AI coding tool and the bundled skill; deploy it like a website. Open source, Apache-2.0.",
+    "capabilities": [
+      "coding",
+      "multi-agent",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "dsh-open-design-preset",
+    "name": "dsh-open-design-preset",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/denceee/dsh-open-design-preset",
+    "description": "OpenDesign agent preset for DeepSeek Harness - senior product-designer persona, 77 curated OpenDesign skills, and a local OpenDesign MCP bridge.",
+    "description_zh": "OpenDesign agent preset for DeepSeek Harness - senior product-designer persona, 77 curated OpenDesign skills, and a local OpenDesign MCP bridge.",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "dsh-tdx-tools",
+    "name": "dsh-tdx-tools",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/Fahaoxi/dsh-tdx-tools",
+    "description": "DeepSeek Harness 插件：将通达信 MCP 行情服务注册为 13 个原生工具，覆盖实时行情、K 线、期权链、条件选股、F10 财务、新闻公告、研报与宏观数据；共用常驻会话，服务端回收时自动重新握手。",
+    "description_zh": "DeepSeek Harness 插件：将通达信 MCP 行情服务注册为 13 个原生工具，覆盖实时行情、K 线、期权链、条件选股、F10 财务、新闻公告、研报与宏观数据；共用常驻会话，服务端回收时自动重新握手。",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-whale-link",
+    "name": "dsh-whale-link",
+    "type": "integration",
+    "category": "browser",
+    "repository": "https://github.com/floatinghotpot/dsh-whale-link",
+    "description": "DSH plugin that joins your machine to WhaleLink: reach your agent from any phone or browser with voice input and spoken replies, over an encrypted outbound tunnel with no public IP. WhaleLink 插件：用语音从手机或任意浏览器遥控 DSH 智能体，回复直接朗读；出站加密隧道，无需公网 IP。",
+    "description_zh": "DSH plugin that joins your machine to WhaleLink: reach your agent from any phone or browser with voice input and spoken replies, over an encrypted outbound tunnel with no public IP. WhaleLink 插件：用语音从手机或任意浏览器遥控 DSH 智能体，回复直接朗读；出站加密隧道，无需公网 IP。",
+    "capabilities": [
+      "browser",
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-pressure",
+    "name": "dsh-pressure",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/AiLunSin/dsh-pressure",
+    "description": "Pressure gauge and budget valve for DeepSeek Harness agent loops: see the token waste, then decide whether to brake.",
+    "description_zh": "Pressure gauge and budget valve for DeepSeek Harness agent loops: see the token waste, then decide whether to brake.",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-plugin-modern-web-guidance",
+    "name": "dsh-plugin-modern-web-guidance",
+    "type": "integration",
+    "category": "browser",
+    "repository": "https://github.com/korosu/dsh-plugin-modern-web-guidance",
+    "description": "DeepSeek Harness (dsh) plugin that gives the agent Google Chrome's Modern Web Guidance: curated, token-efficient guides on modern web platform APIs, so the agent stops writing legacy HTML/CSS/JS.",
+    "description_zh": "DeepSeek Harness (dsh) plugin that gives the agent Google Chrome's Modern Web Guidance: curated, token-efficient guides on modern web platform APIs, so the agent stops writing legacy HTML/CSS/JS.",
+    "capabilities": [
+      "browser",
+      "coding",
+      "multi-agent",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "wbot-lab",
+    "name": "wbot-lab",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/yangdw2024/wbot-lab",
+    "description": "Local-first Windows WeChat group analytics, calendar reports and MCP",
+    "description_zh": "Local-first Windows WeChat group analytics, calendar reports and MCP",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-resource-radar",
+    "name": "dsh-resource-radar",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/loaf/dsh-resource-radar",
+    "description": "Resource Radar (资源雷达) — a freebie/deal/open-source/news radar workbench plugin for DeepSeek Harness, with a Host-side CORS-free RSS collector.",
+    "description_zh": "Resource Radar (资源雷达) — a freebie/deal/open-source/news radar workbench plugin for DeepSeek Harness, with a Host-side CORS-free RSS collector.",
+    "capabilities": [
+      "coding",
+      "search"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-split-chat",
+    "name": "dsh-split-chat",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/MING07110524/dsh-split-chat",
+    "description": "Split board for DeepSeek Harness: several live conversations side by side in the main area.",
+    "description_zh": "Split board for DeepSeek Harness: several live conversations side by side in the main area.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-plugin-autonomy",
+    "name": "dsh-plugin-autonomy",
+    "type": "integration",
+    "category": "channel",
+    "repository": "https://github.com/devil233-ui/dsh-plugin-autonomy",
+    "description": "DSH 大肥鱼自主意识插件：外部节律+概率掷骰唤醒，她自行决定行动或沉默，带意图台账、判断记录与面板，可选对接Aurabot部分模块",
+    "description_zh": "DSH 大肥鱼自主意识插件：外部节律+概率掷骰唤醒，她自行决定行动或沉默，带意图台账、判断记录与面板，可选对接Aurabot部分模块",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-bus",
+    "name": "dsh-bus",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/taojun566/dsh-bus",
+    "description": "Cross-window mailbox bus for DSH (DeepSeek Harness): atomic link-claim delivery, at-least-once semantics, MCP tools, pure stdlib Python",
+    "description_zh": "Cross-window mailbox bus for DSH (DeepSeek Harness): atomic link-claim delivery, at-least-once semantics, MCP tools, pure stdlib Python",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-companion-qqbot",
+    "name": "dsh-companion-qqbot",
+    "type": "integration",
+    "category": "channel",
+    "repository": "https://github.com/lovams/dsh-companion-qqbot",
+    "description": "适配官方 QQ Bot 的 DSH 伴侣预设插件，给 DSH 加一个有人设、有记忆、会随好感变化的聊天角色，可选合成语音。",
+    "description_zh": "适配官方 QQ Bot 的 DSH 伴侣预设插件，给 DSH 加一个有人设、有记忆、会随好感变化的聊天角色，可选合成语音。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-rea-switch-1",
+    "name": "dsh-rea-switch",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/frf373/dsh-rea-switch",
+    "description": "DSH plugin: toggle REA MCP on and off from the settings page by editing the disabled line of the rea-mcp entry in the home-level cordis.patch.yml.",
+    "description_zh": "DSH plugin: toggle REA MCP on and off from the settings page by editing the disabled line of the rea-mcp entry in the home-level cordis.patch.yml.",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-coordination-bridge",
+    "name": "dsh-coordination-bridge",
+    "type": "integration",
+    "category": "developer",
+    "repository": "https://github.com/fubai-fenzhi/dsh-coordination-bridge",
+    "description": "Wake idle DSH sessions when the local coordination room mentions them: maps members to sessions by sessionId and delivers @ mentions with followup.",
+    "description_zh": "Wake idle DSH sessions when the local coordination room mentions them: maps members to sessions by sessionId and delivers @ mentions with followup.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-wechat-bot-1",
+    "name": "dsh-wechat-bot",
+    "type": "integration",
+    "category": "channel",
+    "repository": "https://github.com/oldfe12138/dsh-wechat-bot",
+    "description": "微信bot",
+    "description_zh": "微信bot",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-sidebar-editor-2",
+    "name": "dsh-sidebar-editor",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/KunKun24/dsh-sidebar-editor",
+    "description": "DSH 插件：把左侧栏按钮一个个藏起来，隐藏项仍留在「更多」里 | Hide sidebar entries; hidden ones stay in the More menu.",
+    "description_zh": "DSH 插件：把左侧栏按钮一个个藏起来，隐藏项仍留在「更多」里 | Hide sidebar entries; hidden ones stay in the More menu.",
+    "capabilities": [
+      "coding",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-group-chat-2",
+    "name": "dsh-group-chat",
+    "type": "integration",
+    "category": "channel",
+    "repository": "https://github.com/polchan/dsh-group-chat",
+    "description": "Multi-model bot group chats for DeepSeek Harness: streaming, file tools, real DSH Agent members, and in-room execution logs.",
+    "description_zh": "Multi-model bot group chats for DeepSeek Harness: streaming, file tools, real DSH Agent members, and in-room execution logs.",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-ide-mode",
+    "name": "dsh-ide-mode",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/sink-monster/dsh-ide-mode",
+    "description": "IDE mode for the DeepSeek Harness web client: a top-left switch that turns the shell into an Explorer / Search / Git workspace with an editor, a command drawer and the live conversation.",
+    "description_zh": "IDE mode for the DeepSeek Harness web client: a top-left switch that turns the shell into an Explorer / Search / Git workspace with an editor, a command drawer and the live conversation.",
+    "capabilities": [
+      "coding",
+      "git",
+      "search"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dk",
+    "name": "dk",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/ADkun/dk",
+    "description": "轻量级仓库索引：Rust 核心 + MCP + DSH 插件。一个仓库一份 .dk/map.txt ，一行一个文件，写清职责 / 关系 / 契约 / 约束。",
+    "description_zh": "轻量级仓库索引：Rust 核心 + MCP + DSH 插件。一个仓库一份 .dk/map.txt ，一行一个文件，写清职责 / 关系 / 契约 / 约束。",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-clash-online",
+    "name": "dsh-clash-online",
+    "type": "integration",
+    "category": "browser",
+    "repository": "https://github.com/king78big/dsh-clash-online",
+    "description": "Clash / Mihomo proxy console for DeepSeek Harness - routes both the harness (Node/undici) and its built-in browser (Chromium) through your proxy.",
+    "description_zh": "Clash / Mihomo proxy console for DeepSeek Harness - routes both the harness (Node/undici) and its built-in browser (Chromium) through your proxy.",
+    "capabilities": [
+      "browser",
+      "coding",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-plugin-mp-publisher",
+    "name": "dsh-plugin-mp-publisher",
+    "type": "integration",
+    "category": "channel",
+    "repository": "https://github.com/littlelzs/dsh-plugin-mp-publisher",
+    "description": "DSH plugin: WeChat Official Account automation - write, typeset and publish to draft box",
+    "description_zh": "DSH plugin: WeChat Official Account automation - write, typeset and publish to draft box",
+    "capabilities": [
+      "coding",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-root-bridge-1",
+    "name": "dsh-root-bridge",
+    "type": "integration",
+    "category": "developer",
+    "repository": "https://github.com/Elegy17/dsh-root-bridge",
+    "description": "DSH Go 引擎的本地 root 执行通道（KSU/Magisk 模块 + dsh-go 原生插件），不开端口、不走网络。",
+    "description_zh": "DSH Go 引擎的本地 root 执行通道（KSU/Magisk 模块 + dsh-go 原生插件），不开端口、不走网络。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-360-browser",
+    "name": "dsh-360-browser",
+    "type": "integration",
+    "category": "browser",
+    "repository": "https://github.com/13286793372/dsh-360-browser",
+    "description": "DSH plugin: browser tools for 360 Chrome X and 360 Secure Browser over CDP",
+    "description_zh": "DSH plugin: browser tools for 360 Chrome X and 360 Secure Browser over CDP",
+    "capabilities": [
+      "browser",
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-capability-manager",
+    "name": "dsh-capability-manager",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/crocketc/dsh-capability-manager",
+    "description": "Manage per-agent tools, skills, MCP access, and first-request token budgets for DeepSeek Harness",
+    "description_zh": "Manage per-agent tools, skills, MCP access, and first-request token budgets for DeepSeek Harness",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-loadout-manager",
+    "name": "dsh-loadout-manager",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/steindvart/dsh-loadout-manager",
+    "description": "DSH plugin, which shows skills and MCP servers globally and per project, lets you manage them, and adds rules to the agent context next to AGENTS.md.",
+    "description_zh": "DSH plugin, which shows skills and MCP servers globally and per project, lets you manage them, and adds rules to the agent context next to AGENTS.md.",
+    "capabilities": [
+      "coding",
+      "context",
+      "mcp",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-gwen-wechat",
+    "name": "dsh-Gwen-wechat",
+    "type": "integration",
+    "category": "channel",
+    "repository": "https://github.com/yjx838835684-maker/dsh-Gwen-wechat",
+    "description": "Gwen 定制的微信助手（DSH 插件）：只接微信，带提醒、主动推送、用量页脚与一键自重启动",
+    "description_zh": "Gwen 定制的微信助手（DSH 插件）：只接微信，带提醒、主动推送、用量页脚与一键自重启动",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-mcp-studio-3",
+    "name": "dsh-mcp-studio",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/luonianxin/dsh-mcp-studio",
+    "description": "Visual MCP service management in DSH Settings: connections, tool schemas, debugging, resources, per-tool Agent permissions, and native MCP source browsing.",
+    "description_zh": "Visual MCP service management in DSH Settings: connections, tool schemas, debugging, resources, per-tool Agent permissions, and native MCP source browsing.",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-memory-bridge-1",
+    "name": "dsh-memory-bridge",
+    "type": "integration",
+    "category": "developer",
+    "repository": "https://github.com/Sangjin086/dsh-memory-bridge",
+    "description": "DSH 本地记忆桥接插件：按话题把主会话长期记忆检索后注入 dsh-pet 桌宠上下文，桌宠问答落本地缓存；召回与缓存全程本地不联网，自动提炼可选、默认关。",
+    "description_zh": "DSH 本地记忆桥接插件：按话题把主会话长期记忆检索后注入 dsh-pet 桌宠上下文，桌宠问答落本地缓存；召回与缓存全程本地不联网，自动提炼可选、默认关。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-vscode-workspace",
+    "name": "dsh-vscode-workspace",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/jamalesam93/dsh-vscode-workspace",
+    "description": "VS Code, Cursor, and Antigravity multi-root workspace (.code-workspace / .workspace) support for DeepSeek Harness",
+    "description_zh": "VS Code, Cursor, and Antigravity multi-root workspace (.code-workspace / .workspace) support for DeepSeek Harness",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-uml",
+    "name": "dsh-uml",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/sonhoang23/dsh-uml",
+    "description": "PlantUML diagrams, right inside DeepSeek Harness.",
+    "description_zh": "PlantUML diagrams, right inside DeepSeek Harness.",
+    "capabilities": [
+      "coding",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-qq-bridge-8",
+    "name": "dsh-qq-bridge",
+    "type": "integration",
+    "category": "channel",
+    "repository": "https://github.com/cccjdbvn/dsh-qq-bridge",
+    "description": "DSH 的 QQ 桥接插件：把固定会话接到 QQ（OneBot/NapCat），并让它可以读网页、搜索、看 B 站/抖音（抽帧画面直达模型）、逛 QQ 空间、听写与音频分析。",
+    "description_zh": "DSH 的 QQ 桥接插件：把固定会话接到 QQ（OneBot/NapCat），并让它可以读网页、搜索、看 B 站/抖音（抽帧画面直达模型）、逛 QQ 空间、听写与音频分析。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-cocos-workbench",
+    "name": "dsh-cocos-workbench",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/WantToSnuggle/dsh-cocos-workbench",
+    "description": "DSH 插件：在 DSH 里驱动 Cocos Creator 4 项目——建项目、异步构建、本地预览、场景 MCP 工具与右侧栏工作台。",
+    "description_zh": "DSH 插件：在 DSH 里驱动 Cocos Creator 4 项目——建项目、异步构建、本地预览、场景 MCP 工具与右侧栏工作台。",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-rtk-bridge",
+    "name": "dsh-rtk-bridge",
+    "type": "integration",
+    "category": "developer",
+    "repository": "https://github.com/evjohn-icu/dsh-rtk-bridge",
+    "description": "DeepSeek Harness plugin: compress shell tool output through the local rtk CLI (Rust Token Killer) to save model tokens",
+    "description_zh": "DeepSeek Harness plugin: compress shell tool output through the local rtk CLI (Rust Token Killer) to save model tokens",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-comfyui-3",
+    "name": "dsh-comfyui",
+    "type": "integration",
+    "category": "developer",
+    "repository": "https://github.com/mugencomic/dsh-comfyui",
+    "description": "ComfyUI workflow bridge for DeepSeek Harness — 让模型按需生图/编辑/扩图/生视频/做语音，工作流在面板拖拽上传、自动识别参数。",
+    "description_zh": "ComfyUI workflow bridge for DeepSeek Harness — 让模型按需生图/编辑/扩图/生视频/做语音，工作流在面板拖拽上传、自动识别参数。",
+    "capabilities": [
+      "coding",
+      "ui",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-lot-map",
+    "name": "dsh-lot-map",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/DestinySail/dsh-lot-map",
+    "description": "Lot Map for DeepSeek Harness: a live visual map beside the chat showing tool calls, model steps, memory, hooks, skills, and subagents in real time.",
+    "description_zh": "Lot Map for DeepSeek Harness: a live visual map beside the chat showing tool calls, model steps, memory, hooks, skills, and subagents in real time.",
+    "capabilities": [
+      "coding",
+      "memory",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-plugin-agentdeck",
+    "name": "dsh-plugin-agentdeck",
+    "type": "integration",
+    "category": "developer",
+    "repository": "https://github.com/mantou132/dsh-plugin-agentdeck",
+    "description": "Zero-config mobile remote control plugin for DeepSeek Harness (dsh) via AgentDeck — auto-installs ACP & agentdeckd with autostart, pairing QR code, and keep-awake controls.",
+    "description_zh": "Zero-config mobile remote control plugin for DeepSeek Harness (dsh) via AgentDeck — auto-installs ACP & agentdeckd with autostart, pairing QR code, and keep-awake controls.",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-aurabot-native-purge",
+    "name": "dsh-aurabot-native-purge",
+    "type": "integration",
+    "category": "channel",
+    "repository": "https://github.com/belly001/dsh-aurabot-native-purge",
+    "description": "在 Aurabot 和 Purge 之间架一条通道：让住在 QQ 里的 Aurabot 直接走 DSH 原生装配，能拆包、能跑工具、亲密聊天不被拒，人格与记忆不变。",
+    "description_zh": "在 Aurabot 和 Purge 之间架一条通道：让住在 QQ 里的 Aurabot 直接走 DSH 原生装配，能拆包、能跑工具、亲密聊天不被拒，人格与记忆不变。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-agy-bridge",
+    "name": "dsh-agy-bridge",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/xty13114150041/dsh-agy-bridge",
+    "description": "A UI bridge (not a reverse proxy) that lets the official Antigravity CLI (agy) run as a conversation window inside DeepSeek Harness, via the public ACP interface.",
+    "description_zh": "A UI bridge (not a reverse proxy) that lets the official Antigravity CLI (agy) run as a conversation window inside DeepSeek Harness, via the public ACP interface.",
+    "capabilities": [
+      "coding",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "mcu-docs-mcp",
+    "name": "mcu-docs-mcp",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/rar-zip/mcu-docs-mcp",
+    "description": "Zero-hallucination STM32/MCU hardware engine & line-level PDF manual viewer (Ctrl+Wheel zoom, drag-to-pan, SVD/HardFault decoder, timing math, CubeMX .ioc / Keil .uvprojx auditor) — DeepSeek Harness, VS Code, Antigravity, Claude & Codex CLI",
+    "description_zh": "Zero-hallucination STM32/MCU hardware engine & line-level PDF manual viewer (Ctrl+Wheel zoom, drag-to-pan, SVD/HardFault decoder, timing math, CubeMX .ioc / Keil .uvprojx auditor) — DeepSeek Harness, VS Code, Antigravity, Claude & Codex CLI",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-session-bridge-3",
+    "name": "dsh-session-bridge",
+    "type": "integration",
+    "category": "browser",
+    "repository": "https://github.com/wxs-lang/dsh-session-bridge",
+    "description": "把你自己已登录的浏览器变成 DSH 的 browser_* 工具：不新开实例、不抢焦点、多浏览器并存。Turn the browser you are already signed into into DSH's browser_* tools — background clicks, typing and screenshots with zero focus stealing.",
+    "description_zh": "把你自己已登录的浏览器变成 DSH 的 browser_* 工具：不新开实例、不抢焦点、多浏览器并存。Turn the browser you are already signed into into DSH's browser_* tools — background clicks, typing and screenshots with zero focus stealing.",
+    "capabilities": [
+      "browser",
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-blender-studio",
+    "name": "dsh-blender-studio",
+    "type": "integration",
+    "category": "developer",
+    "repository": "https://github.com/STARDUSTLC666/dsh-blender-studio",
+    "description": "DeepSeek Harness Blender 3D Studio (7 tools · 9 skills · Blender 3.6–5.x): workflow recording & cross-project replay, Cycles GPU auto-fallback, OPTIX-safe clay, EEVEE raytracing, multi-shot batching, PBR GLB 3D viewer v3, atomic patch_script, wait:true, Live Bridge 0.5.1, 8 templates + 5 pro exemplars, 24 DSH_KIT helpers, QC-3D & 13 themes.",
+    "description_zh": "DeepSeek Harness Blender 3D Studio (7 tools · 9 skills · Blender 3.6–5.x): workflow recording & cross-project replay, Cycles GPU auto-fallback, OPTIX-safe clay, EEVEE raytracing, multi-shot batching, PBR GLB 3D viewer v3, atomic patch_script, wait:true, Live Bridge 0.5.1, 8 templates + 5 pro exemplars, 24 DSH_KIT helpers, QC-3D & 13 themes.",
+    "capabilities": [
+      "coding",
+      "ui",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-aoci",
+    "name": "dsh-aoci",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/L1daye/dsh-aoci",
+    "description": "AOCI for DeepSeek Harness: one hot switch per repository. Owns its own MCP clients, adds a cognition panel, index-file editor, prompt generator, local FRAS validation, drift keeper and compaction receipts. No restart.",
+    "description_zh": "AOCI for DeepSeek Harness: one hot switch per repository. Owns its own MCP clients, adds a cognition panel, index-file editor, prompt generator, local FRAS validation, drift keeper and compaction receipts. No restart.",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-astryx",
+    "name": "dsh-astryx",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/chrischjh/dsh-astryx",
+    "description": "DSH plugin: watches @astryxdesign releases, judges compatibility against its support contract, and self-checks the Astryx MCP server and skill.",
+    "description_zh": "DSH plugin: watches @astryxdesign releases, judges compatibility against its support contract, and self-checks the Astryx MCP server and skill.",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-m3e-mcp",
+    "name": "dsh-m3e-mcp",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/L1daye/dsh-m3e-mcp",
+    "description": "Bridges the official @m3e/mcp catalog server into DeepSeek Harness: six MCP tools behind a switch that leaves 0 tools and 0 processes when off. Ships a vendored M3E Studio.",
+    "description_zh": "Bridges the official @m3e/mcp catalog server into DeepSeek Harness: six MCP tools behind a switch that leaves 0 tools and 0 processes when off. Ships a vendored M3E Studio.",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-ocs-bridge",
+    "name": "dsh-ocs-bridge",
+    "type": "integration",
+    "category": "developer",
+    "repository": "https://github.com/Marcus83043/dsh-ocs-bridge",
+    "description": "OCS 网课助手 ↔ DeepSeek Harness 本地答题桥：共用模型答题、本地题库命中、解题记录与用量统计",
+    "description_zh": "OCS 网课助手 ↔ DeepSeek Harness 本地答题桥：共用模型答题、本地题库命中、解题记录与用量统计",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-tripo-mcp",
+    "name": "dsh-tripo-mcp",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/longcheng4855-a11y/dsh-tripo-mcp",
+    "description": "Tripo Studio 3D MCP for DeepSeek Harness: visual status dashboard and one-click OAuth re-authorization.",
+    "description_zh": "Tripo Studio 3D MCP for DeepSeek Harness: visual status dashboard and one-click OAuth re-authorization.",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "videoclue",
+    "name": "VideoClue",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/xexxw/VideoClue",
+    "description": "Local video and audio transcripts with timestamped FTS5 search, local Qwen3-ASR, Web UI, and multi-agent MCP server.",
+    "description_zh": "Local video and audio transcripts with timestamped FTS5 search, local Qwen3-ASR, Web UI, and multi-agent MCP server.",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "multi-agent",
+      "search",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-wechat-access",
+    "name": "dsh-wechat-access",
+    "type": "integration",
+    "category": "channel",
+    "repository": "https://github.com/Applepinea/dsh-wechat-access",
+    "description": "把 DeepSeek Harness 接到微信。",
+    "description_zh": "把 DeepSeek Harness 接到微信。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "GPL-3.0"
+  },
+  {
+    "id": "dsh-mcp-serpentine3d",
+    "name": "dsh-mcp-serpentine3d",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/Lin-0608/dsh-mcp-serpentine3d",
+    "description": "DeepSeek Harness plugin: connects the Serpentine3D MCP server so an agent can model from a prompt.",
+    "description_zh": "DeepSeek Harness plugin: connects the Serpentine3D MCP server so an agent can model from a prompt.",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-openkodo",
+    "name": "dsh-openkodo",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/damin93381/dsh-openkodo",
+    "description": "OpenKodo subscription for DeepSeek Harness: model route plus per-model and plan-wide quota block above the sidebar account row",
+    "description_zh": "OpenKodo subscription for DeepSeek Harness: model route plus per-model and plan-wide quota block above the sidebar account row",
+    "capabilities": [
+      "coding",
+      "ui",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-preset-menu-compress",
+    "name": "dsh-preset-menu-compress",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/HometownVoyager/dsh-preset-menu-compress",
+    "description": "Compact preset menu for DeepSeek Harness (DSH): hides long preset descriptions in the new-session menu and reveals the full text in a theme-aware side card on hover or keyboard focus. DSH 新会话预设菜单紧凑化",
+    "description_zh": "Compact preset menu for DeepSeek Harness (DSH): hides long preset descriptions in the new-session menu and reveals the full text in a theme-aware side card on hover or keyboard focus. DSH 新会话预设菜单紧凑化",
+    "capabilities": [
+      "coding",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "BSD-3-Clause"
+  },
+  {
+    "id": "dsh-coop-guide",
+    "name": "dsh-coop-guide",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/zhaoalex97-alt/dsh-coop-guide",
+    "description": "虚拟指针（大箭头 + 红圈）+ 右上角不抢焦点分步卡：DeepSeek Harness 电脑操作交接插件。Cooperative guide for DeepSeek Harness: on-screen arrow pointer + non-activating step card for computer-use handoff.",
+    "description_zh": "虚拟指针（大箭头 + 红圈）+ 右上角不抢焦点分步卡：DeepSeek Harness 电脑操作交接插件。Cooperative guide for DeepSeek Harness: on-screen arrow pointer + non-activating step card for computer-use handoff.",
+    "capabilities": [
+      "coding",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-plugin-lark-profiles",
+    "name": "dsh-plugin-lark-profiles",
+    "type": "integration",
+    "category": "channel",
+    "repository": "https://github.com/SeeYangZhi/dsh-plugin-lark-profiles",
+    "description": "DeepSeek Harness plugin: a Settings page that lists every lark-cli profile (Lark and Feishu) and lets you choose the default.",
+    "description_zh": "DeepSeek Harness plugin: a Settings page that lists every lark-cli profile (Lark and Feishu) and lets you choose the default.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-mcp-events",
+    "name": "dsh-mcp-events",
+    "type": "integration",
+    "category": "mcp",
+    "repository": "https://github.com/JiaL12/dsh-mcp-events",
+    "description": "Event-driven automation for DeepSeek Harness. Subscribe to MCP Events and automatically wake Agents with natural-language configuration.",
+    "description_zh": "Event-driven automation for DeepSeek Harness. Subscribe to MCP Events and automatically wake Agents with natural-language configuration.",
+    "capabilities": [
+      "coding",
+      "mcp",
+      "multi-agent",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-multi-pane",
+    "name": "dsh-multi-pane",
+    "type": "integration",
+    "category": "ide",
+    "repository": "https://github.com/void-universe/dsh-multi-pane",
+    "description": "Multi-window grid for the DeepSeek Harness (DSH) web client: run up to four conversations side by side.",
+    "description_zh": "Multi-window grid for the DeepSeek Harness (DSH) web client: run up to four conversations side by side.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-agy-1",
+    "name": "dsh-agy",
+    "type": "integration",
+    "category": "developer",
+    "repository": "https://github.com/UranusNo7/dsh-agy",
+    "description": "Use the Google Antigravity CLI from DeepSeek Harness over ACP: model route, delegation tools, quota badge.",
+    "description_zh": "Use the Google Antigravity CLI from DeepSeek Harness over ACP: model route, delegation tools, quota badge.",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
   },
   {
     "id": "dsh-wechat-bridge-2",

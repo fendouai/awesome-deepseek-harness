@@ -1,6 +1,6 @@
 ---
 title: "Workflows & Automation"
-description: "Top 10 and full list of 634 curated workflows & automation for DeepSeek Harness (dsh)."
+description: "Top 10 and full list of 664 curated workflows & automation for DeepSeek Harness (dsh)."
 keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 ---
 # Workflows & Automation
@@ -30,10 +30,10 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | 9 | [Molio](resources/molio.md) | ⭐443 | A local-first personal knowledge layer for AI agents. Build evolving knowledge spaces with LLM Wiki, knowledge graphs, and agent workflows. | ✅ active |
 | 10 | [genie](resources/genie.md) | ⭐352 | Wishes in, PRs out. CLI agent that interviews you, plans the work, dispatches parallel agents in isolated worktrees, and reviews code before you see it. | ✅ active |
 
-## Complete list (634)
+## Complete list (664)
 
 
-**Workflows (503)**
+**Workflows (527)**
 
 | Project | Stars | Description | Status |
 |---|---|---|---|
@@ -48,6 +48,7 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [OpenDirector](resources/opendirector.md) | ⭐278 | Build an easy-to-use workflow for the next generation of video creation with agent | ✅ active |
 | [dsh-workflows](resources/dsh-workflows.md) | ⭐218 | 工作流仓库 - dsh 插件的 .wflite.zip 工作流合集 by MingLin | ✅ active |
 | [dsh-agent-team-gui](resources/dsh-agent-team-gui.md) | ⭐159 | Persistent multi-model workflow teams for DeepSeek Harness — dynamic lead planning, bounded DAGs, per-agent model/tools, Run Center and Token insights. | ✅ active |
+| [dsh-chief](resources/dsh-chief.md) | ⭐116 | Quiet DeepSeek Harness sidekick: muted defaults, 5 V3 themes, tiered head-pat chatter, L0 read-only advisor consult, Cognitive Desktop, separate memory/project archive, and 6-channel mobile pagers. | ✅ active |
 | [odai](resources/odai.md) | ⭐111 | AI agent 通用任务治理框架：对齐目标与事实，规划和调度能力，守住授权与风险边界，治理任务执行到真实验收与交付。Governance framework for evidence-driven planning, orchestration, and verified delivery. | ✅ active |
 | [dsh-xdpool](resources/dsh-xdpool.md) | ⭐110 | 把你能白嫖的模型额度接进 DSH 同一个池：WorkBuddy 多账号自动容错、十三家扫码登录、76 家免费额度聚合、用量看板、模型路由、本地 OpenAI 网关、积分自动化。 | ✅ active |
 | [dsh_workflow](resources/dsh-workflow-dup.md) | ⭐92 | 把Claude Code的UltraCode模式带给DSH，把 DSH 的一次性多 Agent 调度，升级为可生成、可保存、可治理、可观察、可恢复的 Workflow 层 | ✅ active |
@@ -59,6 +60,7 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [dsh-model-fusion](resources/dsh-model-fusion.md) | ⭐58 | Fusion for DeepSeek Harness: a frontier Lead plans and reviews, a much cheaper Sidekick writes the code — frontier results at a discount. | ✅ active |
 | [mstar-harness](resources/mstar-harness.md) | ⭐52 | Skill-driven harness/loop engineering workflow agent: tune agent loops as a first-class workflow. | ✅ active |
 | [Rho](resources/rho.md) | ⭐49 | 🔬 The workspace for you and agents. Discover questions in the data; test explanations against the results. | ✅ active |
+| [LumericalFDTD-skill](resources/lumericalfdtd-skill.md) | ⭐48 | 实现LumericalFDTD自动化仿真的skill | ✅ active |
 | [dsh-plans](resources/dsh-plans.md) | ⭐42 | Human-in-the-loop planning preset adapted from prime-plans: researched, reviewed, executed. | ✅ active |
 | [hedgehog](resources/hedgehog.md) | ⭐39 | HEDGEHOG codes Cleaner, Faster and with Fewer Tokens. Hedgehog's AI-driven development builds a task dependency graph from your spec-driven, BMAD-METHOD plan, so Claude Code, Cursor & Gemini CLI stay locked to it. A CLI-enforced state machine for agentic coding. Now builds DeepSeek DSH Plugins. DeepSeek Harness、DSH 插件、AI 编程、BMAD 方法. AI Copywriting | ✅ active |
 | [deep-read-summarize](resources/deep-read-summarize.md) | ⭐28 | Deep reading & summarization workflow for books/papers/videos/web — plugin parsers, MapReduce deep-read, JSON Schema output, Obsidian-ready (DSH) | ✅ active |
@@ -82,7 +84,6 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [sanmu-skills](resources/sanmu-skills.md) | ⭐12 | Sanmu's Agent Skills collection. Academic PDFs, textbooks and slides to Markdown with LaTeX validation, high-resolution figures and Zotero workflows. | ✅ active |
 | [ProgressTarget](resources/progresstarget.md) | ⭐11 | Persistent, quality-gated, resource-aware execution plans for DeepSeek Harness agents | ✅ active |
 | [chelate-shell](resources/chelate-shell.md) | ⭐10 | Orchestrating local agent skills into deterministic workflows. Built by @JiamingShi-JsPhys, Chelate Shell enforces a 4-layer routing architecture for scientific research. | ✅ active |
-| [dsh-chief](resources/dsh-chief.md) | ⭐10 | 把盯流程的活交给 AI，你只管拍板。AI 管 AI —— 它自己盯流程、自己调度子代理，跑崩了先拦住。 Hand the workflow-watching to AI. You only make the call - it minds the flow, keeps subagents on track, and stops a runaway before it reaches you. | ✅ active |
 | [dsh-model-switch](resources/dsh-model-switch.md) | ⭐10 | dsh plugin: flexible model switch for sub‑agent & plan execution.  为子代理和计划执行选择更合适的模型。 | ✅ active |
 | [dsh-plannotator](resources/dsh-plannotator.md) | ⭐10 | DSH 计划批注插件：选中计划原文、逐条批注，并把结构化反馈送回 Agent。 / A DSH plan-review plugin for anchored annotations and structured Agent feedback. | ✅ active |
 | [embedded-workbench](resources/embedded-workbench.md) | ⭐10 | Embedded C/C++ AI engineering plugin — firmware skills (FreeRTOS, Keil, HardFault, state machines) + 1% Rule / Plan Verification Gate discipline | 嵌入式 C/C++ 工程 AI 插件:固件技能与 agent 纪律。 For Claude Code, Codex, Cursor, Kimi, OpenCode, ZCode and DeepSeek Harness (dsh) | ✅ active |
@@ -93,6 +94,7 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [Plugins](resources/plugins-1.md) | ⭐9 | Official host and workflow integrations for | ✅ active |
 | [shidi-skill](resources/shidi-skill.md) | ⭐9 | AI4S 科研 Agent 技能 | AI-for-Science research workflow skill for coding agents: literature review · experiment design · figures · paper reading — files out, cross-verified, zero deps | 文献调研/实验方案/作图/精读，交付文件+交叉验证，零依赖，MIT | ✅ active |
 | [deepseek-harness-for-vs-code](resources/deepseek-harness-for-vs-code-1.md) | ⭐8 | DeepSeek Harness for VS Code: @dsh chat participant, sidebar & standalone chat, plan mode, goals, subagents, turn-level Git rollback, workspaces/jobs/settings panels, 13-language UI. | ✅ active |
+| [dsh-ima-ragplugin](resources/dsh-ima-ragplugin.md) | ⭐8 | DeepSeek Harness 插件：把 IMA 账号可访问/订阅的知识库接入 DSH，提供 ima_kb_list / ima_kb_search / ima_kb_ask 原生工具，并支持检索条数设置与每日签到自动化。 | ✅ active |
 | [dsh-math-modeling-skills-Gatecraft-](resources/dsh-math-modeling-skills-gatecraft.md) | ⭐8 | **9 skills**：competition-workflow（五阶段流水线总控：阶段报告 / EDA 五问 / 验证三件套）· guozhan-paper（国奖写作范式）· vision-ocr（题面与范文阅读）· sensitivity-analysis · statistical-diagnosis · math-modeling-paper（论文内容）· math-paper-template（LaTeX 排版）· tex-pdf-image-to-word（转换 Word）· paper-gate（交 | ✅ active |
 | [dsh-pentester](resources/dsh-pentester.md) | ⭐8 | 基于 DeepSeek Harness 的多 Agent PTES 渗透测试编排插件，支持自动化侦察、漏洞分析、验证与报告，使用 Docker/Kali 隔离工具箱 | Multi-agent PTES penetration testing plugin for DeepSeek Harness with automated recon, vulnerability analysis, validation, reporting, and Docker/Kali toolbox | ✅ active |
 | [dshw](resources/dshw.md) | ⭐8 | PR workflow plugin for DeepSeek Harness | ✅ active |
@@ -145,10 +147,12 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [dsh-prime-agent](resources/dsh-prime-agent.md) | ⭐4 | Prime Agent-inspired persistent RLM control plane for DSH Code Mode. | ✅ active |
 | [dsh-project-orchestrator](resources/dsh-project-orchestrator.md) | ⭐4 | Local-first AI project orchestration workbench and CLI plugin for DeepSeek Harness: approval-gated planning, Git worktrees, task execution, Issues, and auditable evidence. | ✅ active |
 | [dsh-skill-pack](resources/dsh-skill-pack.md) | ⭐4 | 11 shareable workflow skills for DeepSeek Harness: handoffs, triage, specs, tickets, wayfinding, teaching, mode routing, overnight runs | ✅ active |
+| [dsh-supermesh](resources/dsh-supermesh.md) | ⭐4 | 受 DSH Superagent 启发的长期多仓库代理编排插件。以多层架构协作，让 GitHub / GitLab / 以及更多渠道变成多代理协同交付的自动化流水线。 | ✅ active |
 | [dsh-swarm](resources/dsh-swarm.md) | ⭐4 | Run multi-agent task pipelines on DSH like a team — plan, execute, review, and deliver code through a visual kanban with provable completion. | ✅ active |
 | [dsh-task-notify](resources/dsh-task-notify-2.md) | ⭐4 | DeepSeek Harness (DSH) system-level task notifications: approval required / awaiting reply / task finished (background job, subagent, workflow) → OS notification center with chimes + in-app bell panel, toasts, clear button. | ✅ active |
 | [dsh-task-planner](resources/dsh-task-planner.md) | ⭐4 | Task planning with experience muscle-memory for DeepSeek Harness: condition-reflex recall + LLM capability matching + auto-persisted lessons | ✅ active |
 | [dsh-team-task](resources/dsh-team-task.md) | ⭐4 | team-task for DeepSeek Harness (dsh): long-horizon multi-agent tasks — reviewed plan DAG, runtime-owned settlement, event-log truth, resident reconciler | ✅ active |
+| [dsh-token-heatmap](resources/dsh-token-heatmap-2.md) | ⭐4 | Token heatmap for the dsh web client: daily model token consumption as a month-by-month heatmap, plus the remaining quota of every connected coding plan. | ✅ active |
 | [dsh-workflow-form](resources/dsh-workflow-form.md) | ⭐4 | A generic ComfyUI front end for DeepSeek Harness: import any API-format workflow, get a form generated from its graph. Ships Krea 2 presets. · DSH 里的通用 ComfyUI 工作台：导入任意 API 格式工作流，自动生成参数表单；内置 Krea 2 预设。 | ✅ active |
 | [dsh-workflow-lite](resources/dsh-workflow-lite.md) | ⭐4 | DeepSeek Harness 的软工作流插件：在画布上设计流程，编译成计划提示词，由模型按计划执行；运行状态由模型自己记，没有执行引擎 | ✅ active |
 | [dsh-zcode-startplan](resources/dsh-zcode-startplan.md) | ⭐4 | DSH（DeepSeek Harness）接入 ZCode 赠送免费 plan：多账号池 + Web UI 管理面板 + bigmodel/zai 双渠道登录，零运行时依赖 | ✅ active |
@@ -162,6 +166,7 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [dsh-agent-canvas](resources/dsh-agent-canvas.md) | ⭐3 | Agent / Subagent / Workflow canvas tab for DSH Web | ✅ active |
 | [dsh-agent-orchestration](resources/dsh-agent-orchestration.md) | ⭐3 | Evidence-first multi-agent workflow planning, handoff validation, and Loop Guard skills for DeepSeek Harness. | 💤 inactive |
 | [dsh-balance](resources/dsh-balance-11.md) | ⭐3 | DeepSeek Harness web 插件：输入框下方状态栏展示当前供应商的余额/用量 —— DeepSeek 官方余额 + 本会话花费，Kimi Coding、OpenCode Go、GLM Coding Plan 等订阅用量（支持的供应商见 README）。按 provider 判断、2 秒轮询实时切换、5 分钟缓存。 | ✅ active |
+| [dsh-berrycode](resources/dsh-berrycode.md) | ⭐3 | Native in-process engineering autonomy control-plane microkernel for DeepSeek Harness (DSH) | ✅ active |
 | [dsh-captain](resources/dsh-captain.md) | ⭐3 | Captain plugin for DeepSeek Harness: GPT planning, DeepSeek workers, independent review, adaptive multi-agent orchestration | ✅ active |
 | [dsh-deep-dive](resources/dsh-deep-dive.md) | ⭐3 | Deep Dive research mode: plan, parallel retrieval, citation checks against saved sources, cited report; plus a report reviewer panel. | ✅ active |
 | [dsh-educoder](resources/dsh-educoder.md) | ⭐3 | 头歌（EduCoder）作业自动化 DSH 插件：全量扫描未完成作业并一次做完。选择题零 token（平台在提交响应里回吐答案键），只有代码题调用模型。 | ✅ active |
@@ -214,6 +219,7 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [ds-balance-card](resources/ds-balance-card.md) | ⭐2 | DeepSeek Harness 常驻额度卡片插件:自动识别已配置的平台 API Key,显示余额与 Coding Plan 额度 | ✅ active |
 | [dsh-agent-model-router](resources/dsh-agent-model-router.md) | ⭐2 | DeepSeek Harness role-based model routing and staged agent workflows, with dsh-our-free-model. | ✅ active |
 | [dsh-agent-team-planner](resources/dsh-agent-team-planner.md) | ⭐2 | A DeepSeek Harness plugin for managing agent software R&D teams, which delivers functions including standardized software R&D process management, document management, software development and operation & maintenance. It enables you to easily own an agent software R&D team and complete software development efficiently. | ✅ active |
+| [dsh-aicraft](resources/dsh-aicraft.md) | ⭐2 | A workflow builder for DeepSeek Harness with custom roles, stages, and task artifacts. | ✅ active |
 | [dsh-ark-coding-provider](resources/dsh-ark-coding-provider.md) | ⭐2 | 火山方舟 Coding Plan (Volcengine Ark) 的 DeepSeek Harness 提供商插件：多账户、内置 arkcli、官方套餐额度、12 模型实测容量 | ✅ active |
 | [dsh-artex-plugin](resources/dsh-artex-plugin.md) | ⭐2 | ARTEX-style dual-graph planner/worker orchestration for DeepSeek Harness (DSH plugin) | ✅ active |
 | [dsh-codex-approval](resources/dsh-codex-approval.md) | ⭐2 | dsh-codex-approval插件：仿照Codex的AI自动审批，规则+AI三级风险评估自动放行/拒绝，让dsh沙箱审批自动化 | ✅ active |
@@ -245,6 +251,7 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [dsh-plan-board](resources/dsh-plan-board.md) | ⭐2 | 思维导图式项目规划可视 + 最强防跑偏：计划→模块→任务树/DAG、执行序号、Agent GPS 站位、改图人审门、git 交叉核对、阻断级漂移防护（DeepSeek Harness 插件） | ✅ active |
 | [dsh-plan-compact-execute](resources/dsh-plan-compact-execute.md) | ⭐2 | 为 DSH 的 plan 模式审批卡片增加第三个选项「压缩后执行」：先把计划提交之前的上下文压缩成一条摘要检查点，再批准计划，模型带着逐字保留的计划开始执行。 | ✅ active |
 | [dsh-plan-first-dev](resources/dsh-plan-first-dev.md) | ⭐2 | DSH 插件：开发前自动进入 plan mode（plan-first development workflow） | ✅ active |
+| [dsh-planet](resources/dsh-planet.md) | ⭐2 | 把 DeepSeek Harness（DSH）画成一颗可以玩的小星球：一座岛是一个项目，一个小人是一个对话。 打开就能看出哪里在忙、谁在等你；可以直接批准、跳去对话，也可以把岛当成一座小城来经营和改造。 | ✅ active |
 | [dsh-plugin-github-workflows](resources/dsh-plugin-github-workflows.md) | ⭐2 | Zero-dependency GitHub workflows for DeepSeek Harness (DSH), built on the GitHub CLI. | ✅ active |
 | [dsh-plugin-verified-search](resources/dsh-plugin-verified-search.md) | ⭐2 | Verified current-source search workflow for DeepSeek Harness | ✅ active |
 | [dsh-plugin-verified-search](resources/dsh-plugin-verified-search-1.md) | ⭐2 | Verified current-source search workflow for DeepSeek Harness | ✅ active |
@@ -281,6 +288,7 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [mmx-quota-tool](resources/mmx-quota-tool.md) | ⭐2 | MiniMax token-plan quota dock for DSH web — drop-shape 5h usage %, click for detail panel, auto-hides for non-MiniMax models | ✅ active |
 | [oh-my-dsh](resources/oh-my-dsh-6.md) | ⭐2 | Minimal-stable DeepSeek Harness preset with Linux-shaped persistent Bash, native Windows support, on-demand capability routing, and a low-cost V4 Flash router for DeepSeek V4 Pro coding workflows. | ✅ active |
 | [oh-my-dsh-omo-fork-chs](resources/oh-my-dsh-omo-fork-chs.md) | ⭐2 | Oh My DSH Chs - unofficial Simplified-Chinese fork of the tri-agent preset (Atlas orchestration + Prometheus planning), packaged for DeepSeek Harness. Content licensed under the upstream SUL-1.0; see NOTICE.md. | ✅ active |
+| [paper-claw](resources/paper-claw.md) | ⭐2 | 装在 DeepSeek Harness 里的科研编队：导师定方向、研究生跑实验、审稿人挑硬伤、画图角色出图，四个角色各挂各的模型，流水线产物直接落盘。/ A multi-model research crew for DeepSeek Harness: advisor plans, worker executes, reviewer audits, image draws; hot-swappable providers and a bundled skill library. | ✅ active |
 | [planrun](resources/planrun.md) | ⭐2 | DSH-native agent workflow SOP — plan, run, verify, release. Docs: https://znza.top/planrun/ | ✅ active |
 | [remotion-video-plugin](resources/remotion-video-plugin.md) | ⭐2 | Create, preview, and render Remotion videos through a verified DeepSeek Harness skill workflow. | ✅ active |
 | [short-drama-director-dsh](resources/short-drama-director-dsh.md) | ⭐2 | DeepSeek Harness short-drama director plugin for script-to-assets, video prompts and ComfyUI workflows | ✅ active |
@@ -307,6 +315,7 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [dsh-advisor-flow](resources/dsh-advisor-flow.md) | ⭐1 | DeepSeek Harness plugin: on-demand executor/advisor workflow ported from pi-advisor-flow — ask_advisor, review gates, usage ledger, privacy tiers | ✅ active |
 | [dsh-agent-eval](resources/dsh-agent-eval.md) | ⭐1 | Planned repeatable agent and plugin regression evaluation for DeepSeek Harness | ✅ active |
 | [dsh-agent-swarm](resources/dsh-agent-swarm.md) | ⭐1 | #dsh-plugin Durable agent swarms for DeepSeek Harness: one-command planning, peer collaboration, independent verification, and an embedded sidebar. | ✅ active |
+| [dsh-agentflow](resources/dsh-agentflow.md) | ⭐1 | Declarative multi-agent workflow engine for DeepSeek Harness — YAML templates, hard budgets, citation anchors, evals. | ✅ active |
 | [dsh-agentrix](resources/dsh-agentrix.md) | ⭐1 | DSH Agentrix: multi-agent planning, role-based execution and review, task progress, and evidence-based acceptance. | ✅ active |
 | [dsh-ai-research-workflow](resources/dsh-ai-research-workflow.md) | ⭐1 | DSH 一键安装包：现象驱动科研工作流 skill——先做小实验找规律、再反推 idea。带查新/实验/引用核验/审计 4 个零依赖脚本。主仓见 ai-research-workflow。 | ✅ active |
 | [dsh-airplane-battle](resources/dsh-airplane-battle.md) | ⭐1 | 等着大肥鱼干活太无聊？安装插件，立刻来一把激情四射的飞机大战 | ✅ active |
@@ -318,6 +327,7 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [dsh-bigmodel-catalog](resources/dsh-bigmodel-catalog.md) | ⭐1 | 接入智谱 BigModel / GLM Coding Plan 作为 DeepSeek Harness 模型清单插件，解锁 glm-5.3 等模型。 | Live Zhipu BigModel / GLM catalog plugin for DeepSeek Harness. | ✅ active |
 | [dsh-bili-upload-kit](resources/dsh-bili-upload-kit.md) | ⭐1 | B站投稿工具箱：持久档案登录+浏览器自动化投稿标准流程·含创作声明处理，投稿前环境体检一条龙 | ✅ active |
 | [dsh-bootstrap](resources/dsh-bootstrap.md) | ⭐1 | DSH onboarding plugin: domain-based plugin recommendations (GitHub stars + npm downloads), one-click install with a reviewable plan, and environment-code export/import to clone or switch a profile. ｜ DSH 新人引导插件 | ✅ active |
+| [dsh-business](resources/dsh-business.md) | ⭐1 | 商业策略与商业化插件，覆盖商业模式、定价与渠道价盘、盈利能力、电梯 Pitch 和商业计划。 Evidence-backed business strategy and commercialization tools for business models, pricing architecture, channel economics, profitability, elevator pitches and business plans. | ✅ active |
 | [dsh-cinematic-workflow](resources/dsh-cinematic-workflow.md) | ⭐1 | Local-first, human-gated authorial film workflow for DeepSeek Harness. | ✅ active |
 | [dsh-cloudflare-media](resources/dsh-cloudflare-media.md) | ⭐1 | Cloudflare Workers AI multimedia tools for DeepSeek Harness: image generation, TTS and STT from the free plan, with a settings page for per-capability model selection. | ✅ active |
 | [dsh-code-review-graph](resources/dsh-code-review-graph.md) | ⭐1 | Native DeepSeek Harness code intelligence, review workflows and interactive graphs powered by Code Review Graph | ✅ active |
@@ -336,6 +346,7 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [dsh-creation-workbench](resources/dsh-creation-workbench.md) | ⭐1 | AI 创作工作台 for DeepSeek Harness: workspaces + canvas, third-party image APIs and local ComfyUI workflows (image now; editing & video planned). | ✅ active |
 | [dsh-credentials-keychain](resources/dsh-credentials-keychain.md) | ⭐1 | Planned OS-backed credential provider for DeepSeek Harness | ✅ active |
 | [dsh-deep-research](resources/dsh-deep-research-1.md) | ⭐1 | Kestrel: normalized quotation admission, source anchoring and evidence-processing tools with verified offline workflows | ✅ active |
+| [dsh-deep-research](resources/dsh-deep-research-3.md) | ⭐1 | Gemini-style deep research plugin for DeepSeek Harness: autonomous multi-round web investigation with validated, cited Markdown reports. | ✅ active |
 | [dsh-deepsearch](resources/dsh-deepsearch.md) | ⭐1 | Multi-round deep research for DeepSeek Harness: the same session keeps drilling into a topic round after round and writes a cited report in the right sidebar. | ✅ active |
 | [dsh-dev-workflow](resources/dsh-dev-workflow.md) | ⭐1 | A development workflow for coding agents, packaged as a | ✅ active |
 | [dsh-dev-workflow](resources/dsh-dev-workflow-1.md) | ⭐1 | Non-default Dev Workflow agent preset for DeepSeek Harness | ✅ active |
@@ -356,11 +367,13 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [dsh-flow](resources/dsh-flow-1.md) | ⭐1 | 一个意在实现自动化软件工厂的dsh流控制项目 | ✅ active |
 | [dsh-flow](resources/dsh-flow-3.md) | ⭐1 | Multi-mode workflow & layered prompt plugin for DeepSeek Harness (DSH) — 支持 Plan / Plan Ultra / Build / Review / Flow 快捷切换、分层提示词管理与默认模型路由。 | ✅ active |
 | [dsh-frontier-math](resources/dsh-frontier-math.md) | ⭐1 | Evidence-gated frontier mathematics research workflow for DeepSeek Harness | ✅ active |
+| [dsh-gemini-ccflash](resources/dsh-gemini-ccflash.md) | ⭐1 | DeepSeek Harness (DSH) 零代码三底板智能体预设（标准 / PTC / 轻量）：纯声明配置、零工具 shadow、完整保留 Plan Mode 与 PTC SDK | ✅ active |
 | [dsh-git-nexus](resources/dsh-git-nexus.md) | ⭐1 | Unified Git + GitHub + workflow + files panel for the DeepSeek Harness (DSH) web profile. Community plugin tagged dsh-plugin. | ✅ active |
 | [dsh-github](resources/dsh-github-4.md) | ⭐1 | GitHub authentication and local Git workflow plugin for the dsh web GUI: accounts, repository browsing, clone, pull, push, status, commit, and a settings panel. | ✅ active |
 | [dsh-github-ops](resources/dsh-github-ops.md) | ⭐1 | GitHub operations for DeepSeek Harness: releases, tags, a guarded API pass-through, sanitized mirror publication, workflow runs and repository settings. | ✅ active |
 | [dsh-github-workflow](resources/dsh-github-workflow.md) | ⭐1 | GitHub deep-workflow tools for DeepSeek Harness (DSH) agents: issue triage with 4-layer context, template-aware draft PRs, graded PR review, CI diagnosis and GraphQL merge — behind a fail-closed mutation guard (read-only / approval / token scopes). | ✅ active |
 | [dsh-gitlines](resources/dsh-gitlines.md) | ⭐1 | Git history, AI commit overviews, file-tree diffs and session-traced workflows for DeepSeek Harness. | ✅ active |
+| [dsh-glm-quota-dock](resources/dsh-glm-quota-dock.md) | ⭐1 | GLM Coding Plan quota pill for the DeepSeek Harness web GUI - real-time per-window usage in the composer stats row | ✅ active |
 | [dsh-glm-usage](resources/dsh-glm-usage.md) | ⭐1 | 展示智谱 GLM Coding Plan 用量的 DSH 插件 — sidebar quota card for Zhipu / Z.AI Coding Plan in DeepSeek Harness | ✅ active |
 | [dsh-governance](resources/dsh-governance.md) | ⭐1 | Authority layer for agentic AI as a DSH plugin: governs every tool call against your policies. | ✅ active |
 | [dsh-gpt56-sol-kit](resources/dsh-gpt56-sol-kit.md) | ⭐1 | Unofficial GPT-5.6-Sol workflow, recovery, verification, and budget plugin for DeepSeek Harness. | ✅ active |
@@ -380,6 +393,7 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [dsh-manga-workflow](resources/dsh-manga-workflow.md) | ⭐1 | dsh-manga-workflow | ✅ active |
 | [dsh-matt-flow](resources/dsh-matt-flow.md) | ⭐1 | 把 Matt Pocock 技能套件编成六阶段带前置条件的开发工作流：拷问、规范、任务、实现、评审、收尾。含输入框工具行的阶段胶囊与决策卡片。A six-stage gated development workflow preset for DSH: grill, spec, tickets, implement, review, wrap-up. Adds a stage chip in the composer and decision cards. Built on the Matt Pocock skill suite. | ✅ active |
 | [dsh-media-gen](resources/dsh-media-gen-2.md) | ⭐1 | Plan and execute Atlas Cloud image, video, audio, and 3D workflows in DeepSeek Harness. | ✅ active |
+| [dsh-memory-atlas](resources/dsh-memory-atlas-1.md) | ⭐1 | A memory atlas for DSH (DeepSeek Harness): inject a few dozen index rows each turn, follow the pointer to the full source. Event cards pull real events, plans and projects out of chat — chatter and emotion filtered. Local files only, no vectors, no network. Install: pnpm add dsh-memory-atlas | ✅ active |
 | [dsh-mimo](resources/dsh-mimo.md) | ⭐1 | Xiaomi MiMo Coding Plan / Token Plan provider for DeepSeek Harness: OAuth sign-in, live model discovery, adaptive reasoning levels, plan-quota pill, MiMo ASR voice input and MiMo TTS voice output. | ✅ active |
 | [dsh-minimax-byapi](resources/dsh-minimax-byapi.md) | ⭐1 | Native MiniMax for DeepSeek Harness: chat with a subscription (Coding Plan) key or a pay-as-you-go API key, plus image, video, speech and music generation over the official MiniMax API. | ✅ active |
 | [dsh-model-router](resources/dsh-model-router-2.md) | ⭐1 | DeepSeek Harness plugin: role-based model routing — planner (root agent) on deepseek-v4-pro, delegated executor subagents on deepseek-v4-flash; ships a prompt section and a pro-flash-routing skill. | ✅ active |
@@ -480,21 +494,25 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [dsh-todo-note](resources/dsh-todo-note.md) | ⭐1 | Per-session draggable todo sticky note for DeepSeek Harness: short-term tasks, a long-term plan with real phase progress, and three todo_note_* tools so the agent and you share the same note. | ✅ active |
 | [dsh-token-plan-quota](resources/dsh-token-plan-quota.md) | ⭐1 | 跟随当前模型供应商的额度徽标：DeepSeek、千问 Token Plan、阿里云费用中心取官方真值，Moonshot / OpenRouter 已接官方端点但字段未用真 Key 核对；其余只报本实例实测。不折算 Credits、不估算余量。 | ✅ active |
 | [dsh-tokenplan-quota](resources/dsh-tokenplan-quota.md) | ⭐1 | dsh 千问tokenplan插件 | ✅ active |
+| [dsh-tool-sentry](resources/dsh-tool-sentry.md) | ⭐1 | A Cordis tool plugin that gives DeepSeek Harness (dsh) focused Sentry workflows: project health, unresolved issues, event context, releases, teams, and organization members. | ✅ active |
 | [dsh-tool-workflow-plus](resources/dsh-tool-workflow-plus.md) | ⭐1 | Drop-in enhanced fork of the official @deepseek-ai/dsh-tool-workflow: persisted saved-workflow library (workflow_save/list/get/delete/run_saved) over ctx.storageDomain. 官方 workflow 工具增强版：saved workflow 持久库 | ✅ active |
 | [dsh-toolkit](resources/dsh-toolkit-4.md) | ⭐1 | 给 DSH 配上一套工具箱——外观、自动化、设备、通知和桌宠，一次安装，九个模块分别开关。 | ✅ active |
 | [dsh-trajectory-debug](resources/dsh-trajectory-debug.md) | ⭐1 | Trajectory waterfall, deterministic replay, breakpoints, edit-and-rerun, fork compare and performance analytics. | ✅ active |
+| [dsh-trip-planner](resources/dsh-trip-planner.md) | ⭐1 | Travel planner for DeepSeek Harness: configure travel parameters and traveler profiles, then apply them to a conversation to generate a detailed itinerary. | ✅ active |
 | [dsh-ultracode](resources/dsh-ultracode-2.md) | ⭐1 | dsh-ultracode adds an ultra tier to DeepSeek Harness: one per-session switch that pins every model request to the serving model's deepest reasoning effort and activates a standing orchestration policy — workflow fan-out by default on substantive tasks, adversa | ✅ active |
 | [dsh-ultracode](resources/dsh-ultracode-3.md) | ⭐1 | Ultracode mode for DeepSeek Harness — dynamic workflows, a composer switch, and a live workflow sidebar. | ✅ active |
 | [dsh-ulw-plan](resources/dsh-ulw-plan.md) | ⭐1 | omo explore -> plan -> execute workflow for DeepSeek Harness: /ulw-plan, /ulw-execute, four read-only role agents, inline task, and a plan-mode write guard. | ✅ active |
 | [dsh-usage-dash](resources/dsh-usage-dash.md) | ⭐1 | DSH web 插件：在侧栏底部显示各 Coding Plan 的剩余额度（OpenCode Go / 火山引擎 CodingPlan / 自定义套餐），点击弹出详情卡片。 | ✅ active |
 | [dsh-vimina](resources/dsh-vimina.md) | ⭐1 | 把 Vimina 的 Windows GUI 自动化能力注册为 DSH 原生工具， | ✅ active |
 | [dsh-volc-balance-card](resources/dsh-volc-balance-card.md) | ⭐1 | DSH sidebar card: Volcengine (火山引擎) account balance and Ark Coding/Agent plan quota, with in-card AK/SK setup. | ✅ active |
+| [dsh-volcengine-provider](resources/dsh-volcengine-provider.md) | ⭐1 | 火山方舟 Agent Plan / Coding Plan 插件：网页登录、账号管理、模型同步和套餐额度。 | ✅ active |
 | [dsh-volcengine-usage](resources/dsh-volcengine-usage.md) | ⭐1 | Draggable Volcengine Coding Plan usage monitor for DeepSeek Harness Web. | ✅ active |
 | [dsh-web-kimi](resources/dsh-web-kimi.md) | ⭐1 | Kimi Coding web search + web fetch providers for the DeepSeek Harness with coding plan key | ✅ active |
 | [dsh-web-notify](resources/dsh-web-notify.md) | ⭐1 | Approval attention plugin for the DSH Web GUI: pending approval/plan-review/question alerts (chime, tab-title & favicon badge, PWA badge, approval-hub dock, OS notify) plus completion, job-failure, disconnect and 429 runtime-error alerts. | ✅ active |
 | [dsh-web-search-zai](resources/dsh-web-search-zai.md) | ⭐1 | GLM/ZAI web search for DeepSeek Harness: Coding Plan quota or REST API billing | ✅ active |
 | [dsh-wemedia-workbench](resources/dsh-wemedia-workbench.md) | ⭐1 | Local-first media workbench for DeepSeek Harness: AI-assisted workflows, revision-bound reviews, native approvals and persistent jobs. | ✅ active |
 | [dsh-workflow](resources/dsh-workflow-1.md) | ⭐1 | Resumable JavaScript workflows with native DSH subagents, jobs, token budgets and worktree isolation. | ✅ active |
+| [dsh-workflow](resources/dsh-workflow-2.md) | ⭐1 | Typed, durable multi-agent dynamic workflows for DeepSeek Harness | ✅ active |
 | [dsh-workflow-canvas](resources/dsh-workflow-canvas-1.md) | ⭐1 | An visual, editable subagent-workflow canvas for DeepSeek Harness, docked in the sidebar. 一个subagent工作流的画布编辑器插件，在侧边栏打开。图形界面编排agent工作流会给你一种当老板的感觉，应该会很爽↖(^ω^)↗ | ✅ active |
 | [dsh-workflow-library](resources/dsh-workflow-library.md) | ⭐1 | Third-party workflow library for DSH: review, save, parameterize and reuse successful task workflows. | ✅ active |
 | [dsh-workflow-orchestrator](resources/dsh-workflow-orchestrator.md) | ⭐1 | Visual workflow orchestrator for DeepSeek Harness (DSH): drag task nodes onto a canvas, wire them into sequential, parallel or gateway-joined graphs, then run. Each node spawns a real DSH task session in its workspace; judge and terminate nodes can end a run early. Live run log, auto-save, zero runtime dependencies. | ✅ active |
@@ -506,9 +524,11 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [dsh-wsl-terraform](resources/dsh-wsl-terraform.md) | ⭐1 | Terraform/OpenTofu plan summary + state list (never apply). | ✅ active |
 | [dsh-xiumi](resources/dsh-xiumi.md) | ⭐1 | DeepSeek Harness 插件：秀米（XIUMI）图文排版自动化 skill，用 Playwright/CDP 操作已登录浏览器完成批量排版、滑动图集、换图、保存与审核核对 | ✅ active |
 | [dsh-zhipu-codingbar](resources/dsh-zhipu-codingbar.md) | ⭐1 | DSH web status bar for Zhipu GLM Coding Plan quotas | ✅ active |
+| [dsh_AutoLoad_workflow](resources/dsh-autoload-workflow.md) | ⭐1 | 加载我们本地自己写的插件 | ✅ active |
 | [dshgodot-workflow](resources/dshgodot-workflow.md) | ⭐1 | Godot 工程开发工作流的本地 DSH 插件：常驻注入精简核心（不占 AGENTS.md 字节预算），完整版按需加载为 godot-workflow 技能 | ✅ active |
 | [eXe](resources/exe.md) | ⭐1 | eXe (Executable) — zero-trusted devices execution plane. 远程设备连接执行 | ✅ active |
 | [falsify-dsh](resources/falsify-dsh.md) | ⭐1 | DeepSeek Harness adapter for the public Falsify CLI. Adjudicator receipt, not a second-opinion workflow. | ✅ active |
+| [fusion-next](resources/fusion-next.md) | ⭐1 | Fusion Next for DeepSeek Harness: per-session planner/executor pair — a frontier Lead reads, briefs and reviews; a cheaper Sidekick writes the code. | ✅ active |
 | [galfree](resources/galfree.md) | ⭐1 | 在 DSH 里自动化制作 Ren'Py galgame 的全流程工作台插件。 | ✅ active |
 | [harniverse](resources/harniverse.md) | ⭐1 | This is the coding agent that it should be. No business promotion or advertisement from specific LLM vendor. It's as vast as the universe, composed by harness plugins as 'planets'. Universe of the harness -- that is Harniverse. | ✅ active |
 | [long-horizon-runtime](resources/long-horizon-runtime.md) | ⭐1 | Durable long-horizon task runtime for DeepSeek Harness — plan, confirm, track, and resume AI work across sessions and interruptions. | ✅ active |
@@ -516,18 +536,22 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [metis](resources/metis.md) | ⭐1 | Self-hosted multi-user cloud workspaces & control plane for DeepSeek Harness (DSH) — isolated Docker Agent OS containers behind Traefik & FastAPI. | ✅ active |
 | [My-Power-Dsh](resources/my-power-dsh.md) | ⭐1 | A DeepSeek Harness plugin bundle: the specialist roster, team plane, workmates, memory, verification, and a native dsh-Go interface. | ✅ active |
 | [oh-my-dsh](resources/oh-my-dsh-11.md) | ⭐1 | oh-my-dsh: OMC-style multi-agent orchestration for DeepSeek Harness — 29 workflow skills + 12 /omd-* slash commands, one-command bundle install + agent preset. | ✅ active |
+| [oh-my-dsh-fleet](resources/oh-my-dsh-fleet.md) | ⭐1 | 把 DSH 当成一家公司来经营。DeepSeek Harness 多 Agent 工作流插件。以 Workspace 管运营，多张 Ticket 各按 SOP 推进。Agent 与人工审核可退回指定节点返工，交付物保留版本。 Run DSH like a company. A multi-agent workflow plugin for DeepSeek Harness with Ticket-based SOPs, agent and human review gates, targeted rework, and versioned deliverables. | ✅ active |
 | [omdsh-runtime](resources/omdsh-runtime.md) | ⭐1 | A headless execution layer that reuses official Harness Profile, Bundle, Cordis, and package operations. It adds deterministic plan/apply, candidate generations, explicit confirmation, and previous-generation recovery without introducing another Loader or daem | ✅ active |
 | [paper-gogo-plugin](resources/paper-gogo-plugin.md) | ⭐1 | DeepSeek Harness plugin for the Paper-gogo evidence-first paper workflow: 18 Phases, G0-G6 gates and four-state evidence audit as native tools, with the workflow and 57 skills bundled in. | ✅ active |
 | [pipeline-mode](resources/pipeline-mode.md) | ⭐1 | LangGraph-style adaptive Planner→Executor→Reviewer pipeline for DSH (DeepSeek Harness) | ✅ active |
 | [pptkit-presentation](resources/pptkit-presentation.md) | ⭐1 | End-user presentation workflows, preview application, and Agent Skill powered by PPTKit. | ✅ active |
 | [project-flow-explainer](resources/project-flow-explainer.md) | ⭐1 | Skill agent: đọc repository mã nguồn và dựng sơ đồ quy trình HTML tương tác, mở offline, có căn cứ file/dòng | Read a codebase, trace a flow, render a self-contained interactive HTML workflow diagram | ✅ active |
 | [rawmem](resources/rawmem.md) | ⭐1 | A tiny local-first raw evidence ledger for AI and human workflows. | ✅ active |
+| [s1cap](resources/s1cap.md) | ⭐1 | System-1 decision models (Jev/Laya/Kev-class) as the governance layer for an LLM agent context lifecycle: growing association graph over session segments, relevance-gated recall with Trace-as-State ordering, and plan pre-ranking — measured in solve rate, cache hit/miss tokens, cost and latency. DSH plugin + harness-agnostic proxy. | ✅ active |
 | [skill-bartender](resources/skill-bartender.md) | ⭐1 | Task-to-skill pairing for DeepSeek Harness — pours the minimal set (usually one; zero when plain tools suffice), prefers workflow skills over hand-composed atomics. Laziness ladder, quarantine → SkillSpector scan → explicit human approval, never auto-installs. 任务配技能 · 懒惰阶梯 · 安全酒窖 · 绝不自动安装 | ✅ active |
+| [skillscan-dsh](resources/skillscan-dsh.md) | ⭐1 | Keep a method from the conversation where it worked. Install just SkillScan in DeepSeek Harness. The two workflows run locally without MemSearch, Python, an embedding service or an extra API key. | ✅ active |
 | [subtitle-studio](resources/subtitle-studio.md) | ⭐1 | Multi-language subtitle translation workflow for dsh: SRT/VTT parsing, sentence-level LLM translation, bilingual merge, alignment validation | ✅ active |
 | [system-one-benchmark-lab](resources/system-one-benchmark-lab.md) | ⭐1 | A local typed-decision control plane for Apple Silicon agents. | ✅ active |
 | [tavern-stages](resources/tavern-stages.md) | ⭐1 | DSH plugin that brings the tavern-cards skill workflows into the standalone @ai4rpg/dsh-stage-switch plugin. The design decision record is docs/DESIGN.md. | ✅ active |
 | [tokensave](resources/tokensave.md) | ⭐1 | DSH（DeepSeek Harness）多项目工作台插件 —— 在 DSH Web 界面里增加「项目中心」与「工作台」两个 tab：卡片式管理多个代码项目，dockview 多面板工作台把主对话、项目预览、免费模型探索者、共享黑板同屏自由编排；配齐一整套智能体协作的通知与自动化能力（侧边栏呼吸灯/角标、通知面板、提示音、自动继续），并对宿主主对话做大量体验优化；还内置一条「tokensave 探索链路」，把方案探索类任务并行委派给免费模型，为主 agent 省 token。 | ✅ active |
 | [TravelPlanner](resources/travelplanner.md) | ⭐1 | 旅行规划助手：DeepSeek Harness (DSH) 的中文旅行规划 agent，实时查 12306 / 飞猪 / 途牛 / 高德，交付单文件 HTML 路书 | ✅ active |
+| [ts8xxx-dev-plugin](resources/ts8xxx-dev-plugin.md) | ⭐1 | TS8XXX series development plugin for DeepSeek Harness: 24 skills, R01-R29, L1/L2/L3 workflow, build/flash/OTA/log/power tools; supports TS8001 and TS8100 with SDK 1.x and 2.0.x. | ✅ active |
 | [workflow-canvas-sidebar](resources/workflow-canvas-sidebar.md) | ⭐1 | Visual AI project workflows for DeepSeek Harness: sources, discussions, revisions and deliverables. | ✅ active |
 | [writing-full-workflow](resources/writing-full-workflow.md) | ⭐1 | 可审阅、可回滚、可复用的中文写作全流程 Codex Skill，覆盖灵感、世界观、人物、大纲、故事线、语料、正文与门禁。 | ✅ active |
 | [xiashuo](resources/xiashuo.md) | ⭐1 | 虾说教材写作 · dsh-course-writer — AI course-authoring workspace plugin for DeepSeek Harness (DSH). 三栏式工作台 · 九阶段门禁 · 课程/章节/资料库/知识图谱 · 导出 TXT/Word · 分享协作。Three-pane workspace, nine-phase gated workflow, lorebook, export & share. | ✅ active |
@@ -541,7 +565,7 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [dsh-trellis](resources/dsh-trellis-1.md) | – | Trellis workflow integration for DeepSeek Harness | ✅ active |
 | [dsh-workflow-worktree](resources/dsh-workflow-worktree.md) | – | Git worktree isolation backend for DeepSeek Harness workflows: implements the registerIsolationAdapter() seam so isolation: 'worktree' works. | ✅ active |
 
-**Automation (128)**
+**Automation (134)**
 
 | Project | Stars | Description | Status |
 |---|---|---|---|
@@ -558,6 +582,7 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [dsh-automation](resources/dsh-automation-1.md) | ⭐14 | DSH Automation — 在独立 DSH Session 中按计划执行和管理编码任务 · Schedule and manage coding tasks in isolated DSH sessions | ✅ active |
 | [dsh-harness-ops](resources/dsh-harness-ops.md) | ⭐11 | Ops toolbox: A/B dual-slot daily snapshot rotation with atomic switch and one-click rollback, plus a 10s watchdog. | ✅ active |
 | [chicheng-cron](resources/chicheng-cron.md) | ⭐8 | DSH 定时任务插件：侧栏「定时任务」入口，cron 定时执行 shell / python / node 脚本、Skill 与 Agent 任务；支持 chicheng-push 与 messaging-core 推送通知、会话归档、移动端适配。 | ✅ active |
+| [dsh-douyin-whale](resources/dsh-douyin-whale.md) | ⭐8 | 大肥鱼的抖音工具层：热榜/搜索/抽帧、原生分享卡片、受控私信，附定时调度器（只看主人发来的视频→写日记→私信回复）和本地 HTTP API。 | ✅ active |
 | [dsh-wallpaper-rotator](resources/dsh-wallpaper-rotator.md) | ⭐8 | DSH 壁纸轮换插件：定时轮换应用背景壁纸（交叉淡化动效）、内置壁纸集、毛玻璃/压暗/文字阴影可读性调节。dsh plugin add 一键安装。 | ✅ active |
 | [dsh-sleep-send](resources/dsh-sleep-send.md) | ⭐6 | DSH Web 的定时发送插件：在输入框右侧提供「定时发送」按钮与配置面板，支持智能时段、自定义日期时间、多个定时任务，并通过 localStorage 持久化任务，刷新页面后自动恢复。 | ✅ active |
 | [dsh-tasks](resources/dsh-tasks.md) | ⭐6 | DeepSeek Harness 插件：cron 定时事项——定时/立即执行新建 agent 会话提交提示词，全屏管理界面 | ✅ active |
@@ -616,8 +641,11 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [dsh-automation-monitor](resources/dsh-automation-monitor.md) | ⭐1 | DSH automation monitor: a read-only "Automations" tab in the conversation view. Shows what runs automatically, when it last ran, when it runs next, and how many tokens it burns. | ✅ active |
 | [dsh-balance](resources/dsh-balance-13.md) | ⭐1 | deepseek herness 计费实时查询，在 DeepSeek Harness 左下角（输入框工具行左端）显示一个小字余额条 ¥ 110.00 + ↻ 刷新按钮，定时自动刷新；设置页可配置刷新间隔与低余额告警阈值（低于阈值余额变红 ⚠ 并提示充值）；对话里说「查一下余额」也可走 deepseek_balance 模型工具。随 DSH 启动自动加载，无需审批。 | ✅ active |
 | [dsh-clock](resources/dsh-clock.md) | ⭐1 | Calendar and clock for DeepSeek Harness: an alarm wakes a chosen conversation at a chosen instant, by keyword, with the system time and the drift injected into the wake. In-process timer plus a Windows Task Scheduler mirror. | ✅ active |
+| [dsh-cn-workday-schedule](resources/dsh-cn-workday-schedule.md) | ⭐1 | Chinese statutory workday & workweek scheduler plugin for DeepSeek Harness (DSH) with State Council holidays and makeup-workday support. | ✅ active |
 | [dsh-computer-use](resources/dsh-computer-use-16.md) | ⭐1 | Codex-style Windows computer use for DeepSeek Harness: UI Automation + screenshots + SendInput, liquid-glass screen overlay, ESC kill switch. Install: dsh plugin --profile web add github:esch30636/dsh-computer-use | ✅ active |
 | [dsh-computer-use](resources/dsh-computer-use-18.md) | ⭐1 | Windows computer-use plugin for DeepSeek Harness: screenshot, mouse, keyboard, window control, UI Automation and clipboard | ✅ active |
+| [dsh-computer-use](resources/dsh-computer-use-20.md) | ⭐1 | Windows computer-use tools for DeepSeek Harness: UI Automation first, OCR second, screenshots last. | ✅ active |
+| [dsh-comsol-plugin](resources/dsh-comsol-plugin.md) | ⭐1 | DeepSeek Harness bundle for COMSOL Multiphysics automation: cross-platform Java runner (Windows/macOS/Linux), model-card Java generator, server diagnostics, bundled comsol skill, and an optional COMSOL Simulation agent preset. | ✅ active |
 | [dsh-connect-trae-models](resources/dsh-connect-trae-models.md) | ⭐1 | Multi-account Trae model pool plugin for DeepSeek Harness: auto-failover, check-in automation, credits | ✅ active |
 | [dsh-continue-on-limit-host](resources/dsh-continue-on-limit-host.md) | ⭐1 | Auto-continue for DeepSeek Harness: when a local model hits its output-token cap, automatically send "continue" so the reply keeps flowing | ✅ active |
 | [dsh-cortex-agency](resources/dsh-cortex-agency.md) | ⭐1 | Memory companion for dsh-cortex: drive pool, idle rumination and metacognition on the host scheduler, off by default, own scope. 记忆内核的伴生层。 | ✅ active |
@@ -629,6 +657,7 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [DSH-EditApart](resources/dsh-editapart.md) | ⭐1 | A schema-driven, automation-first video + photo editor preset for DeepSeek Harness: deterministic render -> critique -> revise, with the edit decision as an auditable, trainable object. Part of the EditTogether collection. | ✅ active |
 | [DSH-Email-Automation](resources/dsh-email-automation.md) | ⭐1 | Embedded AI email workspace for Deepseek Harness | ✅ active |
 | [dsh-fish-soul-patches](resources/dsh-fish-soul-patches.md) | ⭐1 | Unofficial experience patches for dsh-fish-soul (MIT): continuity, auto-continue, reasoning fallback, daily X topics, settings UI. Not affiliated with upstream. | ✅ active |
+| [dsh-goal-iteration](resources/dsh-goal-iteration.md) | ⭐1 | DSH 目标自迭代插件：锚点逐字不改，轮末由独立验证器对照锚点审计，通过才收工、未通过自动续轮。 · Goal self-iteration for DeepSeek Harness: verbatim anchor, per-round independent verifier, auto-continue until it passes. | ✅ active |
 | [dsh-group-status](resources/dsh-group-status.md) | ⭐1 | DSH 侧栏折叠分组聚合徽标：收起的文件夹行显示进行中 / 待审批 / 已完成 / 定时任务 / 等待评审的聚合状态，带数字与悬停明细。分组状态 / 折叠徽标 / 侧栏状态。｜ Aggregate status badges on collapsed workspace folders in the DSH sidebar: running, pending, done, scheduled and waiting-review states, with counts and hover details. | ✅ active |
 | [dsh-gui-guard](resources/dsh-gui-guard.md) | ⭐1 | Windows GUI automation reliability layer: probe whether a window is minimized, foreground or DPI-scaled, then click and type with the coordinate space and activation order handled for you. Zero dependencies, local only. | ✅ active |
 | [dsh-health-scheduler](resources/dsh-health-scheduler.md) | ⭐1 | DSH plugin: device/runtime health monitoring, restart-pressure scoring, maintenance scheduling and action decisions for DeepSeek Harness. It never restarts anything itself. | ✅ active |
@@ -659,6 +688,7 @@ keywords: "deepseek harness, dsh, workflows automation, plugin, awesome"
 | [dsh-sidebar-panel-buttons](resources/dsh-sidebar-panel-buttons.md) | ⭐1 | 把 dsh Web 侧边栏顶部的全局面板菜单（插件 / 扩展管理 / 定时任务 / IM …）从「竖向文字列表」 | ✅ active |
 | [dsh-subagent-watchdog](resources/dsh-subagent-watchdog.md) | ⭐1 | DSH plugin that auto-continues a native continuable subagent once when it ends with explicit max-tokens termination — then stops. No loops, no timers, official seams only. | ✅ active |
 | [dsh-task-center](resources/dsh-task-center.md) | ⭐1 | Task lifecycle plugin suite for DeepSeek Harness (dsh): agents claim work across sessions, wake up on schedule, quota-aware; idle/imported chats auto-mined into board candidates; full web kanban. | dsh 任务全生命周期插件族:跨会话认领、定时唤醒、额度感知、闲置会话自动抽取候选,配 Web 看板。 | ✅ active |
+| [dsh-time](resources/dsh-time.md) | ⭐1 | 一个专门考验人类阅读速度、把聊天框变成“阅后即焚定时炸弹”的赛博沙漏模式。 | ✅ active |
 | [dsh-todo-board](resources/dsh-todo-board.md) | ⭐1 | Cross-session TODO board for DeepSeek Harness (dsh): a draggable floating panel groups tasks by working directory, each task carries a run mode (remind / auto-continue in the current session / auto-open a new session) and two checkboxes (AI done, user verified). | ✅ active |
 | [dsh-tunnel-qr-plugin](resources/dsh-tunnel-qr-plugin.md) | ⭐1 | DSH 免费公网隧道插件：一次性安全密钥二维码自动登录，支持定时刷新与 macOS、Linux、Windows。 | ✅ active |
 | [dsh-wallpaper](resources/dsh-wallpaper-12.md) | ⭐1 | DSH Web GUI 本地壁纸插件:上传本地图片/视频、手动切换、定时轮换与随机播放,带清晰度/压暗/模糊/填充调节 | ✅ active |

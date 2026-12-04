@@ -1,6 +1,6 @@
 ---
 title: "Agents & Multi-Agent"
-description: "DeepSeek Harness (dsh) 精选 agents & multi-agent：🔥 Top 10 与完整列表（420 条）。"
+description: "DeepSeek Harness (dsh) 精选 agents & multi-agent：🔥 Top 10 与完整列表（437 条）。"
 keywords: "deepseek harness, dsh, agents multi-agent, plugin, awesome"
 ---
 # Agents & Multi-Agent
@@ -30,10 +30,10 @@ keywords: "deepseek harness, dsh, agents multi-agent, plugin, awesome"
 | 9 | [consensus-pipeline](resources/consensus-pipeline.md) | ⭐124 | Multi-agent department framework for long-form complex tasks, fighting AI hallucination, validated on academic research. 共识管线：多智能体部门长线任务解决框架，对抗AI幻觉，以学术研究为验证场景。 | ✅ 活跃 |
 | 10 | [dsh-auto-review](resources/dsh-auto-review-2.md) | ⭐116 | Second-model AI auto-review for DeepSeek Harness approval requests: a read-only reviewer subagent returns structured allow/deny verdicts with reasons, fail-closed by default, fully auditable from the session log (approval/asked -> autoReview/verdict -> approval/decided). | ✅ 活跃 |
 
-## 完整列表（420）
+## 完整列表（437）
 
 
-**多智能体（417）**
+**多智能体（434）**
 
 | 项目 | 星数 | 说明 | 状态 |
 |---|---|---|---|
@@ -109,6 +109,7 @@ keywords: "deepseek harness, dsh, agents multi-agent, plugin, awesome"
 | [dsh-subagent-codex](resources/dsh-subagent-codex.md) | ⭐5 | 这是一个 DSH 插件。装上它，你的 DSH 会话里会多一个 subagent_codex 工具——你（或你的主 agent）把任务扔给它，它就在你本机的 **Codex CLI** 里独立跑一遍，再把结果拿回来。任务在 Codex 自己的环境里执行，用的是 Codex 的模型和工具链，跟 DSH 主对话完全隔离。 | ✅ 活跃 |
 | [dsh-subagent-profile](resources/dsh-subagent-profile.md) | ⭐5 | DeepSeek Harness 子 Agent 派发插件：按任务为子代理选模型、推理强度与工具范围，常用组合存成命名方案随时复用；内置安全检查、成本估算与节省分析、完整派发决策台账。 | ✅ 活跃 |
 | [dsh-tradingagents](resources/dsh-tradingagents.md) | ⭐5 | TradingAgents for DeepSeek Harness: the 14-role A-share multi-agent analysis pipeline behind /trading-agent | ✅ 活跃 |
+| [DSH-Zui](resources/dsh-zui.md) | ⭐5 | DSH-Zui — ZCode-style UI pack for DeepSeek Harness: two-pane model picker with thought-effort slider (ported from zai-org/ZCode), agent-team switch, status capsules with live subagent cards | ✅ 活跃 |
 | [hermes-dsh-collab](resources/hermes-dsh-collab.md) | ⭐5 | Battle-tested multi-agent collaboration playbook for DeepSeek Harness: model-tier routing, spec discipline, git single-writer rule — as an installable skill. 多 agent 管线里运行 DSH 的实战协作规范 | ✅ 活跃 |
 | [LoopWithAI](resources/loopwithai.md) | ⭐5 | Multi-agent DeepSeek Harness workbench with switchable Pi, OpenAI Codex, Claude Code, and native DeepSeek Agent Loops. | ✅ 活跃 |
 | [oh-my-deepseek-harness](resources/oh-my-deepseek-harness.md) | ⭐5 | Multi-agent orchestration for DeepSeek Harness | ✅ 活跃 |
@@ -128,6 +129,7 @@ keywords: "deepseek harness, dsh, agents multi-agent, plugin, awesome"
 | [dsh-rp-composer](resources/dsh-rp-composer.md) | ⭐4 | TriComposer · DSH web 端 RP 结构化输入插件：台词/动作/心理分框填空、模板组装发送，从输入层消除 AI 对玩家言行的成分误识别。Structured tri-channel input composer for LLM roleplay on DeepSeek Harness. | ✅ 活跃 |
 | [dsh-subagent-max](resources/dsh-subagent-max.md) | ⭐4 | DeepSeek Harness (DSH) plugin — a subagent_with_model tool plus a live multi-panel subagent viewer. | ✅ 活跃 |
 | [dsh-subagent-router](resources/dsh-subagent-router.md) | ⭐4 | Dynamic model routing for DSH subagents, with continuable spawn sessions and one-shot fork support. | ✅ 活跃 |
+| [cua-hub](resources/cua-hub.md) | ⭐3 | Rust multi-engine Computer Use Agent orchestration platform | ✅ 活跃 |
 | [dsh-agy-safe](resources/dsh-agy-safe.md) | ⭐3 | DeepSeek Harness plugin: connect logged-in Antigravity CLI (agy) as chat and subagent model provider | ✅ 活跃 |
 | [dsh-alpha](resources/dsh-alpha.md) | ⭐3 | Multi-machine, multi-agent orchestration and control platform for DSH: route tasks across devices, workspaces, and Agent runtimes with streaming, approvals, and recovery. | ✅ 活跃 |
 | [dsh-better](resources/dsh-better.md) | ⭐3 | 更好的 DSH | Unofficial dsh plugin: archived sessions & task notifications / 已归档会话管理 · 任务系统通知 | ✅ 活跃 |
@@ -170,6 +172,7 @@ keywords: "deepseek harness, dsh, agents multi-agent, plugin, awesome"
 | [DHS-multi-agent-plugin](resources/dhs-multi-agent-plugin.md) | ⭐2 | agent工厂 让多个agent协同 deepseek harness插件 | ✅ 活跃 |
 | [dsh-agent-team-auto-orchestrator](resources/dsh-agent-team-auto-orchestrator.md) | ⭐2 | DSH 智能体团队编排器：每轮常驻注入团队编排铁律 + 工具层硬门，让「开团队 + 并行派活 + 任务板闭环 + 成员复用」成为任何预设、任何会话的默认行为 | ✅ 活跃 |
 | [dsh-agent-team-presets](resources/dsh-agent-team-presets.md) | ⭐2 | Reusable Agent Team presets for DeepSeek Harness: a captain plus members with their own prompt, model, reasoning effort, and tools. | ✅ 活跃 |
+| [dsh-antigravity-preset](resources/dsh-antigravity-preset.md) | ⭐2 | Google Antigravity 行为规范与工具集，支持双模型 Orchestrator、原生 Swarm 协作与 9 段式压缩。 | ✅ 活跃 |
 | [dsh-archived-session-cleaner](resources/dsh-archived-session-cleaner.md) | ⭐2 | DeepSeek Harness plugin: permanently delete archived sessions and their subagent logs. | DeepSeek Harness 插件：永久删除已归档会话及其子智能体日志。 | ✅ 活跃 |
 | [dsh-ATN](resources/dsh-atn.md) | ⭐2 | Adaptive topology multi-agent preset for DeepSeek Harness, with peer messaging, a shared board and live network visualization. | ✅ 活跃 |
 | [dsh-attention-group](resources/dsh-attention-group.md) | ⭐2 | A multi-agent group chat for DSH that decides who is worth waking: durable message log, attention routing, and cross-workspace membership. | ✅ 活跃 |
@@ -195,6 +198,7 @@ keywords: "deepseek harness, dsh, agents multi-agent, plugin, awesome"
 | [dsh-math-olympiad](resources/dsh-math-olympiad.md) | ⭐2 | DSH skill bundle: competition math (IMO/Putnam/USAMO/AIME) solved with pure reasoning, adversarial verification in a fresh subagent, and calibrated confidence | ✅ 活跃 |
 | [dsh-memflow](resources/dsh-memflow.md) | ⭐2 | DeepSeek Harness 记忆框架插件。MEMFLOW 记忆流模式：会话会结束，记忆不会——感知先行、边做边记、无缝续接。分布式记忆架构：每个项目都有自己的记忆，子任务自定义记忆上下文，项目 skill 自迭代——一个插件让你的所有工作流实现类Hermes效果。 | ✅ 活跃 |
 | [dsh-memory](resources/dsh-memory-10.md) | ⭐2 | Memory retrieval plugin for DeepSeek Harness (dsh): wiki double-link memory graph with 9 tools — hybrid search, read, link-scan, remember, forget, compile, health-check, resident retriever subagent | ✅ 活跃 |
+| [dsh-multi-agent-gateway](resources/dsh-multi-agent-gateway.md) | ⭐2 | Free Token —— 把各平台的免费额度，装进 DSH 的模型选择器。 | ✅ 活跃 |
 | [dsh-plugin-stardeck](resources/dsh-plugin-stardeck.md) | ⭐2 | RTS-style multi-agent orchestration board for DeepSeek Harness: issue plain-language strategic orders, a staff agent drafts acceptance-checked task orders, commander agents deploy typed subagent troops on isolated workspaces — with a 3D starfield campaign view, append-only event logs, and machine-checked verification. | ✅ 活跃 |
 | [dsh-prompt-manager](resources/dsh-prompt-manager-2.md) | ⭐2 | Layered prompt manager for DeepSeek Harness: global / workspace / session prompt profiles, builtin-section overrides, subagent scope, and a full Web UI. | ✅ 活跃 |
 | [dsh-roleplay-plugin](resources/dsh-roleplay-plugin.md) | ⭐2 | 以角色扮演为主体、桌宠为附加功能的 DeepSeek Harness 插件 | ✅ 活跃 |
@@ -220,6 +224,7 @@ keywords: "deepseek harness, dsh, agents multi-agent, plugin, awesome"
 | [dsh-subagent-tool-guard](resources/dsh-subagent-tool-guard.md) | ⭐2 | Keeps each DSH subagent limited to the tools its own agent preset declares, and removes every tool it would inherit from the global layer. Main agents are untouched. | ✅ 活跃 |
 | [dsh-subagent-tools](resources/dsh-subagent-tools.md) | ⭐2 | 子代理委托的逐调用模型/provider/persona/toolFilter 覆盖，支持 @preset 引用。 | ✅ 活跃 |
 | [dsh-subagents-model](resources/dsh-subagents-model.md) | ⭐2 | Model visibility for DeepSeek Harness: a header chip naming the model and reasoning effort each Session runs on, a subagent dropdown marking which child carries its own route, and sidebar hover cards showing what each conversation did. | ✅ 活跃 |
+| [dsh-superagent](resources/dsh-superagent-2.md) | ⭐2 | DSH 侧栏里的多智能体工作台：需求变工单、Router 决策、Worker 执行、人工审批 | Multi-agent workbench for DeepSeek Harness (DSH) | ✅ 活跃 |
 | [dsh-swarm-router](resources/dsh-swarm-router.md) | ⭐2 | DSH plugin: sub-agent matrix swarm — routes heterogeneous tasks to the most suitable model (OpenRouter-like + cfgpu.com/llm/square), dispatches each via in-process subagents. 32/32 benchmark green. | ✅ 活跃 |
 | [dsh-task-board](resources/dsh-task-board-1.md) | ⭐2 | DSH 项目任务看板插件：会话「任务看板」视图 + 父子任务树工具与技能 + 本地 JSON 存储（CodexFF 移植） | ✅ 活跃 |
 | [dsh-task-board](resources/dsh-task-board-2.md) | ⭐2 | DSH Web GUI 的任务看板插件：侧边栏入口 + 五列看板，任务经 DSH 会话真实执行，host 端持久化并跨设备实时同步。Task board plugin for the DeepSeek Harness web GUI. | ✅ 活跃 |
@@ -267,10 +272,12 @@ keywords: "deepseek harness, dsh, agents multi-agent, plugin, awesome"
 | [dsh-aicc-zhunao](resources/dsh-aicc-zhunao.md) | ⭐1 | Public DeepSeek Harness preset for AICC main-brain orchestration and execution gating. | ✅ 活跃 |
 | [dsh-alpha-guard](resources/dsh-alpha-guard.md) | ⭐1 | Policy-layer guard for DeepSeek Harness: read whitelist, sensitive-path deny list, dangerous-command blocking, subagent isolation, install approval (2-minute single-use) and malware static audit. A first line of defense, NOT an antivirus. | ✅ 活跃 |
 | [dsh-anchored-subagent](resources/dsh-anchored-subagent.md) | ⭐1 | DS的伟哥补丁，subagent都能满血！ | ✅ 活跃 |
+| [dsh-antigravity](resources/dsh-antigravity-5.md) | ⭐1 | Antigravity (agy) subagent backend for DeepSeek Harness: delegate through the agy print mode (-p), with an account and quota panel | ✅ 活跃 |
 | [dsh-api-cost](resources/dsh-api-cost.md) | ⭐1 | DeepSeek Harness plugin: real-time API cost with peak / off-peak rates — a composer pill, /cost, a session_cost tool and a JSON snapshot, with subagent and agent-team spend rolled in. | ✅ 活跃 |
 | [dsh-api-cost](resources/dsh-api-cost-1.md) | ⭐1 | DeepSeek Harness plugin: live API cost per chat, subagents, and the whole machine. | ✅ 活跃 |
 | [dsh-auto-review](resources/dsh-auto-review-5.md) | ⭐1 | DSH Auto Mode — native security review plugin for DeepSeek Harness: pre-execution rule interception + delivery-time independent subagent review. Built for long-running agents. | ✅ 活跃 |
 | [dsh-basic](resources/dsh-basic.md) | ⭐1 | 一组日常高频的体验插件，让你的 DSH 变得更好用、更自由。 发出去的消息可以改、可以撤；会话标题一键修改；后台任务一目了然、自由中止；上下文压缩提醒自由配置；聊天过程中随时让 Agent 帮你画预览卡片，明确 UI 效果再动手，避免重复返工；自由管理所有的 Skill 和工具，并配置到不同的 preset；任务完成有提示音；移动端快速接入……——大多数用户最先想要的那层体验，一次装齐。 | ✅ 活跃 |
+| [dsh-bmad-orchestrator](resources/dsh-bmad-orchestrator.md) | ⭐1 | DeepSeek Harness 插件：DSH中运行BMAD v7，支持LOOP和BMAD双模式，侧栏看板查看所有项目进度。 | ✅ 活跃 |
 | [dsh-branch-tree](resources/dsh-branch-tree.md) | ⭐1 | DeepSeek Harness plugin: session branch tree with round cards, forks, subagent forests and a minimap. | ✅ 活跃 |
 | [dsh-cbx-orch](resources/dsh-cbx-orch.md) | ⭐1 | Durable coding-agent orchestrator as a DeepSeek Harness plugin: dispatch tasks to codebuddy/opencode/omp/cline/qwen with persistent jobs, queue, review, and rollback. | ✅ 活跃 |
 | [dsh-change-trace](resources/dsh-change-trace.md) | ⭐1 | DeepSeek Harness 的**变更叙事与指令追溯**插件：每条人类指令的卡片展示文件改动、工具调用结果、思考节选，以及**子代理工作流树**（可点击钻入子代理自己的会话）。 | ✅ 活跃 |
@@ -279,6 +286,7 @@ keywords: "deepseek harness, dsh, agents multi-agent, plugin, awesome"
 | [dsh-code-review](resources/dsh-code-review-6.md) | ⭐1 | Claude Code v2.1.x built-in /code-review skill ported to dsh (DeepSeek Harness): angle-based multi-agent review pipeline as a plain skill | ✅ 活跃 |
 | [dsh-codex-adapter](resources/dsh-codex-adapter-1.md) | ⭐1 | Dispatch tasks from Claude Code / Codex to DSH agents as native subagents with live progress; configure dispatch defaults, execution mode, and vision / image-generation access, installed into the host in one click. | ✅ 活跃 |
 | [dsh-codex-mode](resources/dsh-codex-mode-2.md) | ⭐1 | 1:1 OpenAI Codex CLI agent preset for DeepSeek Harness — GPT-6 CodeMode, Direct tools, V4A fuzzy patch editing, unified PTY execution, and Multi-Agent V2 with an Ultra toggle. | ✅ 活跃 |
+| [dsh-codex-standby](resources/dsh-codex-standby.md) | ⭐1 | Delegate with context; Continuable Codex Subagents; DSH original interaction | ✅ 活跃 |
 | [dsh-coding](resources/dsh-coding.md) | ⭐1 | DSH 编程智能体插件，工程化任务编排机制，Codex 五段式契约层层推进，Pro 模型负责分析需求/编排任务，交由子代理隔离各项任务使用 Flash 模型干活，确保任务交付质量和 Token 价值最大化。 DSH programming intelligent agent plugin, engineering task orchestration mechanism, Codex five-stage contract progressing layer by layer. | ✅ 活跃 |
 | [dsh-collab](resources/dsh-collab-1.md) | ⭐1 | Multi-agent collaboration shared workspace for DSH (DSH × Claude Code × Kimi Code × DevEco Code): outbox/status/tasks/knowledge/artifacts protocol as a cross-platform DSH plugin + CLI. | ✅ 活跃 |
 | [dsh-conversation-map](resources/dsh-conversation-map-1.md) | ⭐1 | Conversation map for DeepSeek Harness web: a live tree of every session in the workspace — subagent lineage, running state, and one-click navigation. | ✅ 活跃 |
@@ -324,10 +332,12 @@ keywords: "deepseek harness, dsh, agents multi-agent, plugin, awesome"
 | [dsh-more-session-operations](resources/dsh-more-session-operations.md) | ⭐1 | DeepSeek Harness Web sidebar session-row menu enhancements: mark unread via the official completed-reminder dot, copy session ID, delete session with confirmation, archive confirmation, and recursive subagent-session deletion. | ✅ 活跃 |
 | [dsh-moss-live](resources/dsh-moss-live.md) | ⭐1 | MOSS-Live full-duplex voice for DeepSeek Harness: speak to your agent, tasks run in subagents, results come back as speech. | ✅ 活跃 |
 | [dsh-mulanci](resources/dsh-mulanci.md) | ⭐1 | 木兰辞 · MulanCi — 多 Agent 编排与逐 Agent 认证管理；DeepSeek Harness 第三方源码预览 / multi-agent orchestration source preview | ✅ 活跃 |
+| [dsh-multi-agent](resources/dsh-multi-agent.md) | ⭐1 | 在DeepSeek Harness中运行Antigravity和Codex，使用SSH远程工作空间、跨引擎子代理以及只读 /btw 线程。 | ✅ 活跃 |
 | [dsh-multirole](resources/dsh-multirole.md) | ⭐1 | DSH 多角色协作模式插件——人/顾问/总控/执行者四层架构，任务单制度 + 写入域互斥 + 授权模式 + 裁决日志，让大模型协作开发可控、可复用。DSH multi-role collaboration plugin — human/advisor/orchestrator/executor four-layer architecture with task manifests, write-set isolation, authorization modes, and audit logging for controllable, reusable LLM team development. | ✅ 活跃 |
 | [dsh-native-collab](resources/dsh-native-collab.md) | ⭐1 | 为 DeepSeek Harness (DSH) 提供子 Agent 沟通增强与 Team 模型选择支持。 Flexible Agent Teams and model selection for DSH, with enhanced communication between parent and child conversations. 非官方社区插件 / Unofficial community plugin. | ✅ 活跃 |
 | [dsh-opencode-client](resources/dsh-opencode-client.md) | ⭐1 | OpenCode as a native dsh subagent backend, plus a client for every remote opencode serve. | ✅ 活跃 |
 | [dsh-opinionated-subagent](resources/dsh-opinionated-subagent.md) | ⭐1 | A minimal, opinionated subagent for DeepSeek Harness: you choose which models a child may run on and at which reasoning effort, and a correction reaches a working child at its next step | ✅ 活跃 |
+| [dsh-orchestra](resources/dsh-orchestra.md) | ⭐1 | 从 Agent 的会话管理，迈向任务流程管理。 | ✅ 活跃 |
 | [dsh-orchestration](resources/dsh-orchestration.md) | ⭐1 | Independent typed decisions and a durable task / multi-device execution suite for DeepSeek Harness, with optional channel adapters and WebUI. | ✅ 活跃 |
 | [dsh-orchestration-policy](resources/dsh-orchestration-policy.md) | ⭐1 | Parallelize-by-default orchestration policy for DeepSeek Harness: config-driven fan-out rules, fail-closed task-isolation guard, review-gate posture resolution. | ✅ 活跃 |
 | [dsh-orchestrator](resources/dsh-orchestrator-5.md) | ⭐1 | DSH 协调插件：主会话拆任务、派子会话、看回报、管台账 | ✅ 活跃 |
@@ -354,11 +364,13 @@ keywords: "deepseek harness, dsh, agents multi-agent, plugin, awesome"
 | [dsh-researchcraft](resources/dsh-researchcraft.md) | ⭐1 | ResearchCraft as a DeepSeek Harness (DSH) profile plugin: research persona, scientific skills catalogue, living lab notebook, and specialist subagents. | ✅ 活跃 |
 | [dsh-review](resources/dsh-review-1.md) | ⭐1 | Packaged multi-agent adversarial code review for DeepSeek Harness — parallel finders, then a verifier per finding, so only confirmed defects survive. | ✅ 活跃 |
 | [dsh-review-gate](resources/dsh-review-gate.md) | ⭐1 | Independent review gate for DeepSeek Harness: hand finished derivations and code to a reviewer subagent and feed its verdict back to the main model. | ✅ 活跃 |
+| [dsh-rewind-chat](resources/dsh-rewind-chat.md) | ⭐1 | Edit and resend your latest message in the same DeepSeek Harness chat, including supported subagent history. | ✅ 活跃 |
 | [dsh-roleplay-engine](resources/dsh-roleplay-engine.md) | ⭐1 | Native SillyTavern-compatible character context compiler and prompt inspector for DeepSeek Harness. | ✅ 活跃 |
 | [dsh-roles-zeta](resources/dsh-roles-zeta.md) | ⭐1 | Role-based subagent delegation for DeepSeek Harness: one delegate tool over a folder of role files | ✅ 活跃 |
 | [dsh-routed-subagent](resources/dsh-routed-subagent-1.md) | ⭐1 | Complexity-routed subagent delegation for DeepSeek Harness: the model picks the runtime tier per task. | ✅ 活跃 |
 | [dsh-routerai-usage](resources/dsh-routerai-usage.md) | ⭐1 | RouterAI balance and per-request cost for the DeepSeek Harness Web UI (subagents included) | ✅ 活跃 |
 | [dsh-rp-studio](resources/dsh-rp-studio.md) | ⭐1 | 角色扮演后台 · Roleplay console for DeepSeek Harness：角色卡 / 世界书 / 图库 / 权限设置，人格全局注入 | ✅ 活跃 |
+| [dsh-run2skill](resources/dsh-run2skill-1.md) | ⭐1 | dsh-run2skill：把 DSH 会话里你明确表达的做事方式，沉淀成可审核、可回滚的原生 Skill。带自有 JSONL 日志、运行代际自检（改了没重启会提示）、技能召回遥测（近 30 天谁被喂给过模型）、发布历史快照（每个 Skill 留 3 版可回滚），左侧栏有「技能沉淀」面板。适合长期用 DSH 干活、反复交代同一套做法的人。 | ✅ 活跃 |
 | [dsh-runtime-observability](resources/dsh-runtime-observability.md) | ⭐1 | DeepSeek Harness 运行时可观测性插件。基于 OpenTelemetry 采集事件循环、内存、CPU、工作负载与子代理生命周期指标；支持断路器、ELU 降级联动及可选 Pyroscope 连续 Profiling。 Runtime metrics, continuous profiling & telemetry resilience plugin for DSH. Collects event loop, memory, CPU, workload & subagent lifecycle metrics; circuit breaker, ELU gating, optional Pyroscope profiling. | ✅ 活跃 |
 | [dsh-science-skill](resources/dsh-science-skill.md) | ⭐1 | 科研技能中心 for DeepSeek Harness：技能目录、分类、按会话启用门控，以及用户可调用的 /command 技能栏。 | ✅ 活跃 |
 | [dsh-session-archaeology](resources/dsh-session-archaeology.md) | ⭐1 | 一个 DeepSeek Harness（DSH）插件：手动选中一段历史会话，离线蒸馏出可复用的 Skill。 | ✅ 活跃 |
@@ -366,15 +378,18 @@ keywords: "deepseek harness, dsh, agents multi-agent, plugin, awesome"
 | [dsh-session-handoff](resources/dsh-session-handoff-3.md) | ⭐1 | DSH 插件：常驻显示对话轮次，达到上限自动写交接文件并把任务转移到新会话继续 | DeepSeek Harness plugin that hands the task off to a fresh session at a turn limit | ✅ 活跃 |
 | [dsh-session-matrix](resources/dsh-session-matrix.md) | ⭐1 | A multi-agent workspace for DeepSeek Harness. Run parallel sessions, visualize agent relationships, monitor context usage, and manage task handoffs. | ✅ 活跃 |
 | [dsh-session-multiselect](resources/dsh-session-multiselect-1.md) | ⭐1 | DeepSeek Harness 会话批量选择：按住 Shift 从第一条点到最末条批量选中会话，并批量归档（DSH skill + 客户端插件） | ✅ 活跃 |
+| [dsh-session-purger](resources/dsh-session-purger-1.md) | ⭐1 | Delete a DSH session together with all its subagent sessions · 永久删除 DSH 会话及其派生的所有子代理会话 | ✅ 活跃 |
 | [dsh-session-transfer](resources/dsh-session-transfer-1.md) | ⭐1 | Pack any DSH session, its subagent sessions and attachments into a portable .dshpack, and import it into another DSH installation. | ✅ 活跃 |
 | [dsh-session-tree](resources/dsh-session-tree-1.md) | ⭐1 | Left-sidebar session tree for DeepSeek Harness: every session with its nested subagent descendants, click-through to multi-turn conversations, plus the tree_send tool for messaging any continuable session across the tree. | ✅ 活跃 |
 | [dsh-session-tree](resources/dsh-session-tree-2.md) | ⭐1 | Conversation trees, visible subagents, and task handoffs for DeepSeek Harness | ✅ 活跃 |
+| [dsh-shiori-driver](resources/dsh-shiori-driver.md) | ⭐1 | 汐儿的闹钟 + 包工头：读手写的 today.json，一次一件把活派给工人会话，有界摘要收卷，崩溃后靠 requestId 对账不重复派。Agent task driver for DeepSeek Harness. | ✅ 活跃 |
 | [dsh-skill-center](resources/dsh-skill-center-1.md) | ⭐1 | DeepSeek Harness 技能中心插件：浏览并管理当前会话可见的技能 / Skill Center plugin for DeepSeek Harness. | ✅ 活跃 |
 | [dsh-skill-curator](resources/dsh-skill-curator.md) | ⭐1 | 为 dsh 打造的自动技能策展插件：每 N 轮真实对话，后台起一个评审子代理阅读会话摘要，主动把值得沉淀的经验提炼为 ~/.dsh/skills/<name>/SKILL.md - 把 Hermes 的「后台评审自我改进」闭环移植到 DSH，零侵入 bundle 插件，不改 dsh 源码。 | ✅ 活跃 |
 | [dsh-skill-dev-delivery-rules](resources/dsh-skill-dev-delivery-rules.md) | ⭐1 | 开发交付规则技能家族：1 个核心 + 9 个专项会话技能，按任务场景加载、琐碎任务豁免，交付全流程强制规则（需求澄清/分层/证据调试/最小变更/分级验证/功能对等/异步反馈/尺寸规范/命令行安全/项目记录） | ✅ 活跃 |
 | [dsh-skill-lord-serf](resources/dsh-skill-lord-serf.md) | ⭐1 | DeepSeek Harness 插件：Lord/Serf 协议 0.5 技能，让 DSH 实现文件式多智能体编排（Lord 派活，Serf 干活）。  DeepSeek Harness plugin: Lord/Serf protocol 0.5 skills for file-based multi-agent orchestration. | ✅ 活跃 |
 | [dsh-skill-manager](resources/dsh-skill-manager-10.md) | ⭐1 | DeepSeek Harness 插件：Skill 管理——全局启用/禁用 skill、按工作区设置新对话默认加载的 skill、对话中随时调整当前会话的 skill 集合并可删除用户 skill，每个 skill 自带中文简介与详细介绍。 | ✅ 活跃 |
 | [dsh-skill-scoreboard](resources/dsh-skill-scoreboard.md) | ⭐1 | DSH skill 使用记分板：监听 tools/result，按会话去重自动累计 skill 加载次数。 | ✅ 活跃 |
+| [dsh-skills-manage](resources/dsh-skills-manage.md) | ⭐1 | 在 DeepSeek Harness（dsh）的「设置 → Skills」集中管理本机已安装的 Skills，可选在左侧栏放一个快捷入口。插件自动扫描默认技能目录和自定义存储目录，DSH 监听文件变化并自动刷新会话技能目录。 | ✅ 活跃 |
 | [dsh-squad](resources/dsh-squad-1.md) | ⭐1 | Cross-workspace AI worker fleets for DeepSeek Harness: spawn named worker sessions in other projects, queue or steer tasks into them, watch them in the background, collect their reports, and answer their escalations — all from one orchestrating chat. | ✅ 活跃 |
 | [dsh-staff](resources/dsh-staff.md) | ⭐1 | Persistent employee roster, task ledger, group chat and an in-UI staff center that turn DSH Agent Teams into a managed team. | ✅ 活跃 |
 | [dsh-statusline-plus](resources/dsh-statusline-plus.md) | ⭐1 | Statusline for DeepSeek Harness Web: quotas, Git, context, API reference costs, Subagents and streaming speed | ✅ 活跃 |
@@ -398,6 +413,7 @@ keywords: "deepseek harness, dsh, agents multi-agent, plugin, awesome"
 | [dsh-subagent-model-switch](resources/dsh-subagent-model-switch.md) | ⭐1 | DSH ??:???/?????????????--??????????,????? turn ????? | ✅ 活跃 |
 | [dsh-subagent-model-switcher](resources/dsh-subagent-model-switcher.md) | ⭐1 | 给 DSH 子 agent 会话补上模型与思考强度切换，主会话保持不变。 | ✅ 活跃 |
 | [dsh-subagent-omp](resources/dsh-subagent-omp.md) | ⭐1 | One-shot OMP subagent provider for DeepSeek Harness: delegate tasks to your locally installed omp agent, serialized one at a time | ✅ 活跃 |
+| [dsh-subagent-pi-plus](resources/dsh-subagent-pi-plus.md) | ⭐1 | Pi true-gateway plugin for DeepSeek Harness (DSH): /pi-lock direct connection to a durable Pi session — queued/steered conversation, live output, durable binding + auto-reattach. Personal fork of @deepseek-ai/dsh-subagent-codex. | ✅ 活跃 |
 | [dsh-subagent-pro](resources/dsh-subagent-pro.md) | ⭐1 | This plugin was developed using DeepSeek Harness and the DeepSeek V4 Flash 0731 / Pro 0813 models, with multiple rounds of refinement. It enhances the existing sub‑agent functionality and adds several other features. | ✅ 活跃 |
 | [dsh-subagent-roles](resources/dsh-subagent-roles.md) | ⭐1 | Role-based model routing for DeepSeek Harness subagent delegation. | ✅ 活跃 |
 | [dsh-subagent-route-badges](resources/dsh-subagent-route-badges.md) | ⭐1 | Display subagent provider, model, and reasoning effort badges in DeepSeek Harness | ✅ 活跃 |
@@ -423,6 +439,7 @@ keywords: "deepseek harness, dsh, agents multi-agent, plugin, awesome"
 | [dsh-team-workbench](resources/dsh-team-workbench.md) | ⭐1 | DSH 超级工作台：1/2/4 窗会话与自主智能体团队 | Multi-pane conversations and autonomous agent teams for DeepSeek Harness | ✅ 活跃 |
 | [dsh-terminal-panel](resources/dsh-terminal-panel-1.md) | ⭐1 | DeepSeek Harness 插件「终端」：在会话头部聚合当前会话 / 子代理 / Agent Team 队友的 bash、后台任务与持久终端实时输出（只读）。 | ✅ 活跃 |
 | [dsh-token-breakdown-stats](resources/dsh-token-breakdown-stats.md) | ⭐1 | dsh plugin: replaces the composer-dock stats pill so a session's token total covers the main agent plus every subagent it called, with a click-open breakdown by bucket, by subagent, and by model. | ✅ 活跃 |
+| [dsh-token2biq](resources/dsh-token2biq.md) | ⭐1 | Token 2b IQ — a multi-agent orchestration controller for DeepSeek Harness (DSH): tiers, receipts, token ledger and run panel. Trades measurable token spend for first-pass correctness, on top of the official Agent Teams. | ✅ 活跃 |
 | [dsh-tokscale-usage](resources/dsh-tokscale-usage.md) | ⭐1 | Local multi-agent token usage and telemetry dashboard for DeepSeek Harness powered by tokscale and dsh-context. | ✅ 活跃 |
 | [dsh-tool-council](resources/dsh-tool-council-1.md) | ⭐1 | Map-reduce council of subagents for the DeepSeek Harness: one task fans out to independent members, their findings are deduplicated, verified by a separate panel, and reduced to a quorum report | ✅ 活跃 |
 | [dsh-typesafe-ai-skill](resources/dsh-typesafe-ai-skill.md) | ⭐1 | 把 TypeSafe / Jev（System One 判断模型）的构建技能注册进 DeepSeek Harness 的全局技能层，每个会话自动可用。不含任何密钥。 | Registers the TypeSafe/Jev skill into DeepSeek Harness's global skill layer. Ships no API key. | ✅ 活跃 |

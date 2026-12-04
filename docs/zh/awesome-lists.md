@@ -1,6 +1,6 @@
 ---
 title: "Awesome Lists & Registries"
-description: "DeepSeek Harness (dsh) 精选 awesome lists & registries：🔥 Top 10 与完整列表（594 条）。"
+description: "DeepSeek Harness (dsh) 精选 awesome lists & registries：🔥 Top 10 与完整列表（598 条）。"
 keywords: "deepseek harness, dsh, awesome lists registries, plugin, awesome"
 ---
 # Awesome Lists & Registries
@@ -30,10 +30,10 @@ keywords: "deepseek harness, dsh, awesome lists registries, plugin, awesome"
 | 9 | [awesome-deepseek-harness](resources/awesome-deepseek-harness.md) | ⭐966 | Curated guide to DeepSeek Harness (dsh) and its best community plugins | ✅ 活跃 |
 | 10 | [awesome-dsh-plugin](resources/awesome-dsh-plugin-anil-matcha-1.md) | ⭐966 | A curated list of plugins for DeepSeek Harness (dsh) - DeepSeek Harness plugin ecosystem | ✅ 活跃 |
 
-## 完整列表（594）
+## 完整列表（598）
 
 
-**注册表（594）**
+**注册表（598）**
 
 | 项目 | 星数 | 说明 | 状态 |
 |---|---|---|---|
@@ -102,6 +102,7 @@ keywords: "deepseek harness, dsh, awesome lists registries, plugin, awesome"
 | [awesome-deepseek-harness-zh](resources/awesome-deepseek-harness-zh.md) | ⭐18 | DeepSeek Harness 中文使用指南与资源大全：dsh 安装教程、模型与 API Key 配置、插件、Skills、MCP、报错排查 | ✅ 活跃 |
 | [dsh-delete-chat](resources/dsh-delete-chat.md) | ⭐18 | A DeepSeek Harness session manager: a settings page that lists every session and lets you archive (hide), unarchive (restore), and permanently delete sessions. | ✅ 活跃 |
 | [dsh-plugin-hub](resources/dsh-plugin-hub-list.md) | ⭐17 | DeepSeek Harness community plugin registry with evidence-based screening | ✅ 活跃 |
+| [dsh-plugin-update-doctor](resources/dsh-plugin-update-doctor.md) | ⭐17 | Unofficial DSH plugin: update plugins the official marketplace cannot update (WSL environment, isolated dependencies) from inside DSH; plus central checks and batch updates. Windows x64. | ✅ 活跃 |
 | [stock-analysis-plugin](resources/stock-analysis-plugin.md) | ⭐17 | Multi-market stock analysis, screening & backtesting plugin for AI agents — 39 tools + 20 strategy skills across A/HK/US/JP/KR/TW markets, works with Pi Agent, Hermes, OpenClaw & dsh | ✅ 活跃 |
 | [awesome-omni-dsh-plugins](resources/awesome-omni-dsh-plugins.md) | ⭐16 | Unofficial community catalog for DeepSeek Harness plugins. | ✅ 活跃 |
 | [dsh-1024store](resources/dsh-1024store.md) | ⭐16 | DeepSeek Harness plugin store, marketplace and hub — 11,000+ dsh plugins with search, rankings, install commands and a free public API. DeepSeek Harness 插件市场 / 插件商店：自动收集与格式校验，免费搜索 API。deepseek1024.com | ✅ 活跃 |
@@ -364,6 +365,7 @@ keywords: "deepseek harness, dsh, awesome lists registries, plugin, awesome"
 | [awesome-dsh-plugins](resources/awesome-dsh-plugins-3.md) | ⭐1 | A curated, auto-updating list of plugins for DeepSeek Harness (dsh). Data-driven: YAML entries + scripts auto-generate bilingual README and a Vercel site; a daily GitHub Action crawler discovers new dsh plugins, classifies them, and writes back. | ✅ 活跃 |
 | [awesome-dsh-plugins](resources/awesome-dsh-plugins-4.md) | ⭐1 | Moved → github.com/awesome-dsh-plugin/awesome-dsh-plugin | ✅ 活跃 |
 | [awesome-dsh-plugins](resources/awesome-dsh-plugins-5.md) | ⭐1 | A curated, evidence-aware shortlist of useful DeepSeek Harness plugins | ✅ 活跃 |
+| [Awesome-DSH-Plugins](resources/awesome-dsh-plugins-6.md) | ⭐1 | 给 DSH（DeepSeek Harness）注入灵魂：V2 人格卡导入导出 · 工作区级提示词与采样参数隔离 · 就地改消息重答 · 会话清理，内置请求回执可逐字段核验参数是否真的下发。 | ✅ 活跃 |
 | [awesome-dsh-presets](resources/awesome-dsh-presets.md) | ⭐1 | DSH 预设目录 | ✅ 活跃 |
 | [awesome-ios-sim](resources/awesome-ios-sim.md) | ⭐1 | Simulator State as Code for iOS developers, CI, and AI agents—capture, diff, plan, and safely apply reproducible simulator profiles through a deterministic Swift CLI and MCP server. | ✅ 活跃 |
 | [awesome-mooling-dsh-plugins](resources/awesome-mooling-dsh-plugins.md) | ⭐1 | My dsh-plugins. | ✅ 活跃 |
@@ -485,6 +487,7 @@ keywords: "deepseek harness, dsh, awesome lists registries, plugin, awesome"
 | [dsh-pin-sessions](resources/dsh-pin-sessions.md) | ⭐1 | DSH (DeepSeek Harness) web plugin: pin sessions to the top of the sidebar for quick access to recurring workflows. Includes archive panel with batch delete, restore, and workspace grouping. | ✅ 活跃 |
 | [dsh-plgstore](resources/dsh-plgstore.md) | ⭐1 | 一款dsh的插件市场，点击链接一键直达： | ✅ 活跃 |
 | [dsh-plugin-archived-sessions](resources/dsh-plugin-archived-sessions.md) | ⭐1 | Manage archived DeepSeek Harness sessions: list, restore, and permanently delete with immediate sidebar synchronization. | ✅ 活跃 |
+| [dsh-plugin-auto-update](resources/dsh-plugin-auto-update.md) | ⭐1 | DSH 启动后自动识别插件市场，检索你已安装的插件是否有新版本，并逐个自动更新。 | ✅ 活跃 |
 | [dsh-plugin-backup](resources/dsh-plugin-backup.md) | ⭐1 | One-click export/restore of installed DSH plugins (JSON snapshot) · DSH 插件一键导出/还原 | ✅ 活跃 |
 | [dsh-plugin-buddy](resources/dsh-plugin-buddy.md) | ⭐1 | Stop browsing the DSH plugin market. Describe your task and Plugin Advisor finds, judges, and onboards the right community plugin — and asks before switching. | ✅ 活跃 |
 | [dsh-plugin-catalog](resources/dsh-plugin-catalog-1.md) | ⭐1 | 把 DeepSeek Harness Web GUI 的 设置 → 插件 页升级为一本插件目录: | ✅ 活跃 |
@@ -603,6 +606,7 @@ keywords: "deepseek harness, dsh, awesome lists registries, plugin, awesome"
 | [dshget-data](resources/dshget-data.md) | ⭐1 | Public catalog snapshot and source metadata for DSH Get, the DeepSeek Harness plugin directory. | ✅ 活跃 |
 | [dshmarket](resources/dshmarket.md) | ⭐1 | Visual plugin market inside DeepSeek Harness — browse, search, and one-click install community plugins. · DSH 可视化插件市场：逛一逛，点一下，装好。 | ✅ 活跃 |
 | [error-knowledge-base](resources/error-knowledge-base.md) | ⭐1 | Error knowledge base for LLM tools: record a failure once, keep the fix, and hand it back before the model re-diagnoses. Windows CLI and daemon, DSH/Codex/Claude connectors, MCP server, PostgreSQL store. | ✅ 活跃 |
+| [exneo-useful-dsh-workshop](resources/exneo-useful-dsh-workshop.md) | ⭐1 | DSH 插件市场 | ✅ 活跃 |
 | [financial-market-analysis](resources/financial-market-analysis.md) | ⭐1 | DeepSeek Harness 金融市场分析技能：A股/基金/QDII/黄金/亚太指数日报、指标追踪、决策追踪（可配置，零个人硬编码） | ✅ 活跃 |
 | [hk-jobmatch-ai](resources/hk-jobmatch-ai.md) | ⭐1 | 香港求职匹配台 · Local-first Hong Kong job-match workbench: scrape JobsDB, score every posting against your CV, and explain the salary and skills the market actually asks for. Zero-dependency Node app, runs on 127.0.0.1 only. | ✅ 活跃 |
 | [kidai-plugin-market-hub](resources/kidai-plugin-market-hub.md) | ⭐1 | KPM'H 纪代插件市场（Hub）：侧边栏一键启动的独立全屏市场页，支持多源目录（GitHub/npm/awesome）、一键安装、已装管理与卸载、孤儿插件扫描、通用安全防线（审计/入口校验/运行时兼容/自动修补）。 | ✅ 活跃 |

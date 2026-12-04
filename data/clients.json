@@ -130,6 +130,28 @@
     "license": "Apache-2.0"
   },
   {
+    "id": "lobsterai",
+    "name": "LobsterAI",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/netease-youdao/LobsterAI",
+    "description": "Open-source, local-first desktop AI agent powered by a bundled DeepSeek Harness runtime, with native Office editing, browser/computer use, multi-agent, MCP, plugins, scheduled tasks, and IM channel control.",
+    "description_zh": "开源、本地优先的桌面 AI Agent，内置 DeepSeek Harness 运行时，支持原生 Office 编辑、浏览器与电脑操作、多智能体、MCP、插件、定时任务，以及通过微信、企业微信、飞书、钉钉、QQ、Telegram、Discord 远程控制。",
+    "capabilities": [
+      "desktop",
+      "browser",
+      "multi-agent",
+      "mcp",
+      "automation",
+      "channels",
+      "files"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 6244,
+    "license": "MIT"
+  },
+  {
     "id": "crossdesk",
     "name": "crossdesk",
     "type": "client",
@@ -479,6 +501,26 @@
     "verified": false,
     "stars": 923,
     "license": "MIT"
+  },
+  {
+    "id": "stashdock",
+    "name": "StashDock",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/StashDock/StashDock",
+    "description": "A local, visual context library for AI. Collect links, files and prompts/rules; reuse them with Desktop, ChatGPT and DeepSeek Harness. MCP + Chrome extension.",
+    "description_zh": "A local, visual context library for AI. Collect links, files and prompts/rules; reuse them with Desktop, ChatGPT and DeepSeek Harness. MCP + Chrome extension.",
+    "capabilities": [
+      "browser",
+      "coding",
+      "context",
+      "desktop",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 903,
+    "license": "AGPL-3.0"
   },
   {
     "id": "dsh-android-4",
@@ -882,6 +924,22 @@
     "stars": 369
   },
   {
+    "id": "plugin-boutique-carbon-electra",
+    "name": "plugin-boutique-carbon-electra",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/rogersgalih80/plugin-boutique-carbon-electra",
+    "description": "Plugin Boutique Carbon Electra: subtractive synthesis plugin for Windows 10/11, with dual oscillators, analog-style filters, modulation matrix and arpeggiator for electronic music production and sound design.",
+    "description_zh": "Plugin Boutique Carbon Electra: subtractive synthesis plugin for Windows 10/11, with dual oscillators, analog-style filters, modulation matrix and arpeggiator for electronic music production and sound design.",
+    "capabilities": [
+      "coding",
+      "desktop"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 337
+  },
+  {
     "id": "droy",
     "name": "Droy",
     "type": "client",
@@ -1107,6 +1165,23 @@
     "license": "MIT"
   },
   {
+    "id": "wisle",
+    "name": "Wisle",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/ChisaAlter/Wisle",
+    "description": "Wisle — Open-source community desktop client for DeepSeek Harness: code workbench, Project collaboration, Whale Bots, native acrylic glass & mobile remote. 基于 DeepSeek Harness 的开源社区桌面客户端。",
+    "description_zh": "Wisle — Open-source community desktop client for DeepSeek Harness: code workbench, Project collaboration, Whale Bots, native acrylic glass & mobile remote. 基于 DeepSeek Harness 的开源社区桌面客户端。",
+    "capabilities": [
+      "coding",
+      "desktop"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 212,
+    "license": "MIT"
+  },
+  {
     "id": "deepseek-harness-desktop-35",
     "name": "deepseek-harness-desktop",
     "type": "client",
@@ -1154,6 +1229,22 @@
     "status": "active",
     "verified": false,
     "stars": 190
+  },
+  {
+    "id": "dsh-android-5",
+    "name": "dsh-android",
+    "type": "client",
+    "category": "mobile",
+    "repository": "https://github.com/bekov001/dsh-android",
+    "description": "Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB APK, Kotlin + Compose",
+    "description_zh": "Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB APK, Kotlin + Compose",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 186,
+    "license": "MIT"
   },
   {
     "id": "pawwork",
@@ -2517,6 +2608,24 @@
     "license": "Apache-2.0"
   },
   {
+    "id": "mixel-desktop",
+    "name": "mixel-desktop",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/mixel-games/mixel-desktop",
+    "description": "Open-source desktop studio for building and playtesting games with Codex and DeepSeek Harness.",
+    "description_zh": "Open-source desktop studio for building and playtesting games with Codex and DeepSeek Harness.",
+    "capabilities": [
+      "coding",
+      "desktop",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 46,
+    "license": "MIT"
+  },
+  {
     "id": "dsh-mattpocock-skills-deck",
     "name": "dsh-mattpocock-skills-deck",
     "type": "client",
@@ -2574,6 +2683,22 @@
     "verified": false,
     "stars": 43,
     "license": "MIT"
+  },
+  {
+    "id": "engiaxis-connector",
+    "name": "EngiAxis-Connector",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/Cai-aa/EngiAxis-Connector",
+    "description": "EngiAxis Connector — Unified 4-Platform Commercial CAD / CAE / EDA Plugin Distribution (ChatGPT Desktop, DeepSeek Harness, Antigravity 2.0, WorkBuddy)",
+    "description_zh": "EngiAxis Connector — Unified 4-Platform Commercial CAD / CAE / EDA Plugin Distribution (ChatGPT Desktop, DeepSeek Harness, Antigravity 2.0, WorkBuddy)",
+    "capabilities": [
+      "coding",
+      "desktop"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 42
   },
   {
     "id": "dsh-tether",
@@ -3409,6 +3534,23 @@
     "capabilities": [
       "coding",
       "multi-agent",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 25
+  },
+  {
+    "id": "deepseek-harness-win7",
+    "name": "deepseek-harness-win7",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/czh869452912/deepseek-harness-win7",
+    "description": "Unofficial Python port of DeepSeek Harness (DSH) for Windows 7 SP1 (Win7) and newer. Desktop installers, portable Web GUI and CLI.",
+    "description_zh": "Unofficial Python port of DeepSeek Harness (DSH) for Windows 7 SP1 (Win7) and newer. Desktop installers, portable Web GUI and CLI.",
+    "capabilities": [
+      "coding",
+      "desktop",
       "ui"
     ],
     "status": "active",
@@ -5505,6 +5647,22 @@
     "license": "AGPL-3.0"
   },
   {
+    "id": "autokill-purge",
+    "name": "autokill-purge",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/EternalNight996/autokill-purge",
+    "description": "🍊 梦神破甲 · autokill-purge —— 三宿主（DSH / MengBot / AutoKill）破甲控制台：🧩 83 条宿主补丁可视化 · 🧪 载荷生成 · 🎒 装备发放 · 🧠 记忆库 · 🔌 MCP · 🧯 备份还原与一键装/卸 · 🪟 Windows 桌面落地（asar） · ⚡ 零依赖 Node · MIT",
+    "description_zh": "🍊 梦神破甲 · autokill-purge —— 三宿主（DSH / MengBot / AutoKill）破甲控制台：🧩 83 条宿主补丁可视化 · 🧪 载荷生成 · 🎒 装备发放 · 🧠 记忆库 · 🔌 MCP · 🧯 备份还原与一键装/卸 · 🪟 Windows 桌面落地（asar） · ⚡ 零依赖 Node · MIT",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 11
+  },
+  {
     "id": "chyra-moon-desktop",
     "name": "deepseek-harness-desktop (chyra-moon)",
     "type": "client",
@@ -5885,6 +6043,24 @@
     "license": "MIT"
   },
   {
+    "id": "dsh-mac-intel-desktop",
+    "name": "dsh-mac-intel-desktop",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/yidasanqian/dsh-mac-intel-desktop",
+    "description": "DSH Mac Desktop for Intel Macs (x86_64) — unofficial DeepSeek Harness (DSH) macOS desktop builds + lightweight self-updater | DSH Mac Intel 桌面版构建与自更新器",
+    "description_zh": "DSH Mac Desktop for Intel Macs (x86_64) — unofficial DeepSeek Harness (DSH) macOS desktop builds + lightweight self-updater | DSH Mac Intel 桌面版构建与自更新器",
+    "capabilities": [
+      "coding",
+      "desktop",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 10,
+    "license": "MIT"
+  },
+  {
     "id": "agentpocket",
     "name": "agentpocket",
     "type": "client",
@@ -6194,6 +6370,23 @@
     "status": "active",
     "verified": false,
     "stars": 9
+  },
+  {
+    "id": "dsh-interactive-courseware",
+    "name": "dsh-interactive-courseware",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/liangdabiao/dsh-interactive-courseware",
+    "description": "dsh-interactive-courseware 课件放映厅 把一节课的讲义交给 agent，还你一套能直接上课的翻页互动课件——播放器、页面骨架、打包脚本、机械盘点、单文件打包、档案预览全部内置，零 API 密钥。课件放映厅：把一节课的讲义做成翻页互动课件（dsh 全形态插件：skill 快照+机械盘点+单文件打包+真实播放器预览）",
+    "description_zh": "dsh-interactive-courseware 课件放映厅 把一节课的讲义交给 agent，还你一套能直接上课的翻页互动课件——播放器、页面骨架、打包脚本、机械盘点、单文件打包、档案预览全部内置，零 API 密钥。课件放映厅：把一节课的讲义做成翻页互动课件（dsh 全形态插件：skill 快照+机械盘点+单文件打包+真实播放器预览）",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 9,
+    "license": "MIT"
   },
   {
     "id": "deepseek-harness-desktop-omdsh",
@@ -6963,6 +7156,39 @@
     "license": "MIT"
   },
   {
+    "id": "dshpet-dshwe",
+    "name": "dshpet-dshwe",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/Fish-under-sea/dshpet-dshwe",
+    "description": "DeepSeek Harness (DSH) 桌面宠物插件：基于 dsh-pet 快照的 DSHWE 联动改编版｜常规维护",
+    "description_zh": "DeepSeek Harness (DSH) 桌面宠物插件：基于 dsh-pet 快照的 DSHWE 联动改编版｜常规维护",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 7,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-chat-editor-plus",
+    "name": "dsh-chat-editor-plus",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/rumengyihua/dsh-chat-editor-plus",
+    "description": "DeepSeek Harness message editor (edit/delete/fold/fork) — desktop-adapted fork of dsh-chat-editor from DSH-CyberWorkStation (MIT)",
+    "description_zh": "DeepSeek Harness message editor (edit/delete/fold/fork) — desktop-adapted fork of dsh-chat-editor from DSH-CyberWorkStation (MIT)",
+    "capabilities": [
+      "coding",
+      "desktop"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 7,
+    "license": "MIT"
+  },
+  {
     "id": "deepseek-harness-cli-2",
     "name": "deepseek-harness-cli",
     "type": "client",
@@ -7658,6 +7884,24 @@
     "verified": false,
     "stars": 6,
     "license": "MIT"
+  },
+  {
+    "id": "littlepress",
+    "name": "LittlePress",
+    "type": "client",
+    "category": "mobile",
+    "repository": "https://github.com/BinaryTape/LittlePress",
+    "description": "Open Intelligent UI for your agent: turn AI answers into interactive UI on Web, Android, and iOS with LP-MDX, Widgets, Reports, and sandboxed Aegis programs. Self-hosted, Apache-2.0.",
+    "description_zh": "Open Intelligent UI for your agent: turn AI answers into interactive UI on Web, Android, and iOS with LP-MDX, Widgets, Reports, and sandboxed Aegis programs. Self-hosted, Apache-2.0.",
+    "capabilities": [
+      "coding",
+      "multi-agent",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 6,
+    "license": "Apache-2.0"
   },
   {
     "id": "dsh-desktop-electron",
@@ -12288,6 +12532,56 @@
     "status": "active",
     "verified": false,
     "stars": 3
+  },
+  {
+    "id": "deepseek-companion-wallpaper",
+    "name": "deepseek-companion-wallpaper",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/Gg44183/deepseek-companion-wallpaper",
+    "description": "Turn your desktop into an interactive DeepSeek whale companion wallpaper with WebGL animations, touch reactions, audio-reactive playback, and readable source.",
+    "description_zh": "Turn your desktop into an interactive DeepSeek whale companion wallpaper with WebGL animations, touch reactions, audio-reactive playback, and readable source.",
+    "capabilities": [
+      "coding",
+      "desktop"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 3
+  },
+  {
+    "id": "dsh-mobile-agent",
+    "name": "dsh-mobile-agent",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/msz-legend/dsh-mobile-agent",
+    "description": "Use your phone as a secure remote for DSH Desktop — bind with a password, reuse the same web UI, streaming replies & tool approvals on mobile. 手机浏览器安全接入 DSH Desktop：密码绑定、复用现有 Web UI、流式回显、工具审批。MIT",
+    "description_zh": "Use your phone as a secure remote for DSH Desktop — bind with a password, reuse the same web UI, streaming replies & tool approvals on mobile. 手机浏览器安全接入 DSH Desktop：密码绑定、复用现有 Web UI、流式回显、工具审批。MIT",
+    "capabilities": [
+      "coding",
+      "desktop",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 3,
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "dshgo-vmbridge",
+    "name": "dshgo-vmbridge",
+    "type": "client",
+    "category": "mobile",
+    "repository": "https://github.com/xqe-bkflda/dshgo-vmbridge",
+    "description": "让 AI 直接操控 AndVM 里的 Android 虚拟机：看屏幕、点按钮、敲键盘、跑 root shell、装 APK、截图",
+    "description_zh": "让 AI 直接操控 AndVM 里的 Android 虚拟机：看屏幕、点按钮、敲键盘、跑 root shell、装 APK、截图",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 3,
+    "license": "MIT"
   },
   {
     "id": "dsh-portable-launcher",
@@ -17124,6 +17418,77 @@
     "capabilities": [
       "coding",
       "desktop"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-quick-screenshot",
+    "name": "dsh-quick-screenshot",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/mznxbcvsdc/dsh-quick-screenshot",
+    "description": "DeepSeek Harness (DSH) 桌面端截图提问：框选屏幕任意区域，图片直接落进当前会话输入框，全程内存完成不产生本地文件。",
+    "description_zh": "DeepSeek Harness (DSH) 桌面端截图提问：框选屏幕任意区域，图片直接落进当前会话输入框，全程内存完成不产生本地文件。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-hyprland",
+    "name": "dsh-hyprland",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/LibreGML/dsh-hyprland",
+    "description": "30 tools to drive a Hyprland desktop from DeepSeek Harness: read screen text and element ids, click by identity, inject real input, record the screen, switch audio devices, drive Firefox pages, and read the whole Firefox profile (open tabs, history, bookmarks, cookies). Linux only.",
+    "description_zh": "30 tools to drive a Hyprland desktop from DeepSeek Harness: read screen text and element ids, click by identity, inject real input, record the screen, switch audio devices, drive Firefox pages, and read the whole Firefox profile (open tabs, history, bookmarks, cookies). Linux only.",
+    "capabilities": [
+      "coding",
+      "desktop"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "GPL-3.0"
+  },
+  {
+    "id": "dsh-notification-focus",
+    "name": "dsh-notification-focus",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/chaot363/dsh-notification-focus",
+    "description": "Focus-aware native Windows toast notifications for DSH Desktop (four alert types, quiet hours, idle reminder, local history, opt-in in-toast actions).",
+    "description_zh": "Focus-aware native Windows toast notifications for DSH Desktop (four alert types, quiet hours, idle reminder, local history, opt-in in-toast actions).",
+    "capabilities": [
+      "coding",
+      "desktop",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 2,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-qoder-bots",
+    "name": "dsh-qoder-bots",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/QoderAI/dsh-qoder-bots",
+    "description": "DeepSeek Harness plugin for running persistent cloud bots and teams on Qoder Cloud Agents, with cloud desktops, long-term memory, live browser takeover, and 24/7 routines.",
+    "description_zh": "DeepSeek Harness plugin for running persistent cloud bots and teams on Qoder Cloud Agents, with cloud desktops, long-term memory, live browser takeover, and 24/7 routines.",
+    "capabilities": [
+      "browser",
+      "coding",
+      "desktop",
+      "memory",
+      "multi-agent"
     ],
     "status": "active",
     "verified": false,
@@ -31071,6 +31436,698 @@
     "verified": false,
     "stars": 1,
     "license": "MIT"
+  },
+  {
+    "id": "dsh-whale-assistant",
+    "name": "dsh-whale-assistant",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/LengMu-Cloud/dsh-whale-assistant",
+    "description": "🐳 DeepSeek Harness（DSH）的小鲸鱼助手：Windows 桌面小鲸鱼（三种形态）+ DSH 侧边栏面板页。DSH 挂在后台时，任务通知照常送达——开工、完成、需要审核或回答、失败、中止、截断，双击通知就能重新拉起主窗口、直达对话；每轮 token 用量与上下文压力报告、周报、历史搜索与导出、定时提醒、装扮与好感度养成。只读事件流，不拦截任务行为，数据全在本机。",
+    "description_zh": "🐳 DeepSeek Harness（DSH）的小鲸鱼助手：Windows 桌面小鲸鱼（三种形态）+ DSH 侧边栏面板页。DSH 挂在后台时，任务通知照常送达——开工、完成、需要审核或回答、失败、中止、截断，双击通知就能重新拉起主窗口、直达对话；每轮 token 用量与上下文压力报告、周报、历史搜索与导出、定时提醒、装扮与好感度养成。只读事件流，不拦截任务行为，数据全在本机。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-openai-auth",
+    "name": "dsh-openai-auth",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/solstice621/dsh-openai-auth",
+    "description": "OpenAI / Codex ChatGPT subscription auth for DeepSeek Harness Desktop, with native account and quota UI.",
+    "description_zh": "OpenAI / Codex ChatGPT subscription auth for DeepSeek Harness Desktop, with native account and quota UI.",
+    "capabilities": [
+      "coding",
+      "desktop",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-opencode-go-auth",
+    "name": "dsh-opencode-go-auth",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/solstice621/dsh-opencode-go-auth",
+    "description": "OpenCode Go / Go Plus subscription auth for DeepSeek Harness Desktop, with native account, usage and model-sync UI.",
+    "description_zh": "OpenCode Go / Go Plus subscription auth for DeepSeek Harness Desktop, with native account, usage and model-sync UI.",
+    "capabilities": [
+      "coding",
+      "desktop",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-usage-stats-8",
+    "name": "dsh-usage-stats",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/axuan-1314/dsh-usage-stats",
+    "description": "DSH 官方桌面版「使用统计」插件：设置页新增使用统计分区——五格摘要条 / 52 周 Token 热力图（每日·每周·累计三档）/ 今日·近 7 日·近 30 日趋势折线 / 模型用量环形图。全本地 JSONL 落盘，零上传、零运行时依赖，支持历史会话回填。",
+    "description_zh": "DSH 官方桌面版「使用统计」插件：设置页新增使用统计分区——五格摘要条 / 52 周 Token 热力图（每日·每周·累计三档）/ 今日·近 7 日·近 30 日趋势折线 / 模型用量环形图。全本地 JSONL 落盘，零上传、零运行时依赖，支持历史会话回填。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-claude-harness",
+    "name": "dsh-claude-harness",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/Yesyugao/dsh-claude-harness",
+    "description": "Claude branding for the DeepSeek Harness desktop app in one plugin: the Claude Code style UI, the Claude app icon, and the macOS bundle name \"Claude Harness\".",
+    "description_zh": "Claude branding for the DeepSeek Harness desktop app in one plugin: the Claude Code style UI, the Claude app icon, and the macOS bundle name \"Claude Harness\".",
+    "capabilities": [
+      "coding",
+      "desktop",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-zotero-flow",
+    "name": "dsh-zotero-flow",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/YHzed/dsh-zotero-flow",
+    "description": "DSH Desktop 插件：在机构登录会话下取回文献全文，并连同条目一起归档进 Zotero 分类",
+    "description_zh": "DSH Desktop 插件：在机构登录会话下取回文献全文，并连同条目一起归档进 Zotero 分类",
+    "capabilities": [
+      "coding",
+      "desktop"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-memory-watchdog",
+    "name": "dsh-memory-watchdog",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/elegant01/dsh-memory-watchdog",
+    "description": "Windows commit-memory watchdog for DSH Desktop: commit attribution, configurable thresholds, a fail-closed restart gate, read-only pagefile advice, a 7-day crash timeline, and opt-in automatic restart / crash-resume.",
+    "description_zh": "Windows commit-memory watchdog for DSH Desktop: commit attribution, configurable thresholds, a fail-closed restart gate, read-only pagefile advice, a 7-day crash timeline, and opt-in automatic restart / crash-resume.",
+    "capabilities": [
+      "coding",
+      "desktop",
+      "memory"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-conversation-cost-1",
+    "name": "dsh-conversation-cost",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/solstice621/dsh-conversation-cost",
+    "description": "Automatic model pricing and per-answer / conversation cost estimates for DeepSeek Harness Desktop.",
+    "description_zh": "Automatic model pricing and per-answer / conversation cost estimates for DeepSeek Harness Desktop.",
+    "capabilities": [
+      "coding",
+      "desktop"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-remote-desktop",
+    "name": "DSH-Remote-Desktop",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/qlings/DSH-Remote-Desktop",
+    "description": "DSH 远程桌面插件：从另一台电脑连接主机 DSH，支持远程审批、任务事件提醒及本机与远程切换；1.5.0 起支持远程文件共享（网页 / WebDAV）",
+    "description_zh": "DSH 远程桌面插件：从另一台电脑连接主机 DSH，支持远程审批、任务事件提醒及本机与远程切换；1.5.0 起支持远程文件共享（网页 / WebDAV）",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-vision-control",
+    "name": "dsh-vision-control",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/star-kz/dsh-vision-control",
+    "description": "DSH 插件：实时视觉感知 + 精确桌面操控——给 AI 一双眼睛和一双手。Real-time screen perception (computer_watch) + full desktop control tool family for DeepSeek Harness.",
+    "description_zh": "DSH 插件：实时视觉感知 + 精确桌面操控——给 AI 一双眼睛和一双手。Real-time screen perception (computer_watch) + full desktop control tool family for DeepSeek Harness.",
+    "capabilities": [
+      "coding",
+      "desktop"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-task-lisk",
+    "name": "dsh-task-lisk",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/ORIOW/dsh-task-lisk",
+    "description": "DSH Desktop 任务管理插件：浮动看板、跨会话任务表、子任务/周期/分级/deadline、agent 门控与放行",
+    "description_zh": "DSH Desktop 任务管理插件：浮动看板、跨会话任务表、子任务/周期/分级/deadline、agent 门控与放行",
+    "capabilities": [
+      "coding",
+      "desktop",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-native-uia",
+    "name": "dsh-native-uia",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/xiaobaga281/dsh-native-uia",
+    "description": "御屏 · DSH 桌面操控插件：以 Windows UI Automation 控件树为主通道，纯文本模型即可操控桌面，后台投递动作、批量执行、逐步校验与配方回放",
+    "description_zh": "御屏 · DSH 桌面操控插件：以 Windows UI Automation 控件树为主通道，纯文本模型即可操控桌面，后台投递动作、批量执行、逐步校验与配方回放",
+    "capabilities": [
+      "coding",
+      "ui",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-desktop-pet-naiwa",
+    "name": "dsh-desktop-pet-naiwa",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/Night-maze/dsh-desktop-pet-naiwa",
+    "description": "桌宠-奶娃小时候 - A Windows desktop companion for DeepSeek Harness",
+    "description_zh": "桌宠-奶娃小时候 - A Windows desktop companion for DeepSeek Harness",
+    "capabilities": [
+      "coding",
+      "desktop"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-workstyle",
+    "name": "dsh-workstyle",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/iannil/dsh-workstyle",
+    "description": "把一个人的工作方式（规则、技能、预设、模板）打包成可安装、可版本化、可度量的 DeepSeek Harness 插件。",
+    "description_zh": "把一个人的工作方式（规则、技能、预设、模板）打包成可安装、可版本化、可度量的 DeepSeek Harness 插件。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-remote-client",
+    "name": "dsh-remote-client",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/bayhnf/dsh-remote-client",
+    "description": "Use the DeepSeek Harness desktop app with DSH running on your own servers over SSH: Settings → Remote servers, multi-server switching, one-click server setup.",
+    "description_zh": "Use the DeepSeek Harness desktop app with DSH running on your own servers over SSH: Settings → Remote servers, multi-server switching, one-click server setup.",
+    "capabilities": [
+      "coding",
+      "desktop"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-evolution-2",
+    "name": "dsh-evolution",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/veritaswiki/dsh-evolution",
+    "description": "DSH 进化 (dsh-evolution) — closed-loop skill self-evolution for DeepSeek Harness: post-turn review, 4-gate safety, SHA-256 ledger rollback, Tidy review, desktop + mobile PWA. 中英文文档 / bilingual docs.",
+    "description_zh": "DSH 进化 (dsh-evolution) — closed-loop skill self-evolution for DeepSeek Harness: post-turn review, 4-gate safety, SHA-256 ledger rollback, Tidy review, desktop + mobile PWA. 中英文文档 / bilingual docs.",
+    "capabilities": [
+      "coding",
+      "desktop"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-ui-polish-1",
+    "name": "dsh-ui-polish",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/awa-123-cw/dsh-ui-polish",
+    "description": "DeepSeek Harness 桌面端界面质感精修插件：去边框微分层 / 暗色字重补偿 / 双环聚焦 / 等宽数字 / 弹性动效 / 流式水墨（含思考输出）。纯展示层，零依赖，不碰 app.asar。",
+    "description_zh": "DeepSeek Harness 桌面端界面质感精修插件：去边框微分层 / 暗色字重补偿 / 双环聚焦 / 等宽数字 / 弹性动效 / 流式水墨（含思考输出）。纯展示层，零依赖，不碰 app.asar。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-notifications-1",
+    "name": "dsh-notifications",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/he0119/dsh-notifications",
+    "description": "离开 DSH 窗口后的会话提醒：任务完成、意外中止、需要回答或等待审批时，用声音和桌面弹窗提醒你。",
+    "description_zh": "离开 DSH 窗口后的会话提醒：任务完成、意外中止、需要回答或等待审批时，用声音和桌面弹窗提醒你。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-purge-go",
+    "name": "dsh-purge-go",
+    "type": "client",
+    "category": "mobile",
+    "repository": "https://github.com/panda11445/dsh-purge-go",
+    "description": "dsh-purge 的 dsh-Go / Android 移植版（原作者 YuJunZhiXue，Apache-2.0）",
+    "description_zh": "dsh-purge 的 dsh-Go / Android 移植版（原作者 YuJunZhiXue，Apache-2.0）",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "Apache-2.0"
+  },
+  {
+    "id": "dsh-plugin-desktop-control",
+    "name": "dsh-plugin-desktop-control",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/yugegezhenshuaia/dsh-plugin-desktop-control",
+    "description": "DeepSeek Harness 桌面操控插件：截图 + 系统 OCR + 鼠标键盘 + 窗口管理 + UI Automation，让智能体像人一样操作 Windows 桌面（Windows only, zero dependency）",
+    "description_zh": "DeepSeek Harness 桌面操控插件：截图 + 系统 OCR + 鼠标键盘 + 窗口管理 + UI Automation，让智能体像人一样操作 Windows 桌面（Windows only, zero dependency）",
+    "capabilities": [
+      "coding",
+      "multimodal",
+      "ui",
+      "workflow"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-modelscope-pts",
+    "name": "dsh-modelscope-pts",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/ORIOW/dsh-modelscope-pts",
+    "description": "DSH Desktop plugin: show ModelScope account magicubes (points) balance in the model selector and plugin page",
+    "description_zh": "DSH Desktop plugin: show ModelScope account magicubes (points) balance in the model selector and plugin page",
+    "capabilities": [
+      "coding",
+      "desktop"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-gui-forkgo",
+    "name": "dsh-gui-forkgo",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/forkgo430/dsh-gui-forkgo",
+    "description": "DSH 的图形层 —— 让 AI 直接操控整台 Windows 机器：看屏幕、点击、输入、快捷键、窗口与进程、文件、注册表、命令、剪贴板、虚拟桌面、独立子会话。8 个工具 + 一份教 AI 按顺序用它们的技能 · Windows only · 作者赢容",
+    "description_zh": "DSH 的图形层 —— 让 AI 直接操控整台 Windows 机器：看屏幕、点击、输入、快捷键、窗口与进程、文件、注册表、命令、剪贴板、虚拟桌面、独立子会话。8 个工具 + 一份教 AI 按顺序用它们的技能 · Windows only · 作者赢容",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-auto-reasoning-go",
+    "name": "dsh-auto-reasoning-go",
+    "type": "client",
+    "category": "mobile",
+    "repository": "https://github.com/Carrylin104/dsh-auto-reasoning-go",
+    "description": "Native Android dsh-Go auto reasoning plugin with model templates and upstream level sync",
+    "description_zh": "Native Android dsh-Go auto reasoning plugin with model templates and upstream level sync",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "miniapp-game-offline",
+    "name": "miniapp-game-offline",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/linglanxin/miniapp-game-offline",
+    "description": "从小程序游戏链接核对原版构建、检查资源并打包为离线版的 Agent Skill。",
+    "description_zh": "从小程序游戏链接核对原版构建、检查资源并打包为离线版的 Agent Skill。",
+    "capabilities": [
+      "coding",
+      "multi-agent"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-cache-cleaner",
+    "name": "dsh-cache-cleaner",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/you112358/dsh-cache-cleaner",
+    "description": "A DeepSeek Harness plugin that reclaims the rebuildable caches of DSH itself, the desktop client and installed plugins.",
+    "description_zh": "A DeepSeek Harness plugin that reclaims the rebuildable caches of DSH itself, the desktop client and installed plugins.",
+    "capabilities": [
+      "coding",
+      "desktop",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "blackvault-commander-mcp",
+    "name": "blackvault-commander-mcp",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/theliquidationlab/blackvault-commander-mcp",
+    "description": "BlackVault Commander: OAuth-protected remote MCP for authorized Windows GUI screenshots, desktop control, files and device diagnostics. Gemini CLI, Cursor, Zed and AI agents.",
+    "description_zh": "BlackVault Commander: OAuth-protected remote MCP for authorized Windows GUI screenshots, desktop control, files and device diagnostics. Gemini CLI, Cursor, Zed and AI agents.",
+    "capabilities": [
+      "coding",
+      "desktop",
+      "mcp",
+      "multi-agent",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-pet-remielle-1",
+    "name": "dsh-pet-remielle",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/Cyrus0719/dsh-pet-remielle",
+    "description": "蕾米埃尔桌宠：常驻 Windows 桌面的全帧透明桌宠，能在桌面上直接和 DSH 智能体对话、派活。绝区零同人 · 754 帧原画动画 · 图片/emoji · 四向自适应。A transparent desktop pet for DeepSeek Harness on Windows.",
+    "description_zh": "蕾米埃尔桌宠：常驻 Windows 桌面的全帧透明桌宠，能在桌面上直接和 DSH 智能体对话、派活。绝区零同人 · 754 帧原画动画 · 图片/emoji · 四向自适应。A transparent desktop pet for DeepSeek Harness on Windows.",
+    "capabilities": [
+      "coding",
+      "desktop"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
+  },
+  {
+    "id": "dsh-model-dial",
+    "name": "dsh-model-dial",
+    "type": "client",
+    "category": "mobile",
+    "repository": "https://github.com/FROZZEENN/dsh-model-dial",
+    "description": "Native dsh-go plugin: context-window & reasoning-effort sliders, one-tap compaction, and a leaner compaction prompt. Built for dsh-go; developed and published on Android inside dsh-go itself.",
+    "description_zh": "Native dsh-go plugin: context-window & reasoning-effort sliders, one-tap compaction, and a leaner compaction prompt. Built for dsh-go; developed and published on Android inside dsh-go itself.",
+    "capabilities": [
+      "coding",
+      "context",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-wechatbot",
+    "name": "dsh-wechatbot",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/yc5991/dsh-wechatbot",
+    "description": "微信 iLink 私聊与 DSH 桌面接入，附 Windows 环境自检。WeChat integration and desktop diagnostics for DeepSeek Harness.",
+    "description_zh": "微信 iLink 私聊与 DSH 桌面接入，附 Windows 环境自检。WeChat integration and desktop diagnostics for DeepSeek Harness.",
+    "capabilities": [
+      "coding",
+      "desktop"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-window-fusion",
+    "name": "dsh-window-fusion",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/zwh0714/dsh-window-fusion",
+    "description": "把 ChatGPT、Gemini、豆包、WorkBuddy 等 AI 桌面客户端收进同一个窗口的桌面整理插件（DeepSeek Harness 插件）",
+    "description_zh": "把 ChatGPT、Gemini、豆包、WorkBuddy 等 AI 桌面客户端收进同一个窗口的桌面整理插件（DeepSeek Harness 插件）",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-deskpilot",
+    "name": "dsh-deskpilot",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/zh666524/dsh-deskpilot",
+    "description": "Desktop control for DeepSeek Harness: read the Windows UI tree, click controls, type Chinese where paste is blocked",
+    "description_zh": "Desktop control for DeepSeek Harness: read the Windows UI tree, click controls, type Chinese where paste is blocked",
+    "capabilities": [
+      "coding",
+      "desktop",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-wiremagic",
+    "name": "dsh-wiremagic",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/WireMagic-AI/dsh-wiremagic",
+    "description": "DeepSeek Harness plugin for the WireMagic desktop canvas: Agent Bridge tools, native flowcharts and architecture diagrams, and a live canvas panel.",
+    "description_zh": "DeepSeek Harness plugin for the WireMagic desktop canvas: Agent Bridge tools, native flowcharts and architecture diagrams, and a live canvas panel.",
+    "capabilities": [
+      "coding",
+      "desktop",
+      "multi-agent",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-screen-guard",
+    "name": "dsh-screen-guard",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/kleigsm/dsh-screen-guard",
+    "description": "DSH desktop-operation screen indicator, audit log, and one-key pause/stop for Windows.",
+    "description_zh": "DSH desktop-operation screen indicator, audit log, and one-key pause/stop for Windows.",
+    "capabilities": [
+      "coding",
+      "desktop"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-cuawright",
+    "name": "dsh-cuawright",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/liujia1128/dsh-cuawright",
+    "description": "把 CUAWright（原 Webwright）的网页/桌面自动化能力做成 DeepSeek Harness（DSH）插件，并且把网页侧的产物从 Python 脚本改成 Robot Framework 套件——直接落在现有的「通用自动化项目框架 v6.0」里，复用它的能力入口、网页端PW 关键字、环境变量与 robocop 门禁。",
+    "description_zh": "把 CUAWright（原 Webwright）的网页/桌面自动化能力做成 DeepSeek Harness（DSH）插件，并且把网页侧的产物从 Python 脚本改成 Robot Framework 套件——直接落在现有的「通用自动化项目框架 v6.0」里，复用它的能力入口、网页端PW 关键字、环境变量与 robocop 门禁。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-rea-9",
+    "name": "dsh-rea",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/chrischjh/dsh-rea",
+    "description": "REA (Reverse Engineer Anything) for DeepSeek Harness: rea MCP bridge with a supported-Node launcher, bundled REA skill, readiness self-check and update/compatibility check",
+    "description_zh": "REA (Reverse Engineer Anything) for DeepSeek Harness: rea MCP bridge with a supported-Node launcher, bundled REA skill, readiness self-check and update/compatibility check",
+    "capabilities": [
+      "coding",
+      "mcp"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-hardening-kit",
+    "name": "dsh-hardening-kit",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/abm9111/dsh-hardening-kit",
+    "description": "Hardening plugin and launcher for DeepSeek Harness (DSH): credential-store refusal, web_fetch approval, telemetry stripping, secret redaction, optional OS sandbox",
+    "description_zh": "Hardening plugin and launcher for DeepSeek Harness (DSH): credential-store refusal, web_fetch approval, telemetry stripping, secret redaction, optional OS sandbox",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-reed-pet",
+    "name": "dsh-reed-pet",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/Earnest-R/dsh-reed-pet",
+    "description": "明日方舟小人桌宠（dsh-reed-pet）是一个运行在 DeepSeek Harness 里的桌面宠物插件：小人会站在对话输入框的上边框，自己走动、坐下、打盹，被戳时会回应，也能拖到框内任意位置；支持菜单配色、逐条台词单独配语音，以及按状态整套替换小人素材。插件同时接管余额显示，实时余额、峰谷时段、今日消耗、预算和每轮提示都在本地完成（余额相关功能参考DSH 小鲸鱼记账挂件（DeepSeek Balance Whale Widget）故有更好的余额显示功能请支持此插件，感谢B站@月匠老师授权）",
+    "description_zh": "明日方舟小人桌宠（dsh-reed-pet）是一个运行在 DeepSeek Harness 里的桌面宠物插件：小人会站在对话输入框的上边框，自己走动、坐下、打盹，被戳时会回应，也能拖到框内任意位置；支持菜单配色、逐条台词单独配语音，以及按状态整套替换小人素材。插件同时接管余额显示，实时余额、峰谷时段、今日消耗、预算和每轮提示都在本地完成（余额相关功能参考DSH 小鲸鱼记账挂件（DeepSeek Balance Whale Widget）故有更好的余额显示功能请支持此插件，感谢B站@月匠老师授权）",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-mobile-mirror",
+    "name": "dsh-mobile-mirror",
+    "type": "client",
+    "category": "mobile",
+    "repository": "https://github.com/susirsusir/dsh-mobile-mirror",
+    "description": "DSH plugin: mirror and drive an Android phone from inside DeepSeek Harness — H.264 stream, UI-tree tools, input lease",
+    "description_zh": "DSH plugin: mirror and drive an Android phone from inside DeepSeek Harness — H.264 stream, UI-tree tools, input lease",
+    "capabilities": [
+      "coding",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "timemachine-dsh-plugin",
+    "name": "TimeMachine-dsh-plugin",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/TwinsEarth/TimeMachine-dsh-plugin",
+    "description": "DSH 一键还原点（Time Machine）。它把 DSH 客户端的会话、工作区、配置与插件清单打包成一个可迁移的还原点，并在需要时把整台机器上的 DSH 恢复成还原点里的样子。",
+    "description_zh": "DSH 一键还原点（Time Machine）。它把 DSH 客户端的会话、工作区、配置与插件清单打包成一个可迁移的还原点，并在需要时把整台机器上的 DSH 恢复成还原点里的样子。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-floating-board",
+    "name": "dsh-floating-board",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/shalockcurry-sketch/dsh-floating-board",
+    "description": "DSH 全域桌面悬浮看板：总览、实时对话、工作台、任务与插件",
+    "description_zh": "DSH 全域桌面悬浮看板：总览、实时对话、工作台、任务与插件",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "id": "dsh-status-bark",
+    "name": "dsh-status-bark",
+    "type": "client",
+    "category": "desktop",
+    "repository": "https://github.com/Huang12cc/dsh-status-bark",
+    "description": "监测 DeepSeek Harness 运行状态（运行中/等待处理/运行结束/运行故障）并通过 Bark 推送到 iPhone：DSH 原生插件 + tkinter 桌面窗口",
+    "description_zh": "监测 DeepSeek Harness 运行状态（运行中/等待处理/运行结束/运行故障）并通过 Bark 推送到 iPhone：DSH 原生插件 + tkinter 桌面窗口",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1
   },
   {
     "id": "dsh-desktop-launcher-1",

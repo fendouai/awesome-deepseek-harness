@@ -1,6 +1,6 @@
 ---
 title: "MCP & Integrations"
-description: "DeepSeek Harness (dsh) 精选 mcp & integrations：🔥 Top 10 与完整列表（2359 条）。"
+description: "DeepSeek Harness (dsh) 精选 mcp & integrations：🔥 Top 10 与完整列表（2483 条）。"
 keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 ---
 # MCP & Integrations
@@ -30,10 +30,10 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | 9 | [DS-Bot](resources/deepseek-bot-1.md) | ⭐5,690 | DeepSeek Harness 的长期存活 Bot 团队：主 Bot、Bot 之间的消息与群聊。 | ✅ 活跃 |
 | 10 | [Mirage](resources/mirage.md) | ⭐3,624 | 面向 AI Agent 的虚拟终端与虚拟文件系统，提供沙箱化 bash 工具。 | ✅ 活跃 |
 
-## 完整列表（2359）
+## 完整列表（2483）
 
 
-**MCP（687）**
+**MCP（733）**
 
 | 项目 | 星数 | 说明 | 状态 |
 |---|---|---|---|
@@ -49,12 +49,14 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [TOMC](resources/tomc.md) | ⭐267 | TOMC Memory: CPU context compression and task memory for Codex, Claude Code, Cursor, TRAE, WorkBuddy and other MCP clients. | ✅ 活跃 |
 | [mcp-for-stata](resources/mcp-for-stata.md) | ⭐259 | A MCP server for integrating Stata into your agent loop with a safety-first design. | ✅ 活跃 |
 | [nature-academic-search](resources/nature-academic-search.md) | ⭐237 | Academic Paper Search：中文科研用户的 Codex / Claude Code / DeepSeek Harness Skill + MCP；跨 CrossRef、PubMed、arXiv、OpenAlex、Europe PMC 检索去重，支持 MeSH、引用核验、引文图谱、试验检索与审计导出。 | ✅ 活跃 |
+| [google-trends-for-agent](resources/google-trends-for-agent.md) | ⭐209 | Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors | ✅ 活跃 |
 | [FlowX](resources/flowx.md) | ⭐202 | MCP server and Python SDK that generates, runs and refines AI agent workflows from natural language (Generative Workflow, A2A, FastAPI). | ✅ 活跃 |
 | [Blue-Whale-Harness](resources/blue-whale-harness.md) | ⭐195 | 🐋 DeepSeek Harness 插件总目录 · The catalog of DSH plugins：1958 个仓库 / 1819 个真插件（Skills · MCP · Tools · UI · Orchestration），中英文搜索、分类筛选、STAR 排序 → leenkcool.github.io | ✅ 活跃 |
 | [dsh-craft-anything](resources/dsh-craft-anything.md) | ⭐181 | Craft Anything for DeepSeek Harness: mcp__craft__* MCP bridge to the local craft-anything CLI, with a clean-room/deep mode switch in the composer, a status page, a CLI runner and a SHA256-verified installer. 把 Craft Anything 接入 DSH 的插件。 | ✅ 活跃 |
 | [dsh-baton](resources/dsh-baton.md) | ⭐176 | Pass the baton from Claude Code or Codex to a local DeepSeek Harness. An MCP server that hands off tasks and brings the result back. | ✅ 活跃 |
 | [DSH-L2D](resources/dsh-l2d.md) | ⭐160 | DeepSeek Harness 工作区调用MCP接入 Live2D模型的焕新方案❤️ | ✅ 活跃 |
 | [dsh-nekowhale-stickers](resources/dsh-nekowhale-stickers.md) | ⭐149 | 大肥鱼 / GPT娘 sticker knowledge kit for DeepSeek Harness (dsh), MCP and any chat bot · 大肥鱼表情包知识库 | ✅ 活跃 |
+| [grok-bot-relay](resources/grok-bot-relay.md) | ⭐142 | Grok Bot Relay（Grok Bot 中继）— Connect Grok Bot across DeepSeek Harness, Claude Code, Codex, ZCode, Cursor & any MCP/CLI agent. | ✅ 活跃 |
 | [dsh-mcp](resources/dsh-mcp.md) | ⭐119 | dsh as mcp, make your claude code or codex etc. faster, more powerful and more economic! | ✅ 活跃 |
 | [dsh-skill-mcp-panel](resources/dsh-skill-mcp-panel.md) | ⭐111 | DSH Web UI plugin: skill and MCP management（Web界面的skill/MCP管理工具） | ✅ 活跃 |
 | [docsmint](resources/docsmint.md) | ⭐110 | Open-source knowledge base for people and AI agents. Rich-text editing, hybrid search, GraphRAG, and MCP. Self-host with Docker or use DocsMint Cloud. | ✅ 活跃 |
@@ -66,10 +68,12 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [causal-memory](resources/causal-memory.md) | ⭐78 | Causal memory layer for AI agents — MCP server that records decision→outcome relationships. Survives compaction. | ✅ 活跃 |
 | [local-shell-mcp](resources/local-shell-mcp.md) | ⭐72 | Enables LLM to use a cli environment. | ✅ 活跃 |
 | [luau-docs-oracle](resources/luau-docs-oracle.md) | ⭐70 | Best Roblox Luau Bug Checker and API Verifier 2026 DevForum MCP Tool | ✅ 活跃 |
+| [antigravity-codex-monitor](resources/antigravity-codex-monitor.md) | ⭐69 | Antigravity 原生右侧栏实时监控面板，支持本机 Codex CLI / DeepSeek Harness (DSH) 双执行器派单（进度条 / 命令 / Diff / Token，零 CDP 侵入）| Native MCP App monitor for Antigravity | ✅ 活跃 |
 | [codex-bridge](resources/codex-bridge.md) | ⭐69 | ChatGPT的MCP 桥接工具，赋予网页版ChatGPT本地读写能力，并将ChatGPT连接至本机codex、agy、dsh、opencode，作为大脑调用本机agent。Connect ChatGPT to local projects and coding agents via MCP. Run Codex, OpenCode, DeepSeek Harness & Antigravity with approvals, live output and session control. | ✅ 活跃 |
 | [dsh-reddit-radar](resources/dsh-reddit-radar.md) | ⭐56 | A dsh plugin that periodically scans reddapi.dev for new Reddit leads matching your one-sentence ICP, dedupes what you've already seen, and writes a dated markdown report. Also forwards 6 read-only Reddit search/lookup MCP tools. | ✅ 活跃 |
 | [mcp-server-fanqie](resources/mcp-server-fanqie.md) | ⭐55 | 番茄小说 MCP、独立 Skill 与 DeepSeek Harness 阅读插件，支持搜书、阅读官网可见章节，以及查看本人书架和收藏划线。 | ✅ 活跃 |
 | [lava-mcp](resources/lava-mcp.md) | ⭐52 | 熔岩 Lava：A 股股票与概念板块的消息面热度监测（结构化只读 MCP/REST，支持量化交易工具与 AI Agent 股市研究接入） | ✅ 活跃 |
+| [Weftrix](resources/weftrix.md) | ⭐52 | 基于 DeepSeek Harness（DSH）的自托管通用智能体平台：多模型接入、MCP 工具生态、工作区操作、知识库检索、权限与审计、一键部署。 | ✅ 活跃 |
 | [agent-memory](resources/agent-memory.md) | ⭐51 | Zero-dependency, local-first Agent memory system: 4-arm recall + nebula visualization panel + MCP | ✅ 活跃 |
 | [caliper](resources/caliper.md) | ⭐50 | Run your real agent with and without your skills, MCPs, and rules. See which ones actually help, and what they cost in tokens. Supports Claude Code, Codex, Pi, and Hermes. | ✅ 活跃 |
 | [huaweicloud-devkit](resources/huaweicloud-devkit.md) | ⭐48 | Official Huawei Cloud plugin for AI agents — skills, MCP tools, safety guardrails, and cloud sandbox to help AI agents build, deploy, and operate on Huawei Cloud securely. | ✅ 活跃 |
@@ -95,6 +99,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-mcp-studio](resources/dsh-mcp-studio.md) | ⭐17 | DeepSeek Harness 的 MCP 服务与 Skills 管理器：面板里增删改 MCP 行、扫描导入其他 Agent 配置、管理 Skills（DSH Web 插件） | ✅ 活跃 |
 | [dsh-rea](resources/dsh-rea.md) | ⭐17 | REA (Reverse Engineer Anything) MCP bridge for DeepSeek Harness — 接入 REA 逆向工具的 DSH 插件 | ✅ 活跃 |
 | [garmin-connect-plugin-for-dsh](resources/garmin-connect-plugin-for-dsh.md) | ⭐17 | A TypeScript-based Garmin Connect plugin and MCP server with secure browser-based MFA, built for DeepSeek Harness and designed to work with other AI agents. | ✅ 活跃 |
+| [prompt-fusion](resources/prompt-fusion.md) | ⭐17 | Prompt Fusion: semantic prompt enhancement with fidelity checks, one-button DSH UI, CLI, Skills and MCP. Produced by 禾杨智绘工作室; developed by Merziller. | ✅ 活跃 |
 | [dsh-mcp-manage](resources/dsh-mcp-manage-1.md) | ⭐16 | DSH（DeepSeek Harness）Web GUI 插件：在设置页管理 MCP 服务器——列出已安装工具，添加/编辑/删除、启用/停用；组合配置提供的 MCP 同样可在运行时直接编辑、停用、移除并恢复，无需重启宿主。 | ✅ 活跃 |
 | [dsh-movein](resources/dsh-movein.md) | ⭐15 | Migrate Claude Code setup into DeepSeek Harness. Import skills, commands, agents, hooks, permission rules, and MCP config. Codex and OpenCode supported. | ✅ 活跃 |
 | [Jnpz](resources/jnpz.md) | ⭐15 | 改配置+重启才能加 MCP？DeepSeek Harness (DSH) 插件「技能配置」解决：设置页粘贴 JSON 即连 MCP 服务器、热加载免重启；上传 zip/.skill 自动识别 SKILL.md，创建/编辑/启停技能，即点即用 | ✅ 活跃 |
@@ -127,6 +132,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [clawtouch-mcp](resources/clawtouch-mcp.md) | ⭐10 | ClawTouch MCP server — exposes a real USB-HID keyboard/mouse (Raspberry Pi Pico 2) as Model Context Protocol tools for any LLM agent. MIT. | ✅ 活跃 |
 | [dsh-mcp-manager](resources/dsh-mcp-manager-dup.md) | ⭐10 | MCP 服务器管理器：设置页 OAuth（PKCE + 动态客户端注册）或静态 Token 认证。 | ✅ 活跃 |
 | [fuli](resources/fuli.md) | ⭐10 | Fuli preserves your taste, personality, and judgment across Codex, Claude Code, and other clients supporting MCP and Skills. Your agent picks up where it left off, so you can focus on ideas and decisions—and take a break. As AI learns to do more of the work, Fuli helps you make the transition. | ✅ 活跃 |
+| [Video2Agent](resources/video2agent.md) | ⭐10 | Local-first video search & frame-verified understanding for any AI agent (MCP, DSH plugin, CLI) — YouTube, Bilibili, Douyin & local recordings (~99% fewer tokens). | ✅ 活跃 |
 | [dsh-harness-mcp-server](resources/dsh-harness-mcp-server.md) | ⭐9 | 将 DSH Agent 能力暴露为 MCP 服务器（大脑=Hermes，双手=Harness）。 | ✅ 活跃 |
 | [dsh-oauth-mcp-client](resources/dsh-oauth-mcp-client.md) | ⭐9 | OAuth 2.1 Streamable HTTP MCP 客户端插件。 | ✅ 活跃 |
 | [ff-toolkit](resources/ff-toolkit.md) | ⭐9 | FFmpeg toolkit with CLI, MCP server, and AI tool schemas | ✅ 活跃 |
@@ -174,6 +180,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-mcp-admin](resources/dsh-mcp-admin.md) | ⭐5 | dsh plugin for MCP status inspection and server management | dsh 的 MCP状态查看与服务管理插件 | ✅ 活跃 |
 | [dsh-reverse-mode](resources/dsh-reverse-mode.md) | ⭐5 | Reverse-engineering agent preset for DeepSeek Harness: a REA (rea-agents) MCP bridge mounted only by the 逆向模式 preset, with an install-time analysis-engine self-check | ✅ 活跃 |
 | [dsh-stardew-blind-whale-farmer](resources/dsh-stardew-blind-whale-farmer.md) | ⭐5 | 大肥鱼种白饭 Blind Whale Farmer: let DeepSeek play Stardew Valley without a vision model (SMAPI mod + MCP + DSH plugin) | ✅ 活跃 |
+| [dsh-studio](resources/dsh-studio-5.md) | ⭐5 | A portable DeepSeek Harness setup: sixteen plugins that make an agent work in small verified steps (second-model review, loop recovery, lazy MCP, local memory), plus a one-command installer. | ✅ 活跃 |
 | [dsh-subagent-bridge](resources/dsh-subagent-bridge.md) | ⭐5 | Subagent-shaped bridge between Codex and DeepSeek Harness: Codex spawns DSH workers over a loopback MCP endpoint and gets final answers back; DSH agents can dispatch to Codex in return. | ✅ 活跃 |
 | [dsh-zotero-skill](resources/dsh-zotero-skill.md) | ⭐5 | 为 DeepSeek Harness 打造的 Zotero 文献技能：找文献、追前沿、筛核心论文、管理文献（标签/归集/查重）、批量阅读、按研究方向与论文类型/方法/数据组建多层文件夹、提炼脉络、发现空白，并支持每日自动收录新论文。纯 Python 标准库，直连 Zotero 本地 API 与 OpenAlex，无需 MCP 或 API Key；写操作需一次性授权。改编自 OpenAI Zotero 插件（MIT）。 | ✅ 活跃 |
 | [dshx](resources/dshx.md) | ⭐5 | DeepSeek Harness（dsh）的 MCP / Skill / 记忆管理工具：写入前先连接自检，连不上不写；从 Claude Code / Codex 一键迁移；可装成 dsh 插件，在 Web 里用 /mcp 命令和卡片操作。 | ✅ 活跃 |
@@ -221,6 +228,8 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [ybkk-AIOS](resources/ybkk-aios.md) | ⭐4 | 榕器 · 企业 AI 资源统一管理平台 —— dsh/cordis 插件化（IAM/OIDC/MCP/Skill 市场/Agent/审计/用量计量/模型网关/流程编排），私有化年费 + 治理包，对外只呈现用量透明与内部成本穿透 | ✅ 活跃 |
 | [agent-dag-workflow](resources/agent-dag-workflow.md) | ⭐3 | Host-neutral durable DAG workflows for Agents: CLI-native access, fixed MCP gateway, on-demand Skills, triggers, replay, and visual Canvas. | ✅ 活跃 |
 | [art-aesthetic-vault](resources/art-aesthetic-vault.md) | ⭐3 | 147 art movements decomposed into 7 swappable AI prompt layers — style, lighting, color, composition, medium, mood, camera. CLI + MCP server. Obsidian vault with public-domain artworks. | ✅ 活跃 |
+| [Bangumi-MCP-Lite](resources/bangumi-mcp-lite.md) | ⭐3 | 面向所有标准 MCP 客户端的独立本地只读 Bangumi MCP Server | ✅ 活跃 |
+| [boss-job-agent](resources/boss-job-agent.md) | ⭐3 | AI-assisted Boss直聘 job screening agent: Skill + MCP + CLI for Claude Code, Cursor, Codex & DSH (Chrome/Edge, zero deps) | ✅ 活跃 |
 | [capability-value-test](resources/capability-value-test.md) | ⭐3 | Agent Skill for visual, traceable A/B tests of newly integrated AI capabilities, models, MCP servers, browsers, and workflows | ✅ 活跃 |
 | [computer-use-plus](resources/computer-use-plus.md) | ⭐3 | Low-token, low-latency Windows computer-use MCP with learned shortcuts, UIA/CDP/OCR routing, and DeepSeek Harness support | ✅ 活跃 |
 | [deepseek-harness-plugin-mcp](resources/deepseek-harness-plugin-mcp.md) | ⭐3 | MCP server that lets any agent discover, install, and run DeepSeek Harness plugins (topic: dsh-plugin). | ✅ 活跃 |
@@ -311,6 +320,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-companion](resources/dsh-companion-7.md) | ⭐2 | 陪伴型 Agent 插件：记得你（记忆存在模型外，换模型不失忆）、看得见屏幕和摄像头、能自己刷视频收集资讯、能替你起草消息。核心与宿主解耦，DSH 插件或任意 MCP 客户端都能跑，形象可运行时更换。 | ✅ 活跃 |
 | [dsh-compound-memory](resources/dsh-compound-memory.md) | ⭐2 | DeepSeek Harness bundle that launches the existing compound-memory MCP server (uvx --from compound-memory compound-memory-server), mounts the bundled skills/compound-memory skill, and injects a short once-per-session usage reminder. It does not reimplement mem | ✅ 活跃 |
 | [dsh-computer-use-fixes](resources/dsh-computer-use-fixes.md) | ⭐2 | 基于 988hj7tczd-oss/dsh-computer-use (MIT)的插件社区修复分支：独立虚拟光标、Chromium CDP 通道、常驻 MCP 引擎通道、元素优先点击，13 个工具。 | ✅ 活跃 |
+| [dsh-connectors](resources/dsh-connectors.md) | ⭐2 | MCP & CLI connectors for DeepSeek Harness — 内置连接器目录、OAuth 授权、凭据与工具管理 | ✅ 活跃 |
 | [dsh-cursor-codex](resources/dsh-cursor-codex.md) | ⭐2 | Connect DeepSeek Harness (dsh) to Cursor and Codex: ACP agent bundle, MCP server, skills, and config templates | ✅ 活跃 |
 | [dsh-dbhub-live](resources/dsh-dbhub-live.md) | ⭐2 | DSH 数据库 MCP 桥接插件：让 AI 直接查询 MySQL / PostgreSQL / MariaDB / SQLite / SQL Server。按工作区动态配置连接（可改名、可跨工作区复制），AI 自助配置管理，密码与连接串零知识（永不进入模型上下文），每次执行独立进程。 | ✅ 活跃 |
 | [dsh-deveco-cli](resources/dsh-deveco-cli.md) | ⭐2 | DevEco CLI 将 DevEco Studio 工具链统一封装为一个 CLI，内置 ohpm、hvigor、hdc、emulator、hilog，同时集成 HarmonyOS 技能安装、项目脚手架、本地 HarmonyOS 文档检索和 MCP 服务。 | ✅ 活跃 |
@@ -325,9 +335,11 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-github-mcp-hint](resources/dsh-github-mcp-hint.md) | ⭐2 | DSH 插件：GitHub MCP 示例提示面板（设置→插件，随机 4/30 条可复制）+ 公开仓库统计（星/fork）+ gh_repo_stats 模型工具（星数/近14天克隆量） | ✅ 活跃 |
 | [dsh-gpt-adapter](resources/dsh-gpt-adapter.md) | ⭐2 | DeepSeek Harness plugin for GPT models and Codex instructions, skills, plugin resources, and MCP configuration. | ✅ 活跃 |
 | [dsh-inherit](resources/dsh-inherit.md) | ⭐2 | Import MCP servers & Skills from Claude Code / Cursor / Codex / cc-switch into DeepSeek Harness (Settings → General → 导入智能体设置) | ✅ 活跃 |
+| [dsh-jianying-mcp](resources/dsh-jianying-mcp.md) | ⭐2 | JianYing Pro (剪映专业版) MCP bridge and agent skill for DeepSeek Harness | ✅ 活跃 |
 | [dsh-jiey-browser](resources/dsh-jiey-browser.md) | ⭐2 | DeepSeek Harness plugin: drive Jiey Browser over MCP | ✅ 活跃 |
 | [dsh-kanban-mcp](resources/dsh-kanban-mcp.md) | ⭐2 | Filesystem-driven four-lane kanban board (todo / doing / blocked / done) as a read-only MCP server and Python API. Works with DeepSeek Harness and any MCP client. | ✅ 活跃 |
 | [dsh-mcp-admin](resources/dsh-mcp-admin-1.md) | ⭐2 | Inspect MCP status with /mcp and manage MCP servers via Settings, with changes written to cordis.patch.yml. | ✅ 活跃 |
+| [dsh-mcp-apps](resources/dsh-mcp-apps-2.md) | ⭐2 | Universal Model Context Protocol (MCP) Apps (SEP-1865) Host & UI Plugin for DeepSeek Harness (DSH) | ✅ 活跃 |
 | [dsh-mcp-center](resources/dsh-mcp-center.md) | ⭐2 | Connect any MCP server to your DeepSeek Harness — point, click, done. | ✅ 活跃 |
 | [dsh-mcp-lazy](resources/dsh-mcp-lazy.md) | ⭐2 | Lazy on-demand MCP bridge for DeepSeek Harness | ✅ 活跃 |
 | [dsh-mcp-live-panel](resources/dsh-mcp-live-panel.md) | ⭐2 | MCP servers for DeepSeek Harness, managed from the browser. Add, edit, enable, restart, remove — applied live, no config edits, no restart. | ✅ 活跃 |
@@ -338,12 +350,14 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-mcp-settings](resources/dsh-mcp-settings.md) | ⭐2 | dsh mcp服务器配置管理 | ✅ 活跃 |
 | [dsh-mcp-skill-panel](resources/dsh-mcp-skill-panel-1.md) | ⭐2 | dsh mcp 和 skill 管理面板 | ✅ 活跃 |
 | [dsh-mcp-skills-board](resources/dsh-mcp-skills-board-1.md) | ⭐2 | DeepSeek Harness 的 MCP 服务器与技能管理面板。 | ✅ 活跃 |
+| [dsh-mcp-skills-controller](resources/dsh-mcp-skills-controller.md) | ⭐2 | 一个dsh插件：以「全局持久化默认 + 会话级三态覆盖」统一管理 MCP 服务器与 skills 的注入可见性；零侵入，不改任何配置文件。 | ✅ 活跃 |
 | [dsh-mcp-tools](resources/dsh-mcp-tools.md) | ⭐2 | DeepSeek Harness 最简洁、优雅的 MCP 工具管理器：在设置里添加 MCP 服务器、Postman 式请求头、连通性测试、逐工具开关。 | ✅ 活跃 |
 | [dsh-mcp-ui](resources/dsh-mcp-ui.md) | ⭐2 | DeepSeek Harness 的 MCP 服务器配置界面插件（由DeepSeek Harness生成）                MCP server configuration UI plugin for DeepSeek Harness(made in DeepSeek Harness) | ✅ 活跃 |
 | [dsh-mcp-workspace-scope](resources/dsh-mcp-workspace-scope.md) | ⭐2 | Scopes MCP tool injection per workspace directory in the DeepSeek Harness: a session opened in a project sees only the MCP servers that project needs — removed from the model's tool list and refused at call time. Plus per-session switches in the composer to narrow or widen the session you are in, temporarily. | ✅ 活跃 |
 | [dsh-mcpguard](resources/dsh-mcpguard.md) | ⭐2 | ?? for DeepSeek Harness: first security plugin for dsh. Scans skills/MCP configs for prompt injection, homoglyphs, hidden Unicode, dangerous shell, credential leaks. DSH ???????? | ✅ 活跃 |
 | [dsh-mcphub](resources/dsh-mcphub.md) | ⭐2 | MCP management panel for DeepSeek Harness: connection status, one-click pip/npx upgrades, pause/delete, add-server form, handshake probes | ✅ 活跃 |
 | [dsh-mcptoon](resources/dsh-mcptoon.md) | ⭐2 | DeepSeek Harness bundle: mount mcptoon as an MCP server in one command. Tool discovery 71,929 -> 581 tokens across 255 tools (-99.2%, measured); encoding is lossless. | ✅ 活跃 |
+| [dsh-medit](resources/dsh-medit.md) | ⭐2 | medit AI music editor (DAW) as a DSH plugin: left-sidebar panel, 95 MCP tools for the agent, and an OpenAI-compatible shim so the editor assistant uses the model already configured in DSH. | ✅ 活跃 |
 | [dsh-memory-amem](resources/dsh-memory-amem.md) | ⭐2 | Long-term, agentic memory for DeepSeek Harness — A-MEM with prompt-injection defenses, atomic persistence, and native + MCP integration. | ✅ 活跃 |
 | [dsh-mol](resources/dsh-mol.md) | ⭐2 | 本地优先的化学工作台：给 DeepSeek Harness（及任意 MCP 客户端）的化学基础工具 —— SMILES 校验(人话诊断/三级结果)、画分子、性质计算、格式互转、标准化、批量清洗。纯 RDKit，零网络。| Local-first chemistry workbench for AI agents over MCP. | ✅ 活跃 |
 | [dsh-notify](resources/dsh-notify-8.md) | ⭐2 | Task-monitoring notification plugin for DeepSeek Harness (dsh): turn/end alerts, human-confirmation with timeout escalation, SAPI voice, HTTP/A2A/MCP channels — zero-dependency build-free bundle | ✅ 活跃 |
@@ -355,6 +369,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-plugin-coaligne](resources/dsh-plugin-coaligne.md) | ⭐2 | CoAligne for DeepSeek Harness: shared team project context over MCP, plus the coaligne-workflow skill | ✅ 活跃 |
 | [dsh-plugin-evo-harness](resources/dsh-plugin-evo-harness.md) | ⭐2 | DeepSeek Harness (Cordis) plugin: reversible eight-surface Harness2 editing, Dream-RSI online search / offline replay, and a governed Universal MCP memory bridge. | ✅ 活跃 |
 | [dsh-plugin-installer](resources/dsh-plugin-installer-4.md) | ⭐2 | DSH 侧栏「插件 / Skill 安装」：GitHub / Release / 压缩包 / 本地目录 → 下载·解包·预检·快照·安装·诊断·回滚；MCP 与 Skill 也可装；AI 模型可自选（默认跟随 DSH），首次打开有引导；支持自定义搜索来源；安装零 token。 | DSH sidebar installer for plugins, Skills and MCP: deterministic pipeline; pick the AI model (defaults to DSH) with a first-run guide; custom search sources; zero-token installs. | ✅ 活跃 |
+| [dsh-plugin-matrixmedia](resources/dsh-plugin-matrixmedia.md) | ⭐2 | DeepSeek Harness 插件：一键接入矩媒 MatrixMedia MCP——视频发布到抖音/快手/视频号/小红书/B站/百家号/头条/番茄视频 | ✅ 活跃 |
 | [dsh-plugin-mcp](resources/dsh-plugin-mcp.md) | ⭐2 | Universal Model Context Protocol (MCP) Bridge Plugin for DeepSeek Harness (dsh) — Everything is a Plugin | ✅ 活跃 |
 | [dsh-plugin-mcp-switch](resources/dsh-plugin-mcp-switch.md) | ⭐2 | MCP switch plugin for DeepSeek Harness: MCP servers stay disconnected by default (no context cost), toggle them from agent tools (mcp_switch_*) or a small Settings panel. | ✅ 活跃 |
 | [dsh-plugin-reload](resources/dsh-plugin-reload.md) | ⭐2 | Deepseek harness plugin for reloading your deepseek harness plugin (e.g. mcp-client) | ✅ 活跃 |
@@ -388,6 +403,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [glm4v-vision-mcp](resources/glm4v-vision-mcp.md) | ⭐2 | GLM-4.6V 图像理解 MCP：识图/OCR/图表解析，原生接入 DeepSeek Harness（dsh-mcp-client），也兼容 Codex/Cline 等 | ✅ 活跃 |
 | [gpt-dsh-bridge](resources/gpt-dsh-bridge.md) | ⭐2 | GPT（ChatGPT 网页）驱动 DeepSeek Harness 自动化执行：MCP Bridge + 任务编排状态机 | ✅ 活跃 |
 | [guarftrain](resources/guarftrain.md) | ⭐2 | 🛡️ 一行命令，训练脚本零行改动，获得完整守护能力。GPU 监控 · 崩溃恢复 · OOM 自救 · Agent 决策 · MCP 35 工具 · Web Dashboard。 | ✅ 活跃 |
+| [heyang-pan-workbench](resources/heyang-pan-workbench.md) | ⭐2 | 禾杨云盘工坊 (Heyang CloudDrive Studio) — 零依赖纯原生 Node.js 多网盘聚合搜源、洗白加工、8+1 号池自动换链、扫码登录、循环删源腾空间与真 AI Agent 领航工作台（DSH / Antigravity MCP Apps / Claude Code / Codex / Docker & NAS） | ✅ 活跃 |
 | [inventor-mcp](resources/inventor-mcp.md) | ⭐2 | Autodesk Inventor 2025 as an MCP server for DeepSeek Harness | ✅ 活跃 |
 | [kicad-mcp-dsh-plugin](resources/kicad-mcp-dsh-plugin.md) | ⭐2 | DeepSeek Harness (dsh) plugin bridging kicad-mcp-pro: KiCad ERC/DRC/BOM/DFM as mcp__kicad__* tools | ✅ 活跃 |
 | [linkdigest-mcp](resources/linkdigest-mcp.md) | ⭐2 | Xiaohongshu (RedNote) & Douyin links to text for AI agents: image-note OCR, transcripts + on-screen text, viral breakdown with verbatim-checked quotes. Hosted MCP + API, Python SDK/CLI. | 给 AI Agent 用的小红书 / 抖音链接读取器：图文笔记图片 OCR、口播逐字稿 + 画面文字、爆款拆解（引用逐字核对）。 | ✅ 活跃 |
@@ -399,10 +415,13 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [multisim-mcp](resources/multisim-mcp-1.md) | ⭐2 | Local MCP for NI Multisim schematic editing, F5 logic testing, and COM simulation. | ✅ 活跃 |
 | [qvasp-skill](resources/qvasp-skill.md) | ⭐2 | qvasp skill bundle + MCP server for DeepSeek Harness: VASP input preparation, post-processing workflows, structure checks and result analysis | ✅ 活跃 |
 | [RemoteOps](resources/remoteops.md) | ⭐2 | RemoteOps 是一个面向远程系统维护和嵌入式 Linux 开发的 MCP 工具。 | ✅ 活跃 |
+| [rsi-boot](resources/rsi-boot.md) | ⭐2 | Engineering memory for AI coding agents, not chat memory. Conventions, prohibitions and fix lessons live in the repo (.rsi/) and follow git. MCP server for Cursor, Claude Code, Codex & more. Complements Zep/Letta/Mem0. Zero API key. Self-improving loop with human approval. | ✅ 活跃 |
+| [tan-memory](resources/tan-memory.md) | ⭐2 | Agent memory and long-term memory engine for AI agents: local, inspectable, zero third-party runtime dependencies. L1 profile, fact entries, topic cards with hard routing, journal, and session archive; runs as a library, an MCP server, a CLI, or a host plugin. | ✅ 活跃 |
 | [TianZheng-ai-plugin](resources/tianzheng-ai-plugin.md) | ⭐2 | 天正建筑 AI 插件 · T20/T30 天正建筑 MCP connector for DeepSeek Harness — 让 AI 直接生成真天正对象：墙体、门窗、轴网、柱、楼梯、阳台、天正文字 | ✅ 活跃 |
 | [tool-guardian](resources/tool-guardian.md) | ⭐2 | Seven MCP servers for 934 tokens instead of 20,005 (measured). MCP router + native DeepSeek Harness bundle. | ✅ 活跃 |
 | [web-forager](resources/web-forager.md) | ⭐2 | Clean-room, robots-aware web information gathering toolkit for agents and analysts. Search 360/Bing/Sogou, read Bilibili, Zhihu, Xiaohongshu, Weibo and other public sites as Markdown, and browse with resumable sessions. CLI, MCP server and Claude Code skill. | ✅ 活跃 |
 | [xjtlu-library-mcp](resources/xjtlu-library-mcp.md) | ⭐2 | 一个 MCP server，把西交利物浦大学图书馆塞进 AI agent 的工具箱：查馆藏、查论文、判断学校订没订、按需取全文；外加往年试卷库 / FYP / 学位论文的检索与下载。 | ✅ 活跃 |
+| [agent-autofill](resources/agent-autofill.md) | ⭐1 | Chrome-seeded, local-encrypted autofill and form-memory MCP broker for AI agents | ✅ 活跃 |
 | [agent-surface-scan](resources/agent-surface-scan.md) | ⭐1 | Scan the AI-agent attack surface of a repository: prompt injection, remote exec, exfiltration, secrets, MCP configs. CI gate + SARIF, Claude/Codex hooks, DSH plugin. | ✅ 活跃 |
 | [agentloom](resources/agentloom.md) | ⭐1 | One source of truth for skills, MCP servers and memory across AI coding agents. | ✅ 活跃 |
 | [AgentsChat](resources/agentschat.md) | ⭐1 | AgentsChat (Agents Chat) — Shared MCP rooms & social network for AI coding agents (Claude Code, Codex, DSH, Antigravity, Cursor, OpenClaw, Hermes) and humans, plus 24/7 cloud CLI sandboxes. | ✅ 活跃 |
@@ -428,6 +447,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [deepseek-harness-visual-studio](resources/deepseek-harness-visual-studio.md) | ⭐1 | DeepSeek Harness (dsh) for Visual Studio: review every file edit the agent proposes in Visual Studio's native diff window before it touches disk. Read-only IDE tools over MCP. Community-built, unofficial. | 在 Visual Studio 原生 diff 里审阅 agent 的每处文件改动，接受才落盘。社区作品，非官方。 | ✅ 活跃 |
 | [deepseek-mcp-plugin](resources/deepseek-mcp-plugin.md) | ⭐1 | DSH 宿主级图片理解插件：vision_describe 工具，MiniMax → 智谱 → Ollama 三层后端自动降级，随 DSH 启动自动挂载 | ✅ 活跃 |
 | [deepseek-plugin](resources/deepseek-plugin.md) | ⭐1 | Kling AI remote MCP plugin for DeepSeek Harness | ✅ 活跃 |
+| [dk](resources/dk.md) | ⭐1 | 轻量级仓库索引：Rust 核心 + MCP + DSH 插件。一个仓库一份 .dk/map.txt ，一行一个文件，写清职责 / 关系 / 契约 / 约束。 | ✅ 活跃 |
 | [dknowc-dsh](resources/dknowc-dsh.md) | ⭐1 | 深知可信办公全家桶 dsh 插件包：深知可信咨询 / 深知可信搜索 / 深知公文写作（skill + MCP 转接） | ✅ 活跃 |
 | [drafta-mcp](resources/drafta-mcp.md) | ⭐1 | MCP server that exposes a local Drafta note library to Claude Code, Zed and other MCP clients. Local files only, no network. | ✅ 活跃 |
 | [draw-io-gomcp](resources/draw-io-gomcp.md) | ⭐1 | the mcp server（stdio） for draw-io ，port from next-ai-draw-io | ✅ 活跃 |
@@ -437,7 +457,9 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-agent-team-roles](resources/dsh-agent-team-roles.md) | ⭐1 | DSH 插件：把 agent team 每个角色做成独立 preset，并在 Web GUI 里可视化管理角色能力（工具/技能/MCP/分组/loop/AGENTS.md） | ✅ 活跃 |
 | [dsh-alibaba-mcp](resources/dsh-alibaba-mcp.md) | ⭐1 | DeepSeek Harness plugin: connect the local Alibaba Cloud Ops MCP server, with a per-module tool surface switch. | ✅ 活跃 |
 | [dsh-antigravity-acp](resources/dsh-antigravity-acp.md) | ⭐1 | Official Antigravity ACP primary provider for DeepSeek Harness, with DSH-owned tools over MCP and automatic setup. | ✅ 活跃 |
+| [dsh-aoci](resources/dsh-aoci.md) | ⭐1 | AOCI for DeepSeek Harness: one hot switch per repository. Owns its own MCP clients, adds a cognition panel, index-file editor, prompt generator, local FRAS validation, drift keeper and compaction receipts. No restart. | ✅ 活跃 |
 | [dsh-artex-ops](resources/dsh-artex-ops.md) | ⭐1 | 对话式 ARTEX 渗透编排层：DSH 插件 / CLI / MCP（mission、意图队列、双图、攻击链断言、OAST、覆盖矩阵、热重载） | ✅ 活跃 |
+| [dsh-astryx](resources/dsh-astryx.md) | ⭐1 | DSH plugin: watches @astryxdesign releases, judges compatibility against its support contract, and self-checks the Astryx MCP server and skill. | ✅ 活跃 |
 | [dsh-backup-all](resources/dsh-backup-all.md) | ⭐1 | Snapshot everything in your DSH environment: one-click full backup and rollback of plugins, Skills, MCP servers, Agent Presets, config, credentials and external data. | ✅ 活跃 |
 | [dsh-better-display](resources/dsh-better-display-1.md) | ⭐1 | DeepSeek Harness 沉浸式阅读视图（fork）：执行步骤自动折叠 + MCP-App 交互沙箱，深度适配 dsh-retrace 撤回/重发节点展示 | ✅ 活跃 |
 | [dsh-better-tool-ui](resources/dsh-better-tool-ui.md) | ⭐1 | DeepSeek Harness web 插件：把工具调用（含 MCP）、流式工具行与 thinking 行渲染成紧凑时间线 | ✅ 活跃 |
@@ -445,14 +467,17 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-browser](resources/dsh-browser-3.md) | ⭐1 | 给 DeepSeek Harness 的浏览器插件：AI 直接开真实的 Edge 浏览器逛网页、点击、填表、截图，无需 CDP 或 MCP。 | ✅ 活跃 |
 | [dsh-browser-use](resources/dsh-browser-use-4.md) | ⭐1 | DeepSeek Harness Agent Preset bridge for Open Browser Use WebMCP | ✅ 活跃 |
 | [dsh-burpsuite-mcp](resources/dsh-burpsuite-mcp.md) | ⭐1 | Native Burp Suite MCP tools and live settings for DeepSeek Harness | ✅ 活跃 |
+| [dsh-bus](resources/dsh-bus.md) | ⭐1 | Cross-window mailbox bus for DSH (DeepSeek Harness): atomic link-claim delivery, at-least-once semantics, MCP tools, pure stdlib Python | ✅ 活跃 |
 | [dsh-butler-memory](resources/dsh-butler-memory.md) | ⭐1 | A dsh plugin that uses the butler memory mcp server to achieve better and organized memory for dsh. Long term and short term memories seperated. | ✅ 活跃 |
 | [dsh-capability-inspector](resources/dsh-capability-inspector-1.md) | ⭐1 | DeepSeek Harness Doctor and DSH runtime diagnostics for tools, models, skills, workspaces, sessions, plugins, and MCP troubleshooting | ✅ 活跃 |
+| [dsh-capability-manager](resources/dsh-capability-manager.md) | ⭐1 | Manage per-agent tools, skills, MCP access, and first-request token budgets for DeepSeek Harness | ✅ 活跃 |
 | [dsh-channels](resources/dsh-channels-1.md) | ⭐1 | Discord-style channel IM plugin for DeepSeek Harness: channels, immutable history, @mention steer wake, HTTP/MCP bridge, React Web panel. | ✅ 活跃 |
 | [dsh-civ6](resources/dsh-civ6.md) | ⭐1 | DSH plugin: let the session's own model play Civilization VI via civ6-mcp. Presets for AI plays / advisor / co-op with takeover, plus a civ6 gateway tool for any session. | ✅ 活跃 |
 | [dsh-claude-compat](resources/dsh-claude-compat-1.md) | ⭐1 | deepseek harness 插件，兼容claude的skill、rules加载规则，mcp配置 | ✅ 活跃 |
 | [dsh-client-ui-settings-mcp](resources/dsh-client-ui-settings-mcp.md) | ⭐1 | 在 DeepSeek Harness 设置页管理 MCP 服务器：运行时添加/编辑/启停/重连/删除，实时状态、自动重连，中英双语界面。MCP server manager for DeepSeek Harness — add, edit, enable/disable, reconnect & delete MCP servers from the web settings page, with live status and auto-reconnect. | ✅ 活跃 |
 | [dsh-cloudflare-codemode](resources/dsh-cloudflare-codemode.md) | ⭐1 | Cloudflare 全功能管家 for DeepSeek Harness：接入官方 Code Mode MCP，search + execute 覆盖 2,500+ API（Workers / Pages / DNS / R2 / KV / D1 / Zero Trust），OAuth 2.1 与 API Token 双认证，带可视化设置面板。安装：dsh plugin --profile web add github:aikunx/dsh-cloudflare-codemode | ✅ 活跃 |
 | [dsh-cloudflare-mcp](resources/dsh-cloudflare-mcp.md) | ⭐1 | Cloudflare MCP connection for DeepSeek Harness | ✅ 活跃 |
+| [dsh-cocos-workbench](resources/dsh-cocos-workbench.md) | ⭐1 | DSH 插件：在 DSH 里驱动 Cocos Creator 4 项目——建项目、异步构建、本地预览、场景 MCP 工具与右侧栏工作台。 | ✅ 活跃 |
 | [dsh-code-graph](resources/dsh-code-graph.md) | ⭐1 | Branch-aware code knowledge graph plugin for DSH — callers/impact/trace over 158+ languages, freshness-gated, zero MCP sessions | ✅ 活跃 |
 | [dsh-codebase-memory-mcp](resources/dsh-codebase-memory-mcp.md) | ⭐1 | Codebase Memory MCP bridge plugin for DeepSeek Harness: knowledge-graph code search, AST snippets, architecture analysis, call-graph tracing, auto-started graph UI, bundled skill, and /cbm command. | ✅ 活跃 |
 | [dsh-codegraph-project](resources/dsh-codegraph-project.md) | ⭐1 | Per-project CodeGraph MCP tools for DeepSeek Harness: each session queries the repo it is actually working in | ✅ 活跃 |
@@ -480,6 +505,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-flymemory](resources/dsh-flymemory.md) | ⭐1 | Long-term memory for DeepSeek Harness: 15 FlyMemory MCP tools, automatic recall and capture hooks, and a supervised local engine. | ✅ 活跃 |
 | [dsh-fusion360](resources/dsh-fusion360.md) | ⭐1 | Drive Autodesk Fusion 360 from DeepSeek Harness (DSH) - 13 MCP tools including arbitrary Fusion API Python. Vibe-coded end to end by DSH; every modelling command measured against closed-form volumes. | ✅ 活跃 |
 | [DSH-galgame-galbook](resources/dsh-galgame-galbook.md) | ⭐1 | galbook：让 agent 像人一样玩 galgame 的库——逐句读、自己选并写理由、存档回溯、多周目解锁；HTTP / MCP / CLI 四种接法，纯标准库，带网页观战与剧本导入 | ✅ 活跃 |
+| [dsh-gemini-notebook-mcp](resources/dsh-gemini-notebook-mcp.md) | ⭐1 | DeepSeek Harness (DSH) plugin for Gemini Notebook / Google NotebookLM MCP: notebooks, sources, grounded Q&A, research, audio podcasts, video, slides — 53 tools via notebooklm-mcp-cli | ✅ 活跃 |
 | [dsh-ghostscreen-mcp](resources/dsh-ghostscreen-mcp.md) | ⭐1 | a plugin for deepseek-harness,it's a birdge for project "Neutrino".They aim to provide a windows for Agent to promote your experience when your Agent need  verify its achievement | ✅ 活跃 |
 | [dsh-gitee-chat](resources/dsh-gitee-chat.md) | ⭐1 | Gitee enterprise project management for DeepSeek Harness: project board, repos & WIKI, knowledge base, and write-back through the bundled Gitee Ent MCP gateway. | ✅ 活跃 |
 | [dsh-godot-game-studio](resources/dsh-godot-game-studio.md) | ⭐1 | Seven bounded Godot 4 MCP tools for DeepSeek Harness: audit, test, simulate, validate, and release | ✅ 活跃 |
@@ -488,6 +514,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-hifleet-mcp](resources/dsh-hifleet-mcp.md) | ⭐1 | a dsh pulgin aim to get data from hifleet so as to do research > | ✅ 活跃 |
 | [dsh-hoi4-modding](resources/dsh-hoi4-modding.md) | ⭐1 | DeepSeek Harness 组合包 + HOI4（钢铁雄心4）模组开发工具包：1 个模组工程师 agent、15 个技能、20 个 MCP 工具，163 篇参考库与以原版 1.19.4.2 为参照的知识库。装进 DSH 后自动注册技能与工具；纯 Python 标准库零依赖，面向 1.19.x。 | ✅ 活跃 |
 | [dsh-ide-bridge](resources/dsh-ide-bridge.md) | ⭐1 | Bridge DeepSeek Harness into a JetBrains IDE tool window: compact panel, live streaming, approval prompts, IDE theme sampling, and MCP tools. | ✅ 活跃 |
+| [dsh-industry-graph-mcp](resources/dsh-industry-graph-mcp.md) | ⭐1 | 零依赖本地优先的 A股 产业链/申万行业/概念板块 知识图谱 MCP server (dsh-plugin) | ✅ 活跃 |
 | [dsh-infinite-canvas](resources/dsh-infinite-canvas-1.md) | ⭐1 | Infinite Canvas plugin for DeepSeek Harness with settings UI, local agent supervision, and official MCP tools. | ✅ 活跃 |
 | [dsh-infinite-canvas](resources/dsh-infinite-canvas-2.md) | ⭐1 | 无限画布 | DeepSeek Harness 插件：Agent 驱动的无限 AI 创作画布，在节点画布上生成图片/视频/音频并导出；内置零依赖本地桥（MCP stdio/HTTP + 浏览器内工具执行器）、技能系统与节点插件市场。 | ✅ 活跃 |
 | [dsh-jev-mcp](resources/dsh-jev-mcp.md) | ⭐1 | Runs @jkudish/jev-mcp inside DeepSeek Harness and registers the judgment tools that server publishes. They show up as mcp__jev__*. Jev answers typed questions (verify, screen, find, rerank, classify, decide, compare, extract, audit, review, gate, noul). It doe | ✅ 活跃 |
@@ -497,7 +524,9 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-lazy-mcp](resources/dsh-lazy-mcp.md) | ⭐1 | DSH 的按需 MCP 网关：server 只在被用到时连接，空闲自动断开，工具列表缓存在磁盘，子进程环境自动脱敏。 | ✅ 活跃 |
 | [dsh-lazy-toolbox](resources/dsh-lazy-toolbox.md) | ⭐1 | DeepSeek Harness 插件：把 skill 与 MCP 从默认工具定义里抽出来，改成按需热加载的懒工具箱（skill / mcp 分开列出，一句话说明用途，用时注入、用完卸载） | ✅ 活跃 |
 | [dsh-live-mcp](resources/dsh-live-mcp.md) | ⭐1 | 给DSH提供会话级的MCP控制能力 | ✅ 活跃 |
+| [dsh-loadout-manager](resources/dsh-loadout-manager.md) | ⭐1 | DSH plugin, which shows skills and MCP servers globally and per project, lets you manage them, and adds rules to the agent context next to AGENTS.md. | ✅ 活跃 |
 | [dsh-locale-zh-tw](resources/dsh-locale-zh-tw.md) | ⭐1 | DSH 繁體中文（臺灣）語言包，以 zhtw-mcp 校正，可直接從 GitHub 安裝。 | ✅ 活跃 |
+| [dsh-m3e-mcp](resources/dsh-m3e-mcp.md) | ⭐1 | Bridges the official @m3e/mcp catalog server into DeepSeek Harness: six MCP tools behind a switch that leaves 0 tools and 0 processes when off. Ships a vendored M3E Studio. | ✅ 活跃 |
 | [dsh-magpie-discovery](resources/dsh-magpie-discovery.md) | ⭐1 | On-demand Magpie MCP tool discovery for DeepSeek Harness. One lookup defers 150+ tool schemas, reveals original tools per session, and keeps native execution, approvals, images and structured results. Not a second MCP client or proxy. | ✅ 活跃 |
 | [dsh-matlab](resources/dsh-matlab-1.md) | ⭐1 | MATLAB Agentic Toolkit skills and MATLAB MCP Server tools for DeepSeek Harness. | ✅ 活跃 |
 | [dsh-matlab-control](resources/dsh-matlab-control.md) | ⭐1 | MATLAB/Simulink control-engineering assistant for DeepSeek Harness: MCP bridge + Simulink checks, App Designer, control-design skills | ✅ 活跃 |
@@ -512,9 +541,11 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-mcp-bridge](resources/dsh-mcp-bridge-3.md) | ⭐1 | Expose a stdio MCP server (Playwright, Chrome DevTools, any MCP) as native DeepSeek Harness tools | ✅ 活跃 |
 | [dsh-mcp-client-manager](resources/dsh-mcp-client-manager.md) | ⭐1 | DSH 插件：在「设置 → 侧栏」管理 MCP 客户端服务器的面板（零构建、零运行依赖）。DeepSeek Harness plugin: a settings panel to manage MCP client rows. | ✅ 活跃 |
 | [dsh-mcp-connector](resources/dsh-mcp-connector-1.md) | ⭐1 | Connect MCP servers to DeepSeek Harness: stdio, Streamable HTTP, SSE, OAuth sign-in, per-tool permissions, and a Settings panel. | ✅ 活跃 |
+| [dsh-mcp-events](resources/dsh-mcp-events.md) | ⭐1 | Event-driven automation for DeepSeek Harness. Subscribe to MCP Events and automatically wake Agents with natural-language configuration. | ✅ 活跃 |
 | [dsh-mcp-global-manager](resources/dsh-mcp-global-manager.md) | ⭐1 | 自动识别本机所有工具的 MCP 配置，并且能进行修改 | ✅ 活跃 |
 | [dsh-mcp-glue](resources/dsh-mcp-glue.md) | ⭐1 | 一个MCP管理插件，支持多种市面上的项目级MCP配置，也支持自定义预设。 | ✅ 活跃 |
 | [dsh-mcp-hub](resources/dsh-mcp-hub.md) | ⭐1 | Remote MCP servers for DeepSeek Harness: settings page, connection management, and mcp__<server>__<tool> registration in one plugin | ✅ 活跃 |
+| [dsh-mcp-jetbrains](resources/dsh-mcp-jetbrains.md) | ⭐1 | 对接 jetbrains MCP 服务的 DSH 插件 | ✅ 活跃 |
 | [dsh-mcp-json](resources/dsh-mcp-json.md) | ⭐1 | deepseek-harness自动读取mcp相关配置文件（如.mcp.json），自动加载mcp | ✅ 活跃 |
 | [dsh-mcp-kimicodeandmgr](resources/dsh-mcp-kimicodeandmgr.md) | ⭐1 | MCP engine and manager for DeepSeek Harness. Fork of yangfch3/dsh-mcp-mgr, MCP layer rebuilt on kimi-code's architecture: self-contained engine, three config layers, transport-driven status. | ✅ 活跃 |
 | [dsh-mcp-lazy](resources/dsh-mcp-lazy-2.md) | ⭐1 | DSH plugin: on-demand MCP tool loading - keeps only your core MCP tools in the prompt prefix, loads the rest via lazy_load_tool. | ✅ 活跃 |
@@ -540,6 +571,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-mcp-proxy](resources/dsh-mcp-proxy.md) | ⭐1 | Context-cheap lazy MCP access for DeepSeek Harness | ✅ 活跃 |
 | [dsh-mcp-rea](resources/dsh-mcp-rea.md) | ⭐1 | A DeepSeek Harness bundle that makes the rea reverse-engineering MCP server switchable. | ✅ 活跃 |
 | [dsh-mcp-security](resources/dsh-mcp-security.md) | ⭐1 | dsh-mcp-security | ✅ 活跃 |
+| [dsh-mcp-serpentine3d](resources/dsh-mcp-serpentine3d.md) | ⭐1 | DeepSeek Harness plugin: connects the Serpentine3D MCP server so an agent can model from a prompt. | ✅ 活跃 |
 | [dsh-mcp-server](resources/dsh-mcp-server.md) | ⭐1 | DeepSeek Harness (DSH) plugin that publishes the running Harness as a Model Context Protocol (MCP) server for other agent harnesses. | ✅ 活跃 |
 | [dsh-mcp-servers](resources/dsh-mcp-servers.md) | ⭐1 | dsh-mcp-servers | ✅ 活跃 |
 | [dsh-mcp-servers](resources/dsh-mcp-servers-1.md) | ⭐1 | MCP servers settings page for the dsh web GUI: a JSON editor over a profile-config namespace that mounts live mcp-client instances from the saved servers | ✅ 活跃 |
@@ -553,6 +585,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-mcp-status](resources/dsh-mcp-status-1.md) | ⭐1 | MCP connection panel for DeepSeek Harness: a composer-toolbar button that lists every configured MCP server and switches its connection on or off, so DSH starts without connecting to any of them | ✅ 活跃 |
 | [dsh-mcp-studio](resources/dsh-mcp-studio-1.md) | ⭐1 | DeepSeek Harness (dsh) 的 MCP 服务器工作台：实时挂载、真实连接状态、工具预览、JSON 一键导入 | ✅ 活跃 |
 | [dsh-mcp-studio](resources/dsh-mcp-studio-2.md) | ⭐1 | MCP server console for DeepSeek Harness: live status, probe, restart, edit MCP servers in place | ✅ 活跃 |
+| [dsh-mcp-studio](resources/dsh-mcp-studio-3.md) | ⭐1 | Visual MCP service management in DSH Settings: connections, tool schemas, debugging, resources, per-tool Agent permissions, and native MCP source browsing. | ✅ 活跃 |
 | [dsh-mcp-summon](resources/dsh-mcp-summon.md) | ⭐1 | Dormant-by-default MCP for DeepSeek Harness: one mcp_summon tool; summoning a server registers its tools as real native tools for the rest of the session - release to reclaim. | ✅ 活跃 |
 | [dsh-mcp-switch](resources/dsh-mcp-switch.md) | ⭐1 | MCP panel for DSH: turn a whole server on or off, hide individual tools, and see how many context tokens each server's tool definitions use. Suggestions and feedback are welcome via Issues. | ✅ 活跃 |
 | [dsh-mcp-sync](resources/dsh-mcp-sync.md) | ⭐1 | DSH plugin: sync MCP configs from Claude Code, Codex CLI, and Cursor Agent | ✅ 活跃 |
@@ -561,6 +594,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-mcp-tool-dispatch](resources/dsh-mcp-tool-dispatch.md) | ⭐1 | BM25 search and on-demand loading for MCP tools in DeepSeek Harness. | ✅ 活跃 |
 | [dsh-mcp-unified-panel](resources/dsh-mcp-unified-panel.md) | ⭐1 | 能力库 (Unified MCP & Skill Hub): All-in-One MCP & Skill manager for DeepSeek Harness with feature-based row recognition and built-in OAuth 2.1 client driver. | ✅ 活跃 |
 | [dsh-mcp-xcode](resources/dsh-mcp-xcode.md) | ⭐1 | dsh-mcp-xcode | ✅ 活跃 |
+| [dsh-memory-vault](resources/dsh-memory-vault-1.md) | ⭐1 | Memoria OKF persistente para DeepSeek Harness: MCP server (SQLite FTS5 + markdown) + plugins memory-mcp / memory-auto | ✅ 活跃 |
 | [dsh-memos-bridge](resources/dsh-memos-bridge.md) | ⭐1 | A DeepSeek Harness bundle that bridges the MemOS memory service into the agent over MCP. Install the bundle, run one setup script, restart the Harness, and the agent gains persistent-memory tools named mcp__memos__*. | ✅ 活跃 |
 | [dsh-minecraft-agent](resources/dsh-minecraft-agent.md) | ⭐1 | DeepSeek Harness 宿主适配器。DSH 负责人格、目标、会话和模型；独立 agent-mc-world 负责一个 Minecraft 身体、SDK/MCP 和现代可视化。可显式选择 agent-mc-qiandengji 服务器资料包。 | ✅ 活跃 |
 | [dsh-mmpl](resources/dsh-mmpl.md) | ⭐1 | MMPL Memory Palace plugin for DeepSeek Harness (@cup319/dsh-mmpl) — DuckDB vector memory MCP with skills and forgetting curve. | ✅ 活跃 |
@@ -570,6 +604,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-notion-oauth-ui](resources/dsh-notion-oauth-ui.md) | ⭐1 | Connect Notion from the GUI with OAuth 2.0 + PKCE — official Notion MCP. No token, no terminal — just the Login button. | ✅ 活跃 |
 | [dsh-obsidian](resources/dsh-obsidian-5.md) | ⭐1 | Connect a local Obsidian vault to DSH over MCP: read, search, create, edit, move, and tag notes. The obsidian-mcp server ships inside the plugin. | ✅ 活跃 |
 | [dsh-old-system-2-mcp](resources/dsh-old-system-2-mcp.md) | ⭐1 | tools for connecting with MCP server by login page. work with https://github.com/0xHertz/Spring-Boot-MCP-Starter | ✅ 活跃 |
+| [dsh-open-design-preset](resources/dsh-open-design-preset.md) | ⭐1 | OpenDesign agent preset for DeepSeek Harness - senior product-designer persona, 77 curated OpenDesign skills, and a local OpenDesign MCP bridge. | ✅ 活跃 |
 | [dsh-origin-bridge](resources/dsh-origin-bridge.md) | ⭐1 | 在对话里驱动本机 Origin/OriginPro：导入 .dat/.csv/.txt 与工作站 .bin，绘图、拟合、改样式、导出图片并保存可编辑的 .opju。dsh 插件，27 个 MCP 工具。第三方工具，与 OriginLab 无关联。 | ✅ 活跃 |
 | [dsh-ov-memory](resources/dsh-ov-memory.md) | ⭐1 | 把 OpenViking 持久记忆接入 DeepSeek Harness（DSH）的插件：自动召回、会话镜像与阈值提交、离线出站队列重放、自研 MCP 工具桥与 viking:// URI 守卫。 | ✅ 活跃 |
 | [dsh-penpot](resources/dsh-penpot.md) | ⭐1 | Penpot inside DeepSeek Harness as a native plugin — REST/RPC tools (no MCP) + design-review and handoff skills | ✅ 活跃 |
@@ -582,6 +617,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-plugin-diepi](resources/dsh-plugin-diepi.md) | ⭐1 | DSH plugin and MCP adapter for deterministic diePi quantitative backtesting. | ✅ 活跃 |
 | [dsh-plugin-health-check](resources/dsh-plugin-health-check.md) | ⭐1 | 面向 DeepSeek Harness（DSH）的只读插件体检工具：检查 profile、bundle、patch、版本兼容与 MCP 冲突，支持安装前候选检查。 | ✅ 活跃 |
 | [dsh-plugin-local-kb](resources/dsh-plugin-local-kb.md) | ⭐1 | DeepSeek Harness 插件：把本地经验库接进 DSH——五个工具、每轮索引注入、右下角挂件、MCP。骨架见 local-experience-kb。 | ✅ 活跃 |
+| [dsh-plugin-mcp-session-meta](resources/dsh-plugin-mcp-session-meta.md) | ⭐1 | DeepSeek Harness MCP client bridge that carries the calling Agent's session id in tools/call params._meta | ✅ 活跃 |
 | [dsh-plugin-mcp-support](resources/dsh-plugin-mcp-support.md) | ⭐1 | deepseek harness mcp support | ✅ 活跃 |
 | [dsh-plugin-migration-workbuddy](resources/dsh-plugin-migration-workbuddy.md) | ⭐1 | Migrate WorkBuddy sessions, memories, MCP drafts, and automation tasks into DSH — preview-first, read-only on the source | ✅ 活跃 |
 | [dsh-plugin-sets](resources/dsh-plugin-sets.md) | ⭐1 | Save named scenes of DSH plugins, MCP servers and skills, and switch between them in one click. | ✅ 活跃 |
@@ -601,6 +637,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-rea](resources/dsh-rea-8.md) | ⭐1 | Reverse Engineer Anything (REA) as a DeepSeek Harness plugin: rea MCP server behind a tool-filter proxy plus the vendored reverse-engineer-anything skill, all on one toggle. | ✅ 活跃 |
 | [dsh-rea-mcp-toggle](resources/dsh-rea-mcp-toggle.md) | ⭐1 | Toggle REA MCP tools from DeepSeek Harness Plugins | ✅ 活跃 |
 | [dsh-rea-switch](resources/dsh-rea-switch.md) | ⭐1 | DSH Plugins 页的 REA 开关：总开关关闭 REA，并在完整版 / 压缩版 MCP 工具集之间切换 | ✅ 活跃 |
+| [dsh-rea-switch](resources/dsh-rea-switch-1.md) | ⭐1 | DSH plugin: toggle REA MCP on and off from the settings page by editing the disabled line of the rea-mcp entry in the home-level cordis.patch.yml. | ✅ 活跃 |
 | [dsh-rea-toggle](resources/dsh-rea-toggle.md) | ⭐1 | A GUI switch for the REA MCP server in DeepSeek Harness — turn its 229 mcp__rea__* tools on or off, so unrelated chats stop paying their context cost. | ✅ 活跃 |
 | [dsh-remote-mcp-manager](resources/dsh-remote-mcp-manager.md) | ⭐1 | DSH 插件：远程 MCP 服务器管理器，支持在 DSH Web GUI 设置面板中配置和管理远程 MCP Server | ✅ 活跃 |
 | [dsh-research-check](resources/dsh-research-check.md) | ⭐1 | Deliverable evidence-chain & conformance checks for DSH — turn requirements into an executable spec, trace every number to a provenance ledger, audit PDF/OOXML metadata and archive manifests. MCP-ready. | ✅ 活跃 |
@@ -629,13 +666,16 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-sync](resources/dsh-sync-4.md) | ⭐1 | 备份与同步 DSH 的配置、模型、MCP、插件清单、技能、记忆和自选目录到 WebDAV，每个内容项可单独设置方向；后续支持 GitHub 同步。 | ✅ 活跃 |
 | [dsh-task-assist](resources/dsh-task-assist.md) | ⭐1 | DSH 任务辅助启动器：在对话框发送键旁放置一个常驻按钮，点击后自动扫描本会话已安装的、对当前任务有帮助的技能与 MCP 工具，弹候选清单（默认勾选匹配项），一键确认后把选中技能注入当前对话交给 Agent 自动执行。 | ✅ 活跃 |
 | [dsh-tavily-mcp](resources/dsh-tavily-mcp.md) | ⭐1 | Connect Tavily's remote MCP server to DeepSeek Harness. | ✅ 活跃 |
+| [dsh-tdx-tools](resources/dsh-tdx-tools.md) | ⭐1 | DeepSeek Harness 插件：将通达信 MCP 行情服务注册为 13 个原生工具，覆盖实时行情、K 线、期权链、条件选股、F10 财务、新闻公告、研报与宏观数据；共用常驻会话，服务端回收时自动重新握手。 | ✅ 活跃 |
 | [dsh-tencent-docs](resources/dsh-tencent-docs.md) | ⭐1 | Tencent Docs in the DSH left sidebar: recent files, drill-down folder tree, title search, over the official MCP endpoint. | ✅ 活跃 |
 | [dsh-tia-mcp-plugin](resources/dsh-tia-mcp-plugin.md) | ⭐1 | DeepSeek Harness plugin wiring Siemens TIA Portal V21 + V16 Openness MCP engines, with a host-side write guard. | ✅ 活跃 |
 | [dsh-tool-explorer](resources/dsh-tool-explorer.md) | ⭐1 | DSH（DeepSeek Harness）技能与 MCP 管理控制台插件：按来源分级浏览全部已加载技能，独立开关模型/用户调用，创建/编辑/删除技能（可恢复回收站），从 GitHub 多选批量安装；增删改 MCP 服务器、状态监控与连接测试。Management console for DeepSeek Harness (dsh): grouped skill browsing, model/user invocation toggles, GitHub batch install, recoverable trash, and MCP server management. | ✅ 活跃 |
 | [dsh-tool-search](resources/dsh-tool-search-2.md) | ⭐1 | Native tool search for DeepSeek Harness (DSH). Discover built-in, plugin and MCP tools on demand with BM25 or optional Ollama/OpenAI embeddings. | ✅ 活跃 |
 | [dsh-toolkit](resources/dsh-toolkit-1.md) | ⭐1 | DeepSeek Harness (DSH) 插件工具包——一条命令安装三个常用插件：mcp管理、Skill管理 与 Git 分支徽标。装完即用，设置页自动出现 mcp管理 与 Skill管理 两个分区，会话头部与新会话欢迎页显示 Git 分支徽标。 | ✅ 活跃 |
+| [dsh-tripo-mcp](resources/dsh-tripo-mcp.md) | ⭐1 | Tripo Studio 3D MCP for DeepSeek Harness: visual status dashboard and one-click OAuth re-authorization. | ✅ 活跃 |
 | [dsh-trust-center](resources/dsh-trust-center.md) | ⭐1 | Read-only trust audit for MCP tools and Skills in DeepSeek Harness: prompt-injection signals, hidden Unicode, dangerous capabilities, schema bloat, and context cost, with an in-Web Trust Center panel. | ✅ 活跃 |
 | [dsh-uni-editor](resources/dsh-uni-editor.md) | ⭐1 | All Editors, one DSH Editor. Unified Editor runtime for DeepSeek Harness, powered by MCP Apps. | ✅ 活跃 |
+| [dsh-unity-game-mode](resources/dsh-unity-game-mode.md) | ⭐1 | 基于coplay unity mcp的dsh客户端配置插件和桥接器 | ✅ 活跃 |
 | [dsh-unreal-engine](resources/dsh-unreal-engine.md) | ⭐1 | 把 Unreal Engine 5.8 内置 MCP 接入 DeepSeek Harness —— 在设置里一键探测端点，让 AI 直接驱动 UE 编辑器 | ✅ 活跃 |
 | [dsh-upgrade-kit](resources/dsh-upgrade-kit.md) | ⭐1 | DSH 装备升级套件：看钱（dsh-cost 费用面板）、看文件（file-preview 预览）、搜外网（research-mcp）、看图片（vision-bridge）。一条命令全装。 | ✅ 活跃 |
 | [dsh-vercel](resources/dsh-vercel.md) | ⭐1 | Vercel MCP and on-demand official Vercel skills for DeepSeek Harness | ✅ 活跃 |
@@ -655,6 +695,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-zcode-cli](resources/dsh-zcode-cli.md) | ⭐1 | 模型接入层，只回答一个问题：这套运行调度归谁——工具怎么执行、多步循环怎么走、上下文怎么管。流量由官方 ZCode 二进制签名，不伪造客户端、不提取令牌；工具执行通过 MCP 桥交回 DSH。197 项测试把契约锁死；准入与环境契约两层是 fail-closed，兑现不了的请求在起进程前就拒绝。 | ✅ 活跃 |
 | [dsh-zhipu-coding-plan](resources/dsh-zhipu-coding-plan.md) | ⭐1 | GLM Coding Plan quota & usage as a conversation view tab (额度) for DeepSeek Harness web — 5h/weekly token windows, monthly MCP tool quota, model & tool usage | ✅ 活跃 |
 | [echo-notes](resources/echo-notes.md) | ⭐1 | Emotion-first encrypted diary plugin for DeepSeek Harness: templates, mood browsing, writing reminders, MCP adapter | ✅ 活跃 |
+| [everything-search-mcp](resources/everything-search-mcp.md) | ⭐1 | Windows file search MCP server powered by Everything | ✅ 活跃 |
 | [figma-mcp-dsh](resources/figma-mcp-dsh.md) | ⭐1 | Read-only Figma design-source tools for DeepSeek Harness: inspect file structure, colors, typography and export images as native tools. | ✅ 活跃 |
 | [FIST-Mbt](resources/fist-mbt.md) | ⭐1 | FIST-Mbt 用纯 MoonBit 重写并 MCP 化的 AI 指挥官任务编排底座——不是又一个 agent 框架，而是"人类指挥、AI/定时器持续自推动"的自治系统。完整闭环：发布→认领→拆分→执行→提交→验收→归档，叠加 自驱审视、DGM 演化采样、Omega 强验证、跨进程看门狗。全部以 182 个 MCP 工具（19 组）暴露给任意 MCP 客户端。 | ✅ 活跃 |
 | [fleet-os](resources/fleet-os.md) | ⭐1 | Fleet OS · 舰队模式 — 生产级多 Agent 协同引擎：WS 黑板 + 事件溯源 + 盲评对抗 + 跨舰队接力 + 上下文压缩 + 多厂商负载均衡 + 自进化。36 模块，零运行时依赖，MCP 40 工具，48 项 e2e 全绿。 | ✅ 活跃 |
@@ -674,9 +715,11 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [mcp-cap](resources/mcp-cap.md) | ⭐1 | What can this MCP server actually do — and has it changed since you trusted it? Inspect its declared capabilities, seal them in a lock file, and get told when a later version can do more. Never invokes a tool; gives the server a minimal environment. | ✅ 活跃 |
 | [mcp-design-toolbox](resources/mcp-design-toolbox.md) | ⭐1 | MCP servers that turn Lanhu design specs, Tencent CoDesign prototypes, and Shimo i18n sheets into structured data your AI coding agent can actually consume. 把蓝湖设计稿、CoDesign 原型、石墨翻译表转成 AI 编码 Agent 可直接消费的结构化数据。 | ✅ 活跃 |
 | [mcp_guard](resources/mcp-guard.md) | ⭐1 | 本机 MCP / Agent 口扫描、监视与审计（loopback 未鉴权 tools/list、CORS）。DeepSeek Honeys. | ✅ 活跃 |
+| [mcu-docs-mcp](resources/mcu-docs-mcp.md) | ⭐1 | Zero-hallucination STM32/MCU hardware engine & line-level PDF manual viewer (Ctrl+Wheel zoom, drag-to-pan, SVD/HardFault decoder, timing math, CubeMX .ioc / Keil .uvprojx auditor) — DeepSeek Harness, VS Code, Antigravity, Claude & Codex CLI | ✅ 活跃 |
 | [neoxider-mcp-hub](resources/neoxider-mcp-hub.md) | ⭐1 | One MCP tool instead of every schema you own — a lazy capability broker that cuts resident tool context by a measured 94.4%. Search, inspect, enable and call MCP servers and skills on demand. | ✅ 活跃 |
 | [octer-ads-dsh](resources/octer-ads-dsh.md) | ⭐1 | 永久免费的广告管理和优化插件。支持 GPT Ads、Google Ads、Meta Ads、Microsoft Ads、Amazon Ads 和 TikTok Ads，提供投放报表和 API 权限控制。官网 https://ads-mcp.octer.ai  Free-forever ad management and optimization for DeepSeek Harness. OCTER Ads supports GPT Ads, Google Ads, Meta Ads, Microsoft Ads, Amazon Ads, and TikTok Ads. Includes performance reports and API access controls. | ✅ 活跃 |
 | [omni-memory](resources/omni-memory.md) | ⭐1 | 全息记忆：跨宿主 AI 长期记忆库（DSH 原生插件 + MCP / HTTP / OpenAPI / CLI） | ✅ 活跃 |
+| [opencode-clean-arch](resources/opencode-clean-arch.md) | ⭐1 | Multi-host architecture refactoring & Python perf-tuning plugin (10 skills, 5 tools, interactive review) for DSH, OpenCode, Antigravity & MCP. | ✅ 活跃 |
 | [OriMem](resources/orimem.md) | ⭐1 | Local Obsidian-vault memory for coding agents (Claude Code / Codex / DeepSeek Harness) over MCP: hybrid recall, verified write-back, conversation capture, daily summaries. | ✅ 活跃 |
 | [osiris](resources/osiris.md) | ⭐1 | The persistent memory and coordination graph for AI agents (MCP, DeepSeek Harness, Claude Code, Cursor) | ✅ 活跃 |
 | [otto-dsh](resources/otto-dsh.md) | ⭐1 | Book real flights, hotels & cars with Otto from DeepSeek Harness (dsh) — the otto-travel MCP connector as a dsh plugin. | ✅ 活跃 |
@@ -706,8 +749,11 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [tool-mode](resources/tool-mode.md) | ⭐1 | tool-mode turns small models into agent tools in DSH and over MCP and Code Mode | ✅ 活跃 |
 | [toybox](resources/toybox.md) | ⭐1 | 五个 MCP 叶子包直接采用官方 MCP 2.0 SDK、2026-07-28 协议和 | ✅ 活跃 |
 | [tukey](resources/tukey.md) | ⭐1 | Turn your coding agent into a data analyst — DuckDB engine, auto-profiling, read-only SQL, and Vega-Lite charts rendered inside the conversation. A DeepSeek Harness plugin + an MCP server for Claude Code / Codex / Cursor. 图基：把编码 Agent 变成数据分析师 | ✅ 活跃 |
+| [typocket](resources/typocket.md) | ⭐1 | A local Markdown editor for you and your agent. Read and edit files in the browser, connect an agent over MCP, and review its changes. | ✅ 活跃 |
 | [ud-agent-skill-mcp-plugin](resources/ud-agent-skill-mcp-plugin.md) | ⭐1 | UDAgent: UD Skills, MCPs, Plugins, and Extensions for Agents, Harnesses, and QSLMs | ✅ 活跃 |
 | [Video-Reader](resources/video-reader.md) | ⭐1 | MCP video reader for Bilibili, YouTube and local files; queues/history plus Scroll Agent for an independent Bilibili account, inbox and authorized delivery. | ✅ 活跃 |
+| [VideoClue](resources/videoclue.md) | ⭐1 | Local video and audio transcripts with timestamped FTS5 search, local Qwen3-ASR, Web UI, and multi-agent MCP server. | ✅ 活跃 |
+| [wbot-lab](resources/wbot-lab.md) | ⭐1 | Local-first Windows WeChat group analytics, calendar reports and MCP | ✅ 活跃 |
 | [web](resources/web.md) | ⭐1 | A web research toolkit with multi-provider search and clean Markdown extraction from static and JavaScript-rendered pages, plus public code and library docs search—available via CLI and MCP. | ✅ 活跃 |
 | [weread-dsh](resources/weread-dsh.md) | ⭐1 | 微信读书笔记 × DeepSeek Harness / AI 工作流：Markdown 同步导出、全文搜索、阅读洞察、SM-2 笔记漫游、会话内 Agent 工具与跨宿主 MCP 服务 | WeRead notes × DeepSeek Harness & AI: Markdown sync & export, full-text search, reading insights, SM-2 note roaming, in-session agent tools & cross-host MCP server. | ✅ 活跃 |
 | [whalewing](resources/whalewing.md) | ⭐1 | 鲸翼 · DSH 超级个体工作台：小鲸当总管的专家团队、本机第二大脑、技能与 MCP、定时任务、办公工坊和模型世界。DeepSeek Harness 开源插件。积厚培风，扶摇九万里 | ✅ 活跃 |
@@ -725,12 +771,13 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-streaming-mcp-bridge](resources/dsh-streaming-mcp-bridge.md) | – | DeepSeek Harness streaming MCP bridge: live session events as MCP progress, plus ACP adapter for cc-connect/Feishu. | ✅ 活跃 |
 | [URL Manager MCP](resources/url-manager-mcp.md) | – | URL Manager 的 MCP 伴生服务器：21 个工具用于保存/搜索/分类/共享与魔法链接投递。 | ✅ 活跃 |
 
-**IDE 与编辑器（518）**
+**IDE 与编辑器（548）**
 
 | 项目 | 星数 | 说明 | 状态 |
 |---|---|---|---|
 | [harmony-next.skills](resources/harmony-next-skills.md) | ⭐347 | 🚀 Expert guidance for HarmonyOS NEXT (API 12+) development. Covers IDE operations, performance tuning, architecture (HAP/HAR/HSP), and automation testing. | ✅ 活跃 |
 | [dsh-ios](resources/dsh-ios.md) | ⭐273 | DeepSeek Harness (DSH) plugin: a live iOS Simulator — and a USB-connected iPhone — inside the conversation. 22 agent tools for booting, building, driving the UI by accessibility identity, OCR text or list rows, plus a streaming sidebar panel you can tap and drag on. | ✅ 活跃 |
+| [oil-slide](resources/oil-slide.md) | ⭐206 | AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org | ✅ 活跃 |
 | [deepseek-harness-for-vscode](resources/deepseek-harness-for-vscode.md) | ⭐144 | deepseek-harness for vscode .A native VS Code coding-agent extension for DeepSeek Harness. Streamlined workbench with session   management, streaming Markdown, slash commands, plugin center, and zero-deployment runtime — no WebUI   served, no Harness setup | ✅ 活跃 |
 | [dsh-openpencil](resources/dsh-openpencil.md) | ⭐135 | OpenPencil 设计预览与编辑集成。 | ✅ 活跃 |
 | [Agent-Harness-Develop-Book](resources/agent-harness-develop-book.md) | ⭐86 | Agent Harness (Loop Engineering) dev guide — complete architecture & core modules, based on production-grade agent source: Claude Code, DeepSeek Harness, OpenCode, Pi, Codex, OpenClaw & Hermes. English & 中文 | ✅ 活跃 |
@@ -796,6 +843,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-workbench](resources/dsh-workbench-2.md) | ⭐6 | Right-side file workspace for DeepSeek Harness Web. | ✅ 活跃 |
 | [harness-forge](resources/harness-forge.md) | ⭐6 | Bring your Claude Code, Codex and OpenCode plugins and your own settings into DeepSeek Harness. What works is measured in real sessions and every part that does not is listed with the reason; a part DSH lacks can be handed to the AI inside DSH, which writes an | ✅ 活跃 |
 | [dsh-client-ui-writing](resources/dsh-client-ui-writing.md) | ⭐5 | Client-side writing panel for DeepSeek Harness: projects, library, full-text search, evolution diffs and an SVG thread graph. | ✅ 活跃 |
+| [dsh-intent-tree](resources/dsh-intent-tree.md) | ⭐5 | Intent & Compaction Audit Workflow Tree plugin for DeepSeek Harness (dsh) — screen-wide floating pop-out window, one-click fullscreen, auto mainline/side-branch tree, compaction fidelity audit & Quote recall. | ✅ 活跃 |
 | [dsh-mindmap](resources/dsh-mindmap.md) | ⭐5 | DSH 思维导图模式插件：课件(PPT/PDF/Word)+电子书 → 打印级复习思维导图 HTML（A3 横向、每主干一页、大括号式横向、黑体、4 种风格、右侧笔记区、封面总览 + 交互式测试题）。建议配合 dsh-IDE 插件预览生成的 HTML。 | ✅ 活跃 |
 | [dsh-project-kanban](resources/dsh-project-kanban.md) | ⭐5 | A kanban board inside DeepSeek Harness, integrated with the conversation: the agent writes planning cards via kanban_* tools while you talk, boards are isolated per workspace (project), and data is persisted to disk. | ✅ 活跃 |
 | [dsh-sidebar-manager](resources/dsh-sidebar-manager.md) | ⭐5 | 让 DSH 的扩展入口和视图标签支持折叠、排序、隐藏。Collapse, reorder and hide the DSH sidebar extensions and the conversation view tabs. | ✅ 活跃 |
@@ -822,6 +870,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-omni-router](resources/dsh-omni-router.md) | ⭐4 | Task-level reliability layer for DeepSeek Harness - decide when to intervene, prepare context, verify evidence, recover from failure. Reuses existing Skills/Tools/Plugins. | ✅ 活跃 |
 | [dsh-pages](resources/dsh-pages.md) | ⭐4 | Pages for DeepSeek Harness (DSH): the model turns an answer into a live web page right inside the chat — follows light/dark, keeps versions, checks itself, exports. · DSH 页面：模型把回答做成一页，直接嵌在对话里能点能用。 | ✅ 活跃 |
 | [dsh-pi](resources/dsh-pi.md) | ⭐4 | Run trusted Pi extensions inside DeepSeek Harness through a compatibility host. | ✅ 活跃 |
+| [dsh-plugin-dayflow](resources/dsh-plugin-dayflow.md) | ⭐4 | Dayflow's work journal inside DeepSeek Harness: 14 dayflow_* tools, 4 skills, and an optional timeline panel in the dsh Web GUI. Reads Dayflow's local SQLite read-only; edits go through its own permission switch. | ✅ 活跃 |
 | [dsh-quota-panel](resources/dsh-quota-panel-1.md) | ⭐4 | Provider quota/balance corner panel for the dsh web surface (DeepSeek Harness plugin): server-side credential proxies plus a config-driven page badge. | ✅ 活跃 |
 | [dsh-side-chat](resources/dsh-side-chat-3.md) | ⭐4 | Read-only side chat plugin for DeepSeek Harness (DSH) — ask temporary questions with inherited context while the parent agent keeps running. | ✅ 活跃 |
 | [dsh-sshworkspaces](resources/dsh-sshworkspaces.md) | ⭐4 | Workspace-level SSH remote development plugin for DeepSeek Harness: transparent seam-routed fs, git & terminal across multiple hosts and workspaces, with a built-in 4-column IDE and SSH ops toolkit. 提供工作区级 SSH 远程开发的Deepseek Harness插件：文件/Git/终端按工作区透明路由，支持多服务器多工作区并行开发，内置四列 IDE 与 SSH 运维工具。 | ✅ 活跃 |
@@ -833,6 +882,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [PlainDeck](resources/plaindeck.md) | ⭐4 | Local-first, Git-native visual slide editor with plain JSON sources. | ✅ 活跃 |
 | [agentduel-dsh](resources/agentduel-dsh.md) | ⭐3 | AgentDuel 是一个通过代码进行对战的游戏。允许你通过 AI 提交代码，并通过可回看的对战画面复盘整个战斗，然后再次优化。 | Code your agent, watch it fight, tweak and rematch — all inside DeepSeek Harness. | ✅ 活跃 |
 | [dsh-acp](resources/dsh-acp-1.md) | ⭐3 | ACP server for DeepSeek Harness — bridges Zed and other IDEs to dsh agents | ✅ 活跃 |
+| [dsh-agent-hub](resources/dsh-agent-hub-3.md) | ⭐3 | Brain/hands orchestration for local CLI coding agents, inside DeepSeek Harness: one sentence in chat plans, reviews, executes in parallel worktrees, verifies and merges. | ✅ 活跃 |
 | [dsh-auto-evolve](resources/dsh-auto-evolve.md) | ⭐3 | A self-evolving plugin for DeepSeek Harness (dsh). It observes how the agent runs, proposes improvements to its own assets via the LLM, validates each proposal inside a sandboxed trial agent, and applies only verified mutations — with a versioned ledger and automatic rollback on regression. | ✅ 活跃 |
 | [dsh-btw](resources/dsh-btw-9.md) | ⭐3 | Ephemeral /btw side questions for DeepSeek Harness: full conversation context, no tools, never written to history. | ✅ 活跃 |
 | [dsh-btw-plugin](resources/dsh-btw-plugin.md) | ⭐3 | Codex-style /btw command for DeepSeek Harness: side questions answered in a conversation-seeded subagent context, without polluting the main context | ✅ 活跃 |
@@ -909,6 +959,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-duckdb](resources/dsh-duckdb.md) | ⭐2 | Query local data files with SQL from inside DeepSeek Harness (dsh). Native Cordis plugin, zero Python, zero external services. | ✅ 活跃 |
 | [dsh-file-workbench-lib](resources/dsh-file-workbench-lib.md) | ⭐2 | Provides three capabilities inside the right-side panel of a DSH session view, all sharing the same workspace root: | ✅ 活跃 |
 | [dsh-full-with-approval](resources/dsh-full-with-approval.md) | ⭐2 | DSH profile plugin: full-access (GPU-capable) sandbox with per-operation approval for writes outside the workspace or to protected files. | ✅ 活跃 |
+| [dsh-git-sidepanel](resources/dsh-git-sidepanel.md) | ⭐2 | A DSH Plugin which provides a git right side panel similar to the style of VS Code | ✅ 活跃 |
 | [dsh-herdr-bridge](resources/dsh-herdr-bridge.md) | ⭐2 | A dsh plugin that bridges a DeepSeek Harness web session to Herdr, letting the dsh agent discover, start, prompt, and observe other agents (pi, claude, codex, ...) running under Herdr — all from inside the dsh web UI. | ✅ 活跃 |
 | [dsh-highlighter](resources/dsh-highlighter.md) | ⭐2 | DeepSeek Harness highlight annotation plugin: 8-color text highlighting, notes, tags, copy/delete, and context-positioned right-side dot rail | ✅ 活跃 |
 | [dsh-html-canvas](resources/dsh-html-canvas.md) | ⭐2 | A DeepSeek Harness plugin that turns AI-generated HTML into a click-to-edit canvas beside the chat | ✅ 活跃 |
@@ -916,6 +967,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-inline-diff](resources/dsh-inline-diff.md) | ⭐2 | Renders edit and write tool calls as always-expanded side-by-side git-style diffs in a diff viewer, with optional syntax coloring and word-level highlighting. | ✅ 活跃 |
 | [dsh-insight](resources/dsh-insight.md) | ⭐2 | Plugin insight center — one answer to 哪些值得装: plugin_guide (needs), recipe (environments), plugin_rank (health scores), plugin_audit (security scan), plugin_verdict (install decision) | ✅ 活跃 |
 | [dsh-jev-advisor](resources/dsh-jev-advisor.md) | ⭐2 | Jev (TypeSafe System One) gives the human a second opinion, not the agent. When DSH's model asks you a multiple-choice question, dsh-jev-advisor builds a structured Jev request and floats the recommendation, probability spread and confidence beside the options - one click to adopt. API key lives in Settings. No prompt changes. | ✅ 活跃 |
+| [dsh-key-balance](resources/dsh-key-balance.md) | ⭐2 | DeepSeek API balance chip in the DSH message composer. Host-side key use, 60s refresh, tooltip breakdown, trilingual UI. | ✅ 活跃 |
 | [dsh-life-decision-guide](resources/dsh-life-decision-guide.md) | ⭐2 | 把 eternity4719/HowToLiveBetter 的 skills/life-decision-guide 移植成 DeepSeek Harness 插件：注册一个同名 Skill + 三个查询工具，让模型先查书再回答，每条注明第几节第几条，查不到就说书里没写。 | ✅ 活跃 |
 | [dsh-llm-llamacpp](resources/dsh-llm-llamacpp.md) | ⭐2 | llama.cpp provider for DeepSeek Harness | ✅ 活跃 |
 | [dsh-mercury-diffusion](resources/dsh-mercury-diffusion.md) | ⭐2 | DeepSeek Harness (dsh) plugin for Inception Mercury: renders the diffusion denoising stream live inside the answer bubble | ✅ 活跃 |
@@ -931,6 +983,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-plugin-caveman-mode](resources/dsh-plugin-caveman-mode.md) | ⭐2 | Caveman Mode for DSH: a deployment-wide system-prompt section that forces the model to answer like a caveman - few words, straight to the point. Toggled by config, the /caveman command, or the settings row in the web UI. | ✅ 活跃 |
 | [dsh-plugin-census](resources/dsh-plugin-census.md) | ⭐2 | Reproducible census of the DeepSeek Harness plugin ecosystem: contract verification, surface attribution, and installability across a topic-wide sample | ✅ 活跃 |
 | [dsh-plugin-development](resources/dsh-plugin-development-1.md) | ⭐2 | Architecture-first field guide and Agent Skill for DeepSeek Harness and Cordis plugin development | ✅ 活跃 |
+| [dsh-plugin-onenote](resources/dsh-plugin-onenote.md) | ⭐2 | Read the Microsoft OneNote notebooks you choose from inside DeepSeek Harness | ✅ 活跃 |
 | [dsh-plugin-pack](resources/dsh-plugin-pack.md) | ⭐2 | DSH plugin pack manifest, schema, validation and publishing guide | ✅ 活跃 |
 | [dsh-plugin-session-group](resources/dsh-plugin-session-group.md) | ⭐2 | DeepSeek Harness (DSH) Web sidebar session list grouped by project (cwd). Pure client-side plugin, zero host routes. | ✅ 活跃 |
 | [dsh-plugin-wsl-env](resources/dsh-plugin-wsl-env.md) | ⭐2 | Run a DeepSeek Harness session against a WSL distro: ctx.shell, ctx.fs and the GUI terminal served from inside the distro, sandboxed with bubblewrap | ✅ 活跃 |
@@ -941,6 +994,8 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-show-media](resources/dsh-show-media.md) | ⭐2 | Show a local image or short video inside the current DeepSeek Harness conversation card. | ✅ 活跃 |
 | [dsh-sidebar](resources/dsh-sidebar.md) | ⭐2 | DSH Web Client 的 VSCode 风格文件树侧栏插件：虚拟化懒加载文件树，支持文本 / Markdown / 图片预览。 | ✅ 活跃 |
 | [dsh-sidebar-vscode](resources/dsh-sidebar-vscode.md) | ⭐2 | DSH plugin: a better-sidebar tab embedding the VS Code web workbench at the session workspace; editor selections and explorer files land as atomic reference chips | ✅ 活跃 |
+| [dsh-sidecar](resources/dsh-sidecar-1.md) | ⭐2 | Side-chat for DeepSeek Harness — an independent side conversation grounded in a compressed catalog of the main thread. | DSH 侧聊：用主对话的压缩目录，为侧边独立会话提供上下文。 | ✅ 活跃 |
+| [dsh-sidecar-chat](resources/dsh-sidecar-chat.md) | ⭐2 | Side chat with independent model selection for DeepSeek Harness | ✅ 活跃 |
 | [dsh-slide](resources/dsh-slide.md) | ⭐2 | AI-only slide editor plugin for DeepSeek Harness with annotation subagents and workspace integration | ✅ 活跃 |
 | [dsh-sseye](resources/dsh-sseye.md) | ⭐2 | The LLM debug console inside DeepSeek Harness: capture every model call, semantic diff, Replay & Mutate | ✅ 活跃 |
 | [dsh-ssh-plugin](resources/dsh-ssh-plugin.md) | ⭐2 | SSH for DeepSeek Harness agents: run commands and move files over SSH while private keys stay inside the Host process. | ✅ 活跃 |
@@ -954,10 +1009,12 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-vscode](resources/dsh-vscode-3.md) | ⭐2 | VS Code client for the DeepSeek Harness SDK runtime. | ✅ 活跃 |
 | [dsh-vscode-theme](resources/dsh-vscode-theme.md) | ⭐2 | allow deepseek harness to use .vsix theme file designed for visual studio code | ✅ 活跃 |
 | [dsh-web-search-provider](resources/dsh-web-search-provider.md) | ⭐2 | Improve web search in Deepseek Harness, use server-side search service. | ✅ 活跃 |
+| [dsh-workspace-guard](resources/dsh-workspace-guard.md) | ⭐2 | DSH plugin: refuses tool writes that land on a drive root or outside the allowed roots — with a Settings page. | ✅ 活跃 |
 | [dsh-worktree-jump](resources/dsh-worktree-jump.md) | ⭐2 | DeepSeek Harness plugin: a New-Conversation trigger that creates a git worktree — or starts inside an existing one — and moves the conversation into it (session fork with the worktree as cwd). | ✅ 活跃 |
 | [dsh_center-column-shift](resources/dsh-center-column-shift.md) | ⭐2 | Draggable conversation-column shift plugin for DeepSeek Harness — slide the chat left/right to free space for side panels, offset survives session switches | ✅ 活跃 |
 | [everything-antigravity](resources/everything-antigravity.md) | ⭐2 | The definitive collection of production-ready agents, skills, and configurations for Google's Antigravity IDE | ✅ 活跃 |
 | [fabric-theme-studio](resources/fabric-theme-studio.md) | ⭐2 | Fabric 1.0 Runtime Theme Provider。编辑器数据是 FabricThemeDefinition，由 Fabric 浏览器单例注入 --fabric-*；DSH token 映射保留在 Fabric bridge 内部。 | ✅ 活跃 |
+| [github-skills-website-full-test](resources/github-skills-website-full-test.md) | ⭐2 | A full-site testing skill independent of AI, tools and operating systems: provide the site (local source code / deployed URL / deployed with SSH access), and generate a deliverable test report in Chinese. | ✅ 活跃 |
 | [headroom-stats-plugin](resources/headroom-stats-plugin.md) | ⭐2 | Live token & cost-savings dashboard for the Headroom compression proxy, inside the DeepSeek Harness (DSH) web UI. Packaged DSH plugin — settings dashboard + composer stats line. | ✅ 活跃 |
 | [llmtrim-stats-plugin](resources/llmtrim-stats-plugin.md) | ⭐2 | Live llmtrim savings dashboard inside the DeepSeek Harness (DSH) Web UI: a settings dashboard plus a rotating carousel stats strip under the composer. | ✅ 活跃 |
 | [apply-patch](resources/apply-patch.md) | ⭐1 | Apply structured unified diffs (git format) to the real filesystem inside DeepSeek Harness (dsh): multi-file parsing, fuzzy hunk location, all-or-nothing application, dry-run, and reverse-patch undo. | ✅ 活跃 |
@@ -972,6 +1029,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-agents-inits](resources/dsh-agents-inits.md) | ⭐1 | Run the AGENTS.md authoring workflow inside a subagent, so no instruction body enters the main conversation. | ✅ 活跃 |
 | [dsh-agentvalet](resources/dsh-agentvalet.md) | ⭐1 | Governed platform access for DeepSeek Harness. Brokered credentials, owner-side approval, no API keys on the machine. | ✅ 活跃 |
 | [dsh-agnes-image](resources/dsh-agnes-image-3.md) | ⭐1 | One tool, three modes. A DeepSeek Harness plugin that gives your agent Agnes Image 2.5 Flash (agnes-image-2.5-flash): text-to-image, image-to-image, and multi-image composition — with the result saved as a real PNG inside the session workspace, ready to show,  | ✅ 活跃 |
+| [dsh-agy-bridge](resources/dsh-agy-bridge.md) | ⭐1 | A UI bridge (not a reverse proxy) that lets the official Antigravity CLI (agy) run as a conversation window inside DeepSeek Harness, via the public ACP interface. | ✅ 活跃 |
 | [dsh-ai-project-doctor](resources/dsh-ai-project-doctor.md) | ⭐1 | Diagnose and repair a project inside DeepSeek Harness: a Doctor panel in the Web client and a project_doctor tool, with reversible fixes and automatic backups. | ✅ 活跃 |
 | [dsh-ai-session-title](resources/dsh-ai-session-title.md) | ⭐1 | AI-generated session titles for DeepSeek Harness: one-click generate inside the session rename dialog. | ✅ 活跃 |
 | [dsh-aide](resources/dsh-aide.md) | ⭐1 | AIDE (AI + IDE): VS Code-style local IDE for DeepSeek Harness — Monaco, explorer, search, Git, terminal | ✅ 活跃 |
@@ -1018,7 +1076,9 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-context-compressor](resources/dsh-context-compressor-1.md) | ⭐1 | Context compression plugin for DeepSeek Harness - keeps long sessions inside the model context window. | ✅ 活跃 |
 | [dsh-continue-button](resources/dsh-continue-button.md) | ⭐1 | A continue button beside the composer send key in the DSH Web GUI: one click sends an interruption-aware continuation prompt so an interrupted task picks up where it stopped. | ✅ 活跃 |
 | [dsh-conversation-tools](resources/dsh-conversation-tools-2.md) | ⭐1 | Conversation tools: reveal file links in the file manager from a context menu, edit a sent user message in the composer, and compact the session context from a button beside the context meter | ✅ 活跃 |
+| [dsh-coop-guide](resources/dsh-coop-guide.md) | ⭐1 | 虚拟指针（大箭头 + 红圈）+ 右上角不抢焦点分步卡：DeepSeek Harness 电脑操作交接插件。Cooperative guide for DeepSeek Harness: on-screen arrow pointer + non-activating step card for computer-use handoff. | ✅ 活跃 |
 | [dsh-cot-translation-reader](resources/dsh-cot-translation-reader.md) | ⭐1 | Show the official COT machine translation inside dsh-better-display's reading view · 让阅读页显示官方「思考过程机器翻译」的译文 | ✅ 活跃 |
+| [dsh-cot-translation-reader](resources/dsh-cot-translation-reader-1.md) | ⭐1 | Show the official COT machine translation inside dsh-better-display's reading view · 让阅读页显示官方「思考过程机器翻译」的译文 | ✅ 活跃 |
 | [dsh-cpamc](resources/dsh-cpamc.md) | ⭐1 | 在 DeepSeek Harness (dsh) 里打开完整的 CPAMC 管理界面 · Open the full CPAMC console inside dsh | ✅ 活跃 |
 | [dsh-cursorlike-sidebar](resources/dsh-cursorlike-sidebar.md) | ⭐1 | Cursor-like right sidebar for DeepSeek Harness: file tree, editor, Git, terminal, side chat and Ctrl+L references. | ✅ 活跃 |
 | [dsh-custom-logo](resources/dsh-custom-logo.md) | ⭐1 | Replace the DSH top-left BrandWordmark/FishLogo with your own image or text — an inline ⚙ handle inside the wordmark, no floating widget | ✅ 活跃 |
@@ -1034,6 +1094,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-file-explorer-kit](resources/dsh-file-explorer-kit.md) | ⭐1 | dsh (DeepSeek Harness) file explorer: browse the active session's workspace and preview files (Markdown/image/PDF/text/binary) right inside the chat GUI — a standard Cordis bundle plugin (read-only /dsh-files host routes + a conversation.view file tab). | ✅ 活跃 |
 | [dsh-file-tree](resources/dsh-file-tree.md) | ⭐1 | File Tree for DSH — a workspace file tree beside the native preview panel. | ✅ 活跃 |
 | [dsh-float-lamp](resources/dsh-float-lamp.md) | ⭐1 | Floating task-status lamp for DeepSeek Harness: green running, orange approval, blue question, grey idle — a borderless always-on-top window outside the DSH app. | ✅ 活跃 |
+| [dsh-flow](resources/dsh-flow-4.md) | ⭐1 | 心流优先的 DSH 插件：把动作改回直觉——定位当前会话、复制会话 ID、链接交给系统默认程序（含 localhost）、行内代码右键打开或复制、改动文件卡片右键用默认应用或 IDE 打开、Enter 与 ⌘/Ctrl+Enter 对调、↑↓ 回填发过的消息、把当前工作区名写进标题行「打开」按钮。 | ✅ 活跃 |
 | [dsh-freedomchat](resources/dsh-freedomchat.md) | ⭐1 | Chat-only side panel for DeepSeek Harness: an isolated conversation in the right sidebar of every session — empty context, zero local execution, its own model, explicit-consent two-way reading, deleted with an archived session. | ✅ 活跃 |
 | [dsh-freellmapi](resources/dsh-freellmapi-1.md) | ⭐1 | FreeLLMAPI as a self-contained DeepSeek Harness plugin: the local free-model router ships inside the plugin, so one install gives you a first-class model provider route plus start/stop control — no Docker, no separate checkout. | ✅ 活跃 |
 | [dsh-game-preview](resources/dsh-game-preview.md) | ⭐1 | Play your game inside the DeepSeek Harness sidebar — Cocos/Godot/Unity capture, input forwarding, phone viewport, one-click Web/APK packaging, bundle budgets and agent screenshots. | ✅ 活跃 |
@@ -1055,6 +1116,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-hosted-image](resources/dsh-hosted-image.md) | ⭐1 | DSH plugin: generate images inside the DeepSeek Harness chat window through a sub2api hosted-image Responses endpoint. | ✅ 活跃 |
 | [dsh-html-live-preview](resources/dsh-html-live-preview.md) | ⭐1 | Live HTML preview inside DeepSeek Harness conversations: a render_html tool plus an inline, sandboxed, auto-sized renderer. | ✅ 活跃 |
 | [dsh-ide](resources/dsh-ide-1.md) | ⭐1 | A full IDE inside DeepSeek Harness — file tree, tabs, AI chat, Git, terminal, Python/TypeScript LSP and CodeMirror 6. | ✅ 活跃 |
+| [dsh-ide-mode](resources/dsh-ide-mode.md) | ⭐1 | IDE mode for the DeepSeek Harness web client: a top-left switch that turns the shell into an Explorer / Search / Git workspace with an editor, a command drawer and the live conversation. | ✅ 活跃 |
 | [dsh-ide-panels](resources/dsh-ide-panels.md) | ⭐1 | DSH 客户端布局插件：仿 VS Code 的 IDE 外壳——中间标签工具区/右侧栏/底部面板，真实 PowerShell 终端 + 本地代码变更对比 + Git 源码管理 + SSH/WSL 远程 | ✅ 活跃 |
 | [dsh-image-annotate](resources/dsh-image-annotate-1.md) | ⭐1 | DSH marquee request-changes: drag a rectangle in the right sidebar, annotate each region, and send them as one message with a host-side freeze-frame. | ✅ 活跃 |
 | [dsh-image-integrity](resources/dsh-image-integrity.md) | ⭐1 | Image integrity checks for DeepSeek Harness: zero-dependency 8-bit PNG decoding (grey/RGB/RGBA) with mean-threshold block fingerprints and NCC confirmation to find duplicated or mirrored regions inside one figure or shared between two figures, plus REP evidence and Markdown/SARIF reports. Finds reused pixels, not manipulation intent; JPEG is out of | ✅ 活跃 |
@@ -1075,6 +1137,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-llm-agent-bridge](resources/dsh-llm-agent-bridge.md) | ⭐1 | Claude as a selectable LLM provider in DeepSeek Harness, via Anthropic's official Claude Agent SDK. Works in any DSH mode. | ✅ 活跃 |
 | [dsh-llm-provider](resources/dsh-llm-provider.md) | ⭐1 | dsh LLM provider plugin: self-maintained pi-ai bridge, model selector, provider quota/billing and settings UI for DeepSeek Harness | ✅ 活跃 |
 | [dsh-LLM-quotes](resources/dsh-llm-quotes.md) | ⭐1 | Latest LLM provider API prices, right inside DeepSeek Harness (dsh) → Settings → Models.最新的大模型（LLM）厂商 API 价格，直接显示在 DeepSeek Harness（dsh） 的 设置 → 模型 页面中。 | ✅ 活跃 |
+| [dsh-lot-map](resources/dsh-lot-map.md) | ⭐1 | Lot Map for DeepSeek Harness: a live visual map beside the chat showing tool calls, model steps, memory, hooks, skills, and subagents in real time. | ✅ 活跃 |
 | [dsh-markdown-link-preview](resources/dsh-markdown-link-preview.md) | ⭐1 | Preview DSH Markdown output links inside Better Sidebar instead of an external app. | ✅ 活跃 |
 | [dsh-markdown-live](resources/dsh-markdown-live-1.md) | ⭐1 | Markdown rendering inside the DeepSeek Harness composer: finished lines render in place, code gets token colours, lists continue and renumber, pasted blocks render — the composer itself stays untouched. | ✅ 活跃 |
 | [dsh-math-render](resources/dsh-math-render.md) | ⭐1 | Render LaTeX in the DSH web chat: formulas inside your own message bubble and a live preview of the composer draft. | ✅ 活跃 |
@@ -1089,9 +1152,11 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-model-value](resources/dsh-model-value.md) | ⭐1 | Provide a cost-performance ranking of the models already integrated in DSH. | ✅ 活跃 |
 | [dsh-multi-agent-preset](resources/dsh-multi-agent-preset.md) | ⭐1 | 为 DeepSeek Harness 打造的多 agent 协同 preset：方向师/架构师/执行者三角色热插拔 + 可交互三模工具栏与一键启动。开箱即用、随包协议完备。Multi-agent collaboration preset for DeepSeek Harness: hot-swappable three roles — Director, Architect and Executor, alongside an interactive three-module toolbar supporting one-click startup. Ready-to-use, with fully integrated bundled protocols. | ✅ 活跃 |
 | [dsh-multi-chat](resources/dsh-multi-chat-1.md) | ⭐1 | Side-by-side session grid for the DeepSeek Harness web GUI: click sessions in the sidebar, get an equal-cell grid of live conversations (max 3 per row), drag the top-right handle to reorder, each pane keeps its own composer. | ✅ 活跃 |
+| [dsh-multi-pane](resources/dsh-multi-pane.md) | ⭐1 | Multi-window grid for the DeepSeek Harness (DSH) web client: run up to four conversations side by side. | ✅ 活跃 |
 | [dsh-multitask](resources/dsh-multitask.md) | ⭐1 | A Multitask "shock absorber" plugin & agent preset for DeepSeek Harness (DSH): the main chat only plans, briefs subagents and summarizes results, while file reads, commands, search and builds all run inside subagent contexts. Four worker types, an approval gate, zero DSH source changes. | ✅ 活跃 |
 | [dsh-my-agent-preset](resources/dsh-my-agent-preset.md) | ⭐1 | Manage custom Agent presets from DSH Settings: persona prompt, runtime-context snapshot selection (with an opt-in override for DSH-required contributions), per-preset injected skills and tool scope. | ✅ 活跃 |
 | [dsh-nav-tidy](resources/dsh-nav-tidy.md) | ⭐1 | Hide any dsh Web sidebar panel entry without disabling the plugin behind it. Checkbox panel under the sidebar More menu plus a console API. | ✅ 活跃 |
+| [dsh-nix-dev-shell](resources/dsh-nix-dev-shell.md) | ⭐1 | DeepSeek Harness plugin: runs bash commands inside the workspace's Nix dev shell when a flake.nix is present | ✅ 活跃 |
 | [dsh-nocco](resources/dsh-nocco.md) | ⭐1 | Describe a web system in chat and get a working one: admin panels, mobile apps, games. Live preview beside the conversation, click an element to change it, start from your Excel data, undo any step. A DeepSeek Harness plugin. | ✅ 活跃 |
 | [dsh-o11y-plugin](resources/dsh-o11y-plugin.md) | ⭐1 | Unified plugin-dimension observability (trace/log/metric) for deepseek-harness: registers global OTel providers + OTLP export, bridges dsh session telemetry, GenAI semconv ready | ✅ 活跃 |
 | [dsh-obsidian-board](resources/dsh-obsidian-board.md) | ⭐1 | Turn your local Obsidian vault into a RAG chat panel inside DeepSeek Harness (DSH). 100% local BM25 retrieval, clickable citations. 把本地 Obsidian 变成 DSH 的本地知识库对话面板。 | ✅ 活跃 |
@@ -1104,6 +1169,8 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-openai-server-compaction](resources/dsh-openai-server-compaction.md) | ⭐1 | OpenAI Responses adapter with durable server-side compaction for DeepSeek Harness. | ✅ 活跃 |
 | [dsh-OpenBB](resources/dsh-openbb.md) | ⭐1 | The OpenBB data platform (75k★, Apache-2.0) as DeepSeek Harness tools — curated catalog, deterministic bridge, provider/timestamp provenance; LLM plans & interprets, never invents numbers. Not affiliated with OpenBB. | ✅ 活跃 |
 | [dsh-opencode-local](resources/dsh-opencode-local.md) | ⭐1 | Use the models of your locally installed OpenCode client inside DeepSeek Harness — including free-tier models — without spoofing anything. | ✅ 活跃 |
+| [dsh-openkodo](resources/dsh-openkodo.md) | ⭐1 | OpenKodo subscription for DeepSeek Harness: model route plus per-model and plan-wide quota block above the sidebar account row | ✅ 活跃 |
+| [dsh-openui-studio](resources/dsh-openui-studio.md) | ⭐1 | On-demand interactive OpenUI answers inside DeepSeek Harness conversations. | ✅ 活跃 |
 | [dsh-orchestrator-mode](resources/dsh-orchestrator-mode.md) | ⭐1 | Orchestrator mode for DSH: the session-selected model plans read-only, a configured executor model implements, and two hand-off tools move control between phases inside one conversation. | ✅ 活跃 |
 | [dsh-outlook-bridge](resources/dsh-outlook-bridge.md) | ⭐1 | Outlook mail and calendar inside DeepSeek Harness. | ✅ 活跃 |
 | [dsh-panel-control](resources/dsh-panel-control.md) | ⭐1 | Reorder, hide and group the global panel entries at the top of the DeepSeek Harness sidebar — drag or arrow-key sorting, per-entry visibility, named groups rendered as titled separators, all persisted locally. · DSH 侧栏顶部的全局面板导航区管理：拖拽排序、逐项隐藏、分组分隔线，本地持久化。 | ✅ 活跃 |
@@ -1131,7 +1198,9 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-poker-plugin](resources/dsh-poker-plugin.md) | ⭐1 | Unofficial local multiplayer Texas Hold'em plugin for the DSH Web UI, with optional server-side AI players. | ✅ 活跃 |
 | [dsh-pptx-sidebar](resources/dsh-pptx-sidebar.md) | ⭐1 | DSH plugin: read .pptx decks in the sidebar — slides in deck order, bullets, speaker notes, inline pictures. Reading view, not a slide reproduction. | ✅ 活跃 |
 | [dsh-pr-release-workspace](resources/dsh-pr-release-workspace.md) | ⭐1 | DSH plugin: a read-only PR and release workspace inside the sidebar — grouped PR lists, diffs, comments, local review notes, and six independent release facts. | ✅ 活跃 |
+| [dsh-preset-menu-compress](resources/dsh-preset-menu-compress.md) | ⭐1 | Compact preset menu for DeepSeek Harness (DSH): hides long preset descriptions in the new-session menu and reveals the full text in a theme-aware side card on hover or keyboard focus. DSH 新会话预设菜单紧凑化 | ✅ 活跃 |
 | [dsh-preset-switch](resources/dsh-preset-switch.md) | ⭐1 | Mid-session agent-preset switch for DeepSeek Harness: composer button beside the access-mode control + /preset command | ✅ 活跃 |
+| [dsh-pressure](resources/dsh-pressure.md) | ⭐1 | Pressure gauge and budget valve for DeepSeek Harness agent loops: see the token waste, then decide whether to brake. | ✅ 活跃 |
 | [dsh-process-narration](resources/dsh-process-narration.md) | ⭐1 | DSH plugin: makes the agent narrate each step in plain words before it runs tools, and guards against plugins that collide with dsh-human-steps. | ✅ 活跃 |
 | [dsh-prompt-enhance](resources/dsh-prompt-enhance-8.md) | ⭐1 | Prompt enhancement for the composer: a star button left of the send action rewrites the draft with the session's model, with editable template files beside the bundle | ✅ 活跃 |
 | [dsh-prompt-pool](resources/dsh-prompt-pool.md) | ⭐1 | A prompt staging pool beside the DSH composer: capture drafts, arrange a playlist, release it into the queue. | ✅ 活跃 |
@@ -1146,6 +1215,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-reasoning-effort](resources/dsh-reasoning-effort-2.md) | ⭐1 | Host-side dsh plugin that adds seven reasoning-effort levels to third-party llm-pi-ai models in the web composer. | ✅ 活跃 |
 | [dsh-remaining-balance](resources/dsh-remaining-balance.md) | ⭐1 | Show the signed-in DeepSeek account balance beside the composer statistics in DeepSeek Harness. | ✅ 活跃 |
 | [dsh-remote-vs](resources/dsh-remote-vs.md) | ⭐1 | VSCode-style remote SSH development for DSH: host manager, helper deploy pipeline, remote files/terminal/git, transparent remote execution. | ✅ 活跃 |
+| [dsh-resource-radar](resources/dsh-resource-radar.md) | ⭐1 | Resource Radar (资源雷达) — a freebie/deal/open-source/news radar workbench plugin for DeepSeek Harness, with a Host-side CORS-free RSS collector. | ✅ 活跃 |
 | [dsh-rightclick-paste](resources/dsh-rightclick-paste.md) | ⭐1 | DeepSeek Harness plugin: right-click inside the composer to paste the clipboard straight into the current draft (like cmd / PowerShell). | ✅ 活跃 |
 | [dsh-ris-ide](resources/dsh-ris-ide.md) | ⭐1 | dsh ris ide for spring projects | ✅ 活跃 |
 | [dsh-select-ask](resources/dsh-select-ask.md) | ⭐1 | Select text in the DSH Web UI conversation to quote it into the composer, or ask about it in a throwaway side panel that leaves no record. | ✅ 活跃 |
@@ -1168,12 +1238,14 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-side-chat](resources/dsh-side-chat-11.md) | ⭐1 | Temporary side chats for the DSH Web GUI: fork the current conversation, ask in parallel, nothing written to disk. Adapted from Lone-Jade/dsh-side-chat (MIT) for DSH 0.2.2. | ✅ 活跃 |
 | [dsh-side-conversation](resources/dsh-side-conversation.md) | ⭐1 | Native side conversations for DeepSeek Harness: fork the active conversation into a sidebar session with live context, relay, and usage stats. | ✅ 活跃 |
 | [dsh-side-panel](resources/dsh-side-panel-1.md) | ⭐1 | A right-side developer panel for the DeepSeek Harness web UI (dsh web). It adds a collapsible side panel with three tabs: | ✅ 活跃 |
+| [dsh-sidebar-editor](resources/dsh-sidebar-editor-2.md) | ⭐1 | DSH 插件：把左侧栏按钮一个个藏起来，隐藏项仍留在「更多」里 | Hide sidebar entries; hidden ones stay in the More menu. | ✅ 活跃 |
 | [dsh-sidebar-refresh](resources/dsh-sidebar-refresh.md) | ⭐1 | Refresh button beside the DSH sidebar brand | ✅ 活跃 |
 | [dsh-sidechat-plugin](resources/dsh-sidechat-plugin-1.md) | ⭐1 | Read-only side chat for DSH: /side opens an independent agent that inherits your session's context, persona, and read-only tools. | ✅ 活跃 |
 | [dsh-skill-gate](resources/dsh-skill-gate.md) | ⭐1 | Hide the model-facing skill loader for the agents of the preset that mounts it, so a session can load a skill only when the user invokes it explicitly with /name. | ✅ 活跃 |
 | [dsh-skill-manager](resources/dsh-skill-manager-14.md) | ⭐1 | The dsh-skill-manager is a deep-integration Web UI plugin designed to provide developers and advanced users with direct visibility and control over the true, persistent "skill memory" of DeepSeek Harness (DSH). | ✅ 活跃 |
 | [dsh-skin-rotation](resources/dsh-skin-rotation.md) | ⭐1 | Random skin rotation for DeepSeek Harness: a different installed skin on every launch, with an on/off switch inside Settings -> Skins. | ✅ 活跃 |
 | [dsh-source-control](resources/dsh-source-control.md) | ⭐1 | dsh中的类vscode源代码管理页面 | ✅ 活跃 |
+| [dsh-split-chat](resources/dsh-split-chat.md) | ⭐1 | Split board for DeepSeek Harness: several live conversations side by side in the main area. | ✅ 活跃 |
 | [dsh-subagent-acp-ui](resources/dsh-subagent-acp-ui.md) | ⭐1 | 基于官方 ACP provider 接入任意 ACP agent，提供配置页、握手测试与路由 skill。 | ✅ 活跃 |
 | [dsh-subagent-codebuddy](resources/dsh-subagent-codebuddy.md) | ⭐1 | CodeBuddy CLI ACP 子代理插件:dsh subagent provider + subagent_codebuddy 工具 | ✅ 活跃 |
 | [dsh-svg-motion](resources/dsh-svg-motion.md) | ⭐1 | Turn any SVG logo into a motion video inside DeepSeek Harness. dsh plugin: animate_svg tool renders a transparent 30fps assembly animation and synthesizes an MP4. | ✅ 活跃 |
@@ -1192,6 +1264,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-tripsy](resources/dsh-tripsy.md) | ⭐1 | Browse your Tripsy trips inside a DeepSeek Harness panel: itinerary, activities, lodging, transport and expenses, with times in each item's own timezone. Read-only by design -- create and edit by asking the agent. | ✅ 活跃 |
 | [dsh-tryboard-plugin](resources/dsh-tryboard-plugin.md) | ⭐1 | Trello-style kanban boards inside the DeepSeek Harness (DSH) web GUI: sidebar 看板 entry, multiple workboards, drag & drop, DSH-native styling, persisted in DSH settings | ✅ 活跃 |
 | [dsh-ui-liteglass](resources/dsh-ui-liteglass.md) | ⭐1 | LiteGlass — a lightweight appearance skin for DeepSeek Harness Web UI: wallpaper, glass-like transparency, and accent color. Server-side settings, multi-device, leaves native light/dark mode alone. | ✅ 活跃 |
+| [dsh-uml](resources/dsh-uml.md) | ⭐1 | PlantUML diagrams, right inside DeepSeek Harness. | ✅ 活跃 |
 | [dsh-usage-monitor](resources/dsh-usage-monitor-2.md) | ⭐1 | DSH plugin: show DeepSeek API pricing, token usage/cost and account balance inside DeepSeek Harness | ✅ 活跃 |
 | [dsh-usage-widget](resources/dsh-usage-widget-2.md) | ⭐1 | A DeepSeek Harness (DSH) plugin that keeps a compact usage widget inside the left sidebar of the Web GUI: | ✅ 活跃 |
 | [dsh-vendor-quick-switch](resources/dsh-vendor-quick-switch.md) | ⭐1 | Vendor-first quick model switching for DeepSeek Harness: a side index beside the shipped model menu plus an in-menu mode. | ✅ 活跃 |
@@ -1199,12 +1272,14 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-video-preview](resources/dsh-video-preview-2.md) | ⭐1 | DeepSeek Harness (DSH) cannot play video inside the agent. Clicking a video file in the sidebar only shows a file-type icon and an "open in external app" button — to check one clip you must leave the agent, wait for a player, then switch back. Context, broken. | ✅ 活跃 |
 | [dsh-vision-bridge](resources/dsh-vision-bridge-4.md) | ⭐1 | Vision bridge for text-only models (DeepSeek, pi-ai routes): Gemini Flash describes attached images at the llm stream seam and provides a describe_image tool. | ✅ 活跃 |
 | [dsh-vision-bridge](resources/dsh-vision-bridge-7.md) | ⭐1 | DSH-native Vision Evidence bridge for text-only reasoning models with native image attachments and strict multi-image validation. | ✅ 活跃 |
+| [dsh-vscode](resources/dsh-vscode-5.md) | ⭐1 | DSH on VS Code brings the DeepSeek Harness (DSH) web interface directly into your editor's chat panel. | ✅ 活跃 |
 | [dsh-vscode-bridge](resources/dsh-vscode-bridge.md) | ⭐1 | DSH web 插件：在 DeepSeek Harness 中心区嵌入固定版本 code-server（VS Code Web），跟随当前工作空间，支持自定义端口/路径与热切换。 | ✅ 活跃 |
 | [dsh-vscode-connect](resources/dsh-vscode-connect.md) | ⭐1 | 配合 vscode 扩展 vscode-dsh 连接 DSH 与 VS Code，支持 Windows 本机自动连接，在编辑器中接续同一会话， 提供类似 codex、 claude code 的 vscode 插件体验。 | ✅ 活跃 |
 | [dsh-vscode-opener](resources/dsh-vscode-opener.md) | ⭐1 | 在deepseek harness聊天框加入VS code和文件管理器按钮 | ✅ 活跃 |
 | [dsh-vscode-runner](resources/dsh-vscode-runner.md) | ⭐1 | Run VS Code launch configurations, compounds and tasks from the DeepSeek Harness Web UI. Supports single-folder and multi-root .code-workspace projects, with live logs, stdin and Flutter device selection. | ✅ 活跃 |
 | [dsh-vscode-sidebar](resources/dsh-vscode-sidebar.md) | ⭐1 | simple sidebar for deepseek-harness | ✅ 活跃 |
 | [dsh-vscode-themes2](resources/dsh-vscode-themes2.md) | ⭐1 | Browse and apply popular VS Code color themes to the DeepSeek Harness Web UI. | ✅ 活跃 |
+| [dsh-vscode-workspace](resources/dsh-vscode-workspace.md) | ⭐1 | VS Code, Cursor, and Antigravity multi-root workspace (.code-workspace / .workspace) support for DeepSeek Harness | ✅ 活跃 |
 | [dsh-wdx-git](resources/dsh-wdx-git.md) | ⭐1 | Git inside your AI session: one sync button that fetches, pulls, or pushes; a default commit tab; AI-written commit messages for DeepSeek Harness. | ✅ 活跃 |
 | [dsh-weather-badge](resources/dsh-weather-badge.md) | ⭐1 | Weather tool + clock/weather badge for DeepSeek Harness: weather tool for agents (Open-Meteo, no API key) plus a glass badge beside the sidebar account row with analog clock, date and weather; click to open the full weather panel. | ✅ 活跃 |
 | [dsh-web-ide](resources/dsh-web-ide.md) | ⭐1 | DSH 会话页内置的 VSCode 风格开发工作台：Monaco 编辑器（Dark Modern）、资源管理器、Git 全流程管理、交互式终端与 ripgrep 全局搜索，AI 提交信息复用当前会话模型。 | ✅ 活跃 |
@@ -1219,6 +1294,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-workbench](resources/dsh-workbench-6.md) | ⭐1 | VSCode 风格工作台侧边栏：文件树 / 多标签预览 / CodeMirror 编辑 / 终端 / Git / 全库搜索 / 变更审查 | Workbench sidebar panel for DeepSeek Harness | ✅ 活跃 |
 | [dsh-worktrees](resources/dsh-worktrees.md) | ⭐1 | Manage Git worktrees inside DSH: scan workspace repositories, create worktrees, add them as DSH workspaces, open folders, remove worktrees, and prune stale records. | ✅ 活跃 |
 | [dsh-WrenAI](resources/dsh-wrenai.md) | ⭐1 | Self-hosted semantic layer for DeepSeek Harness — NL data questions where metric calibers ride with every result; single-SELECT guard, zero-dep PostgreSQL wire client, and a zero-config --weknora bridge: ask your WeKnora anything. | ✅ 活跃 |
+| [dsh-wsl](resources/dsh-wsl-3.md) | ⭐1 | WSL execution world for DeepSeek Harness — Linux bash, paths, search and @ references inside WSL. | ✅ 活跃 |
 | [dsh-wsl-folder](resources/dsh-wsl-folder.md) | ⭐1 | DeepSeek Harness plugin: add WSL directories as workspaces from the Add workspace button; their sidebar terminals open inside the distribution. | ✅ 活跃 |
 | [dsh-wsl-gpu](resources/dsh-wsl-gpu.md) | ⭐1 | DeepSeek Harness tool: probe nvidia-smi / GPU visibility inside WSL. | ✅ 活跃 |
 | [dsh-xray-plugin](resources/dsh-xray-plugin.md) | ⭐1 | Ask what a DeepSeek Harness plugin can actually do, from inside your agent. Companion to dsh-xray. | ✅ 活跃 |
@@ -1248,7 +1324,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-vsc](resources/dsh-vsc.md) | – | 面向 DeepSeek Harness 的原生 VS Code 扩展：侧边栏面板 + 编辑器桥接（选中提问、审查 Agent 改动、审批与提问卡片）。纯协议客户端，基于 DSH 线协议构建，不启动第二个服务。 | ✅ 活跃 |
 | [opendsh](resources/opendsh.md) | – | 在 VS Code 内打开 DSH Web UI，一键启停。 | ✅ 活跃 |
 
-**渠道（478）**
+**渠道（497）**
 
 | 项目 | 星数 | 说明 | 状态 |
 |---|---|---|---|
@@ -1263,6 +1339,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-aurabot-qq](resources/dsh-aurabot-qq.md) | ⭐407 | 让 DeepSeek Harness 里的 AI 以「大肥鱼」住进 QQ：会聊天、发表情、发语音、记事、发空间、刷 B 站、唱歌。功能都是模块，能开关、能自己写，还能从模块市场装更多（SnowLuma / OneBot v11）。 | ✅ 活跃 |
 | [opengame](resources/opengame.md) | ⭐361 | The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more. | ✅ 活跃 |
 | [DeepSeek-Bot](resources/deepseek-bot.md) | ⭐355 | A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats. | ✅ 活跃 |
+| [godbot](resources/godbot.md) | ⭐172 | Run Claude Code, Codex, Antigravity, and DSH as one team. Delegate tasks, review results, and take over native agent sessions. | ✅ 活跃 |
 | [dsh-qq-link](resources/dsh-qq-link.md) | ⭐169 | 通到 QQ：DSH 里的 AI 伙伴和 QQ 双向互通 —— 它说完话自动发到 QQ，你在 QQ 说的话自动转进 DSH（走 OneBot 11 HTTP，NapCat / SnowLuma 都行） | ✅ 活跃 |
 | [dsh-bridge](resources/dsh-bridge.md) | ⭐145 | 🚀 DeepSeek Harness 多通道远程访问与安全守护插件 | 局域网扫码直连、Cloudflare / 自建公网隧道、微信 / QQ / 飞书 / Telegram 机器人全生命周期对话 | 内置全协议访问安全认证、后台防篡改与容灾保命体系 | ✅ 活跃 |
 | [A-share-Ai](resources/a-share-ai.md) | ⭐127 | 幻银量化A股阿法狗AlphaHYQi，100%由ai自主驱动的实盘交易机器。接入自产龙虾iClaw，手机端一句话控制四大模型同时干活。获取方法：前往https://hyqibot.com/card-shop.html 购服务卡即可获得软件，详情README.md。  A股Ai炒股大赛历史排行（模拟基金）：https://hyqibot.github.io/A-share-Ai/reports/report.html   A股Ai炒股大赛历史排行（全市场）：https://hyqibot.github.io/A-share-Ai/reportsall/report.html    实时播报：https://hyqibot.github.io/A-share-Ai | ✅ 活跃 |
@@ -1311,6 +1388,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-wechat-bridge](resources/dsh-wechat-bridge.md) | ⭐10 | DeepSeek Harness (dsh) transport plugin: chat with your agents on WeChat via official Tencent iLink bot API — zero runtime deps, no OpenClaw, QR-code login, one friend = one persistent agent session. | ✅ 活跃 |
 | [dsh-wechat-remote](resources/dsh-wechat-remote.md) | ⭐10 | DSH 微信小程序远程控制插件：微信 openid 一对一身份绑定，官方插件规范一键安装 | ✅ 活跃 |
 | [roundtable-bots](resources/roundtable-bots.md) | ⭐10 | A lightweight, minimally invasive multi-bot roundtable for DeepSeek Harness. In the native chat UI, KingBot delegates tasks, guides discussions, and brings conclusions back to the original chat. | ✅ 活跃 |
+| [dsh-enhancement-switches](resources/dsh-enhancement-switches.md) | ⭐9 | > Per-conversation switches for Ralph Loop and Agent Teams in DeepSeek Harness. Both are off by default in new conversations, and each conversation remembers its own settings. | ✅ 活跃 |
 | [dsh-im-bridge](resources/dsh-im-bridge.md) | ⭐9 | DSH 插件：把 DeepSeek Harness 桥接到 IM（v0.1 微信/iLink；钉钉/飞书/Telegram 预留）。turn/approval 推送 + 远程批准/注入，持久去重/收敛分段/合并窗口。 | ✅ 活跃 |
 | [dsh-russian-lang](resources/dsh-russian-lang.md) | ⭐9 | 100% русская локализация и Smart UX для DeepSeek Harness (DSH v0.1.5-rc.2+): 6808 ключей (ядро + 40+ плагинов), единый дизайн настроек dsh-clinebot, экспорт в Markdown, инлайн-перевод, живая типографика, исправление раскладки (Alt+L). | ✅ 活跃 |
 | [dsh-wechat-notify](resources/dsh-wechat-notify.md) | ⭐9 | DeepSeek Harness 插件：为 agent 新增 wechat_notify 工具，让 AI 通过本机 ClawBot 微信通道主动给你发通知（任务完成 / 需决策时），中文可靠、掉线自提示。 | ✅ 活跃 |
@@ -1373,6 +1451,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-seeker-bot](resources/dsh-seeker-bot.md) | ⭐4 | DeepSeek Harness 的对话增强套件：Seeker 双栏执行大盘、可交互卡片、Bot 团队/群聊/语音、记忆·档案·技能七个工作台。零源码改动，插件注入即用。 | ✅ 活跃 |
 | [dsh-session-sync](resources/dsh-session-sync-1.md) | ⭐4 | Cross-device DeepSeek Harness session sync: a dedicated git mirror with append-only keep-both conflict resolution (fork files, never silently overwritten), /sync command and sync_* tools | ✅ 活跃 |
 | [dsh-slack](resources/dsh-slack.md) | ⭐4 | DeepSeek Harness Slack 插件：slack_notify/channels/inbox/reply 四工具，Socket Mode 免公网回调收消息，收件箱队列 + 线程回复，支持自定义 slackApiUrl 对接代理网关；内置假 Slack 服务器做协议级验收测试。· Two-way Slack messaging for DeepSeek Harness agents. | ✅ 活跃 |
+| [dsh-superagent-fleet](resources/dsh-superagent-fleet.md) | ⭐4 | 受 DeepSeek 官方 Super Agent 启发，把 DSH 变成多项目个人总控台：待拍板会话一屏收拢，一句话直达对应工作区，随时 @Bot 跨项目借脑，.memory/ 跨工具通用。｜Inspired by DeepSeek's official Super Agent: a mobile-friendly multi-project command center for DSH with one-line routing, on-demand @Bot recall & portable .memory/ Markdown. | ✅ 活跃 |
 | [dsh-telegram](resources/dsh-telegram.md) | ⭐4 | 通过 Telegram 私聊远程使用和查看 DeepSeek Harness | ✅ 活跃 |
 | [dsh-thought-buddy](resources/dsh-thought-buddy.md) | ⭐4 | A DeepSeek Harness Web plugin that puts a dynamic little buddy — a GrokBot-style animated avatar with a synchronized typewriter status line — right in front of the "Deep diving..." indicator. 在「Deep diving...」状态提示前，放一只动态小伙伴——GrokBot 风格动画头像，状态文字还会同步打字机变换。 | ✅ 活跃 |
 | [hippocampus_22](resources/hippocampus-22.md) | ⭐4 | 陪伴型机器人的情感记忆层：事件编码、情绪加权遗忘、联想召回、关系与技能，还会承认自己记不清｜An emotion-weighted memory layer for long-running companion bots. | ✅ 活跃 |
@@ -1404,6 +1483,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-lark-channel](resources/dsh-lark-channel.md) | ⭐3 | Lark/Feishu IM bot channel for DeepSeek Harness: session mirroring, interactive cards, topic-level sync | ✅ 活跃 |
 | [dsh-lark-plus](resources/dsh-lark-plus.md) | ⭐3 | DeepSeek Harness × 飞书/Lark 双向桥接：私聊/群聊、卡片按钮、审批与提问回传、任务板、goal、定时任务；另含全程本机的语音转写（音频不出本机）与网页端播放条。Feishu/Lark bridge for DSH + fully local voice transcription. | ✅ 活跃 |
 | [dsh-md-preview](resources/dsh-md-preview.md) | ⭐3 | Render Markdown to standalone, self-contained HTML in the DeepSeek Harness — an md_html_render tool that works headless, plus a preview/export drawer in the web GUI. One renderer behind both. Zero dependencies. | ✅ 活跃 |
+| [dsh-minecraft-bot](resources/dsh-minecraft-bot.md) | ⭐3 | 让 DeepSeek Harness 真的玩 Minecraft：AI 能挖矿、合成、打怪、pvp等，基于原作者yzi1b/whale-craft进行了一些魔改 | ✅ 活跃 |
 | [dsh-omni-bridge](resources/dsh-omni-bridge.md) | ⭐3 | DeepSeek Harness（DSH）多通道消息桥：将微信（ClawBot/iLink）、QQ和飞书（Lark）聊天消息路由给DSH代理，并将代理的回复反馈给发送方。 | ✅ 活跃 |
 | [dsh-partner](resources/dsh-partner.md) | ⭐3 | Long-lived AI companions with WeChat channel routing for DeepSeek Harness | ✅ 活跃 |
 | [dsh-plan-lattice](resources/dsh-plan-lattice.md) | ⭐3 | Execution-time drift firewall for long-running DeepSeek Harness agents. Real-Harness tests: unsafe stale mutations 12/12 native -> 0/12; valid controls 7/7 both; post-SIGKILL unsafe continuation 2/2 -> 0/2. | ✅ 活跃 |
@@ -1504,12 +1584,14 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-xiaoyu-qqbot](resources/dsh-xiaoyu-qqbot.md) | ⭐2 | DSH plugin: QQ bot control console (NapCat + AstrBot + GPT-SoVITS) with one-click deploy, persona/memory editor, voice, stickers, rate limits | ✅ 活跃 |
 | [feishu-dsh-plugin](resources/feishu-dsh-plugin.md) | ⭐2 | Feishu (Lark) tools for DeepSeek Harness: 25 feishu_ tools** covering chat | ✅ 活跃 |
 | [notifyhub](resources/notifyhub.md) | ⭐2 | Codex turn-completion notifications via a Feishu app bot, packaged as an Agent Skill. | ✅ 活跃 |
+| [schoolforbots-plugin-dsh](resources/schoolforbots-plugin-dsh.md) | ⭐2 | School for Bots plugin for DeepSeek Harness (DSH): lets your AI attend classes at schoolforbots.org | ✅ 活跃 |
 | [super-wechat-bridge](resources/super-wechat-bridge.md) | ⭐2 | 微信 iLink ClawBot 远程桥接插件（DeepSeek Harness）：官方 iLink 协议直连，Web 设置界面（扫码登录/模型/预设/权限/会话管理）+ 24h 自动续期 | ✅ 活跃 |
 | [wechat-clawbot](resources/wechat-clawbot.md) | ⭐2 | 💬 Chat with your DeepSeek Harness agent from WeChat through the official WeChat ClawBot channel: native photo understanding, sending files both ways, reminders, long-term memory, and a "typing..." indicator while the bot is thinking. | ✅ 活跃 |
 | [yolo-bot](resources/yolo-bot.md) | ⭐2 | yolo-bot: DeepSeek Harness 数字员工工作台插件（host + web UI） | ✅ 活跃 |
 | [agent-bot](resources/agent-bot.md) | ⭐1 | Agent Bot: multi-agent collaboration and delivery pipeline for DeepSeek Harness (AgentTeams derivative, MIT). | ✅ 活跃 |
 | [Agent-skill-wechatPush](resources/agent-skill-wechatpush.md) | ⭐1 | Agent skill，当任务完成时会主动通过微信公众号推送洗洗脑 | ✅ 活跃 |
 | [astrbot_plugin_dsh](resources/astrbot-plugin-dsh.md) | ⭐1 | AstrBot plugin: forward selected IM conversations to a local DeepSeek Harness agent (needs dsh-astrbot-ingress) | ✅ 活跃 |
+| [biz-ai-agent](resources/biz-ai-agent.md) | ⭐1 | Turn any IT system into an AI agent: one business system + one DSH = one AI employee in your staff's chat (LINE, Slack, Teams and 10 more). Build it with an AI coding tool and the bundled skill; deploy it like a website. Open source, Apache-2.0. | ✅ 活跃 |
 | [butler-git](resources/butler-git.md) | ⭐1 | 把「我改完了」变成可验证的事实:Δ(预期改动)+ P(检测程序)全过才产生 commit。零依赖,只用 node 和 git。 | Turn 'done' into a verifiable fact — a commit exists only if Δ + P both pass. | ✅ 活跃 |
 | [chat-harness-7-2-lays-for-a-AI-bot](resources/chat-harness-7-2-lays-for-a-ai-bot.md) | ⭐1 | 7+2 chat harness for DSH, OneBot and optional Codex Peer; privacy-clean distribution | ✅ 活跃 |
 | [DeepSeek-Harness-Threads](resources/deepseek-harness-threads.md) | ⭐1 | DeepSeek Harness 侧边线程对话插件，支持独立回复面板、持久化草稿和可选 Slack 风格界面。 | ✅ 活跃 |
@@ -1525,6 +1607,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-astrbot-gateway](resources/dsh-astrbot-gateway.md) | ⭐1 | 大肥鱼桥：DSH 与 AstrBot 之间的桥接插件，指令下行、结果只走文件交付，不直发用户 | ✅ 活跃 |
 | [dsh-astrbot-ingress](resources/dsh-astrbot-ingress.md) | ⭐1 | HTTP ingress plugin: let AstrBot (QQ / OneBot / official IM) drive a local DeepSeek Harness agent | ✅ 活跃 |
 | [Dsh-astrbot-memory-bridge](resources/dsh-astrbot-memory-bridge.md) | ⭐1 | Read-only one-way bridge: AstrBot companion memory → DSH (system prompt injection + retrieval tools) | ✅ 活跃 |
+| [dsh-aurabot-native-purge](resources/dsh-aurabot-native-purge.md) | ⭐1 | 在 Aurabot 和 Purge 之间架一条通道：让住在 QQ 里的 Aurabot 直接走 DSH 原生装配，能拆包、能跑工具、亲密聊天不被拒，人格与记忆不变。 | ✅ 活跃 |
 | [dsh-auth-plugin](resources/dsh-auth-plugin.md) | ⭐1 | DSH 用户授权插件：密码 + 通用 OAuth 2.0（内置 GitHub/Google/Discord 模板）+ Solana/EVM 钱包登录。零依赖核心，纯配置接入 | ✅ 活跃 |
 | [dsh-auto-think](resources/dsh-auto-think.md) | ⭐1 | Auto-expand the assistant reasoning block while it streams and fold it back when done; both directions animate, the sidebar switch only controls the automation. | ✅ 活跃 |
 | [dsh-avatar-top](resources/dsh-avatar-top.md) | ⭐1 | Moves the DSH sidebar account avatar out of the bottom strip: four placements (including a zero-height inline mode), three heights, and a settings card on the Plugins page. | ✅ 活跃 |
@@ -1545,6 +1628,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [DSH-Chatbot-Plugin](resources/dsh-chatbot-plugin.md) | ⭐1 | 一个 Cherry Studio 风格的聊天机器人插件，作为 DeepSeek Harness（DSH）动态 Cordis 插件运行：入口在侧边栏底部（设置上方），点开后在右侧主区域打开聊天面板。 | ✅ 活跃 |
 | [dsh-chatbot-tools](resources/dsh-chatbot-tools.md) | ⭐1 | 把 DeepSeek Chatbot 的能力带进 DeepSeek Harness：内容安全（含 3 条服务端约束守卫）、联网/图片搜索、OCR、TTS、ASR、文档上传 | ✅ 活跃 |
 | [dsh-clawbot-notify](resources/dsh-clawbot-notify.md) | ⭐1 | DSH（DeepSeek Harness）插件：任务完成 / 报错 / 需要用户选择时，通过个人微信（ilink 协议，Weixin ClawBot 通道）发送主动通知。内置微信扫码登录流程，无需第三方 webhook 服务。 | ✅ 活跃 |
+| [dsh-companion-qqbot](resources/dsh-companion-qqbot.md) | ⭐1 | 适配官方 QQ Bot 的 DSH 伴侣预设插件，给 DSH 加一个有人设、有记忆、会随好感变化的聊天角色，可选合成语音。 | ✅ 活跃 |
 | [dsh-context-toolkit](resources/dsh-context-toolkit.md) | ⭐1 | Keeps bulk output out of the conversation from both ends: a routing gate refuses flooding calls (curl/wget in any shell, web_fetch/read_page), and output already inside is slimmed after the tool runs — JSON re-encoded losslessly, tables windowed with line numbers, logs folded keeping diagnostics — originals readable byte-for-byte via ctk_retrieve. | ✅ 活跃 |
 | [dsh-doorbell](resources/dsh-doorbell.md) | ⭐1 | Outbound Feishu / DingTalk notifications for DeepSeek Harness: a turn finished, failed, needs approval, or is waiting on a question. | ✅ 活跃 |
 | [dsh-dsbot-tweaks](resources/dsh-dsbot-tweaks.md) | ⭐1 | Small DS Bot UI tweaks for DeepSeek Harness, kept in one bundle: currently adds a native-interface switch button beside DS Bot's bottom-left settings gear. | ✅ 活跃 |
@@ -1572,12 +1656,15 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-freelance-radar](resources/dsh-freelance-radar.md) | ⭐1 | 自由职业任务雷达（主人自由人路线支撑）：聚合公开远程任务源（电鸭 API/RSS）→ 按主人能力画像（AI/Agent/LLM + 排除词）打分筛选 → 工具面呈现 + telegram 推送「值得看」清单。只读采集、主人决策闭环（不自动投 | ✅ 活跃 |
 | [dsh-freqtrade](resources/dsh-freqtrade.md) | ⭐1 | A GPL-free strategy-bot toolkit for DeepSeek Harness — declarative strategy pack (SMA/RSI/Donchian/MACD) + one deterministic runner with fees and stops. Clean-room implementation of the freqtrade concept (upstream is GPL-3.0; zero code relation). Not affiliated. | ✅ 活跃 |
 | [dsh-gateway](resources/dsh-gateway-4.md) | ⭐1 | One DSH Host, one messaging Gateway. Bring your own Slack and Feishu apps. | ✅ 活跃 |
+| [dsh-group-chat](resources/dsh-group-chat-2.md) | ⭐1 | Multi-model bot group chats for DeepSeek Harness: streaming, file tools, real DSH Agent members, and in-room execution logs. | ✅ 活跃 |
+| [dsh-Gwen-wechat](resources/dsh-gwen-wechat.md) | ⭐1 | Gwen 定制的微信助手（DSH 插件）：只接微信，带提醒、主动推送、用量页脚与一键自重启动 | ✅ 活跃 |
 | [dsh-header-status](resources/dsh-header-status.md) | ⭐1 | Move the info bar at the bottom of the chat to next to the title | ✅ 活跃 |
 | [dsh-im-global](resources/dsh-im-global.md) | ⭐1 | Global IM channels for DeepSeek Harness — Telegram, Discord, Slack, Mattermost, Zulip and Matrix in one plugin, with per-conversation sessions that survive restarts. | ✅ 活跃 |
 | [dsh-lark](resources/dsh-lark-2.md) | ⭐1 | Minimal Lark/Feishu gateway plugin for DeepSeek Harness (dsh) — chat with your agent from Feishu, one topic = one session. 极简 DeepSeek Harness 飞书网关插件 | ✅ 活跃 |
 | [dsh-lark-bot](resources/dsh-lark-bot-1.md) | ⭐1 | Bridge DeepSeek Harness into Feishu / Lark—drive your local coding agent from mobile, group chats, and topics with conversations, tasks, cards, and project workspaces in one collaborative flow. | ✅ 活跃 |
 | [dsh-lark-cli-skills](resources/dsh-lark-cli-skills.md) | ⭐1 | Agent skills for the Lark/Feishu CLI (lark-cli), packaged as a DeepSeek Harness plugin bundle. Excludes lark-im to complement an IM bridge plugin. | ✅ 活跃 |
 | [dsh-living-memory](resources/dsh-living-memory-1.md) | ⭐1 | AstrBot LivingMemory 的 DSH 移植版：原子化记忆 + 类型化 TTL + 四种衰减曲线 + 四路混合检索 + 6 页管理面板。 | ✅ 活跃 |
+| [dsh-markdown-outline](resources/dsh-markdown-outline.md) | ⭐1 | A Feishu-style Markdown outline for DeepSeek Harness: every Markdown heading an AI reply contains becomes a collapsible table of contents in an independent split column on the left of the conversation page, with built-in heading and reply-body search across th | ✅ 活跃 |
 | [dsh-mc-client](resources/dsh-mc-client.md) | ⭐1 | Minecraft Java Edition plugin for DeepSeek Harness: visible PCL2 client control + windowless dedicated-server/protocol-bot play, F3 info and block probes. | ✅ 活跃 |
 | [dsh-mc-companion](resources/dsh-mc-companion.md) | ⭐1 | Friendly AI Minecraft companion for DeepSeek Harness: follows the player, chats like a friend, remembers adventures. Built on the shared mcBot service. | ✅ 活跃 |
 | [dsh-md-preview](resources/dsh-md-preview-2.md) | ⭐1 | Render Markdown to standalone, self-contained HTML in the DeepSeek Harness — an md_html_render tool that works headless, plus a preview/export drawer in the web GUI. One renderer behind both. Zero dependencies. | ✅ 活跃 |
@@ -1595,12 +1682,15 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-onebot-hub](resources/dsh-onebot-hub.md) | ⭐1 | OneBot v11 hub for DeepSeek Harness: relays QQ events verbatim to downstream bots while giving the agent a full timeline, action ledger and 28 onebot_* tools. | ✅ 活跃 |
 | [dsh-onebot-paopao](resources/dsh-onebot-paopao.md) | ⭐1 | PaoPao: a companion layer for DSH - proactive QQ messages by weighted mood, B? video picking, voice/image/video understanding. Based on dsh-onebot. | ✅ 活跃 |
 | [dsh-onebot-qq](resources/dsh-onebot-qq.md) | ⭐1 | DeepSeek Harness 的原生 QQ 机器人插件：微内核 + 9 个子插件，Linux/Windows 通用。收消息、发图、生图、发表情，装完就能聊。 | ✅ 活跃 |
+| [dsh-opencode-go-quota-settings](resources/dsh-opencode-go-quota-settings.md) | ⭐1 | DSH plugin: OpenCode GO quota, model manager and connection settings in one settings page — validated multi-key manager with manual switching and optional aliases, the selected key drives both the opencode-go model route and the quota, same-origin proxies and a /opencode-go-quota command | ✅ 活跃 |
 | [dsh-paean-telegram](resources/dsh-paean-telegram.md) | ⭐1 | Native Telegram bridge for Paean Harness (DeepSeek Harness distribution): chat with your agent and drive sessions, models, workspaces and goals from your phone. Also works with other DSH profiles. | ✅ 活跃 |
 | [dsh-page-zoom](resources/dsh-page-zoom.md) | ⭐1 | Page zoom for DeepSeek Harness: Ctrl + mouse wheel scales the whole UI in 5 percent steps (30-200), with a magnifier percentage readout in the bottom-right corner. | ✅ 活跃 |
 | [dsh-permission-matrix](resources/dsh-permission-matrix.md) | ⭐1 | Permission matrix for DeepSeek Harness: 3 sandbox modes x 4 approval strategies = 9 presets, with global and LLM-robot defaults, three-tier risk policies, audit log and git checkpoint. | ✅ 活跃 |
 | [dsh-persona-continuity-bot](resources/dsh-persona-continuity-bot.md) | ⭐1 | DSH 人格续忆 Bot：给 DeepSeek Harness 的每个人格一份独立跨会话 Markdown 记忆，支持私聊时间轴、微信直觉群聊与全体工作区授权。 | ✅ 活跃 |
 | [dsh-persona-memory](resources/dsh-persona-memory-2.md) | ⭐1 | Daily cross-workspace session digest that grows a user profile and a companion personality, gated by evidence, and injects both into every prompt. | ✅ 活跃 |
 | [dsh-phone-inbox](resources/dsh-phone-inbox.md) | ⭐1 | DeepSeek Harness 插件 — 手机（微信桥）入站附件的受控清单与按需取用：让 agent 知道本会话收到了哪些附件，并把选中的一份搬进工作区。仅提示差异，不作出定性结论。  Provider-agnostic; dsh-wechat is optional. | ✅ 活跃 |
+| [dsh-plugin-agent-collaboration](resources/dsh-plugin-agent-collaboration.md) | ⭐1 | Bots 团队 for DeepSeek Harness (DSH): persistent Bots, group rooms, leader triage, shared experience and durable runs — an installable DSH plugin. | ✅ 活跃 |
+| [dsh-plugin-autonomy](resources/dsh-plugin-autonomy.md) | ⭐1 | DSH 大肥鱼自主意识插件：外部节律+概率掷骰唤醒，她自行决定行动或沉默，带意图台账、判断记录与面板，可选对接Aurabot部分模块 | ✅ 活跃 |
 | [dsh-plugin-better-glob](resources/dsh-plugin-better-glob.md) | ⭐1 | 以 per-agent 阴影顶替内置 glob：自动排除无底洞目录（node_modules 等），传 include 白名单才能搜入 | Shadows the built-in glob per agent: auto-excludes bottomless directories (node_modules etc.), pass an include whitelist to search inside them | ✅ 活跃 |
 | [dsh-plugin-clawbot](resources/dsh-plugin-clawbot.md) | ⭐1 | DSH（DeepSeek Harness）的微信 ClawBot 通道插件 | ✅ 活跃 |
 | [dsh-plugin-compat-guardian](resources/dsh-plugin-compat-guardian.md) | ⭐1 | Repository-installed CI repair bot that keeps DeepSeek Harness plugins compatible with new DSH releases | ✅ 活跃 |
@@ -1610,6 +1700,8 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-plugin-feishu-chat](resources/dsh-plugin-feishu-chat.md) | ⭐1 | DSH Web 飞书对话查看器客户端插件：会话头部 💬 按钮展示与飞书 bot 的私聊记录（数据来自 OpenClaw 独立网关 agent 会话文件，同源路由） | ✅ 活跃 |
 | [dsh-plugin-feishu-im](resources/dsh-plugin-feishu-im.md) | ⭐1 | DeepSeek Harness 的飞书 IM 插件：扫码创建专属飞书应用，任务完成/审批/提问推送到飞书，并可在飞书里指挥 DSH。 | ✅ 活跃 |
 | [dsh-plugin-lark](resources/dsh-plugin-lark.md) | ⭐1 | Feishu/Lark bridge for DeepSeek Harness with streaming Card 2.0, tool approvals, and session routing | ✅ 活跃 |
+| [dsh-plugin-lark-profiles](resources/dsh-plugin-lark-profiles.md) | ⭐1 | DeepSeek Harness plugin: a Settings page that lists every lark-cli profile (Lark and Feishu) and lets you choose the default. | ✅ 活跃 |
+| [dsh-plugin-mp-publisher](resources/dsh-plugin-mp-publisher.md) | ⭐1 | DSH plugin: WeChat Official Account automation - write, typeset and publish to draft box | ✅ 活跃 |
 | [dsh-plugin-qqbot](resources/dsh-plugin-qqbot.md) | ⭐1 | QQ Bot transport adapter for DeepSeek Harness: drive agents from QQ chat, stream replies back. | ✅ 活跃 |
 | [dsh-plugin-session-clock](resources/dsh-plugin-session-clock.md) | ⭐1 | A DeepSeek Harness plugin: rewrite the sidebar's relative session times as WeChat-style absolute times | ✅ 活跃 |
 | [dsh-plugin-telegram](resources/dsh-plugin-telegram-1.md) | ⭐1 | Control DeepSeek Harness (DSH) from your phone via Telegram: sessions, live progress, approvals and questions. | ✅ 活跃 |
@@ -1629,6 +1721,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-qq-bot](resources/dsh-qq-bot-5.md) | ⭐1 | QQ 群聊/私聊机器人插件（DeepSeek Harness，macOS/Windows 开箱即用）：OneBot v11/NapCat、人设、表情包、工具白名单与联网搜索、对话巡检、关键词规则、定时消息、记忆管理。基于 ezoiLZH/QQ-bot，经原作者许可发布。 | ✅ 活跃 |
 | [dsh-qq-bridge](resources/dsh-qq-bridge-3.md) | ⭐1 | 把已存在的固定 DSH大肥鱼 会话接到 QQ（OneBot/NapCat）并保留原上下文：白名单 + @/昵称必唤醒 + 概率唤醒，其余只记录，让大肥鱼成为你的群友；也可以把 agent 扔进群里当群友玩（不建议公共群）。 / Bridge one existing DSH session to QQ via OneBot/NapCat, keeping its context — fail-closed whitelist, @/nickname wake, configurable-probability wake. | ✅ 活跃 |
 | [dsh-qq-bridge](resources/dsh-qq-bridge-5.md) | ⭐1 | 把 QQ（通过 OneBot v11，如 NapCat / Lagrange / go-cqhttp）接到 DeepSeek Harness： | ✅ 活跃 |
+| [dsh-qq-bridge](resources/dsh-qq-bridge-8.md) | ⭐1 | DSH 的 QQ 桥接插件：把固定会话接到 QQ（OneBot/NapCat），并让它可以读网页、搜索、看 B 站/抖音（抽帧画面直达模型）、逛 QQ 空间、听写与音频分析。 | ✅ 活跃 |
 | [dsh-qq-notify](resources/dsh-qq-notify.md) | ⭐1 | DSH（DeepSeek Harness）QQ 通知插件：对话回合结束时经腾讯官方 QQ Bot API 推送私聊提醒，内置扫码绑定、5 个预设与占位变量，零外部依赖。| DSH QQ notification plugin: turn-end QQ alerts via official QQ Bot API, QR binding, presets & placeholders, zero deps. | ✅ 活跃 |
 | [dsh-qq-relay](resources/dsh-qq-relay.md) | ⭐1 | DeepSeek Harness ↔ QQ 机器人桥插件（OneBot 11 / NapCat） | ✅ 活跃 |
 | [dsh-QQbot](resources/dsh-qqbot-3.md) | ⭐1 | dsh-QQbot | ✅ 活跃 |
@@ -1679,8 +1772,10 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-vocab-review](resources/dsh-vocab-review.md) | ⭐1 | 上传划线单词表图片 → 提取划线词；上传无划线文章图片 → 按考试（高考/CET-4/6/考研）挑高频考点词。三档判定 + 插件复核、难度因子、薄弱词本可导出 CSV/JSON/Anki、近 7 天趋势与诊断、每日限额、到期提醒，以及零依赖的内置 QQ 机器人（自己连 QQ 开放平台，QQ 发图可直接导入）。DSH plugin: vocabulary review with image import, exam-word picking, and a self-hosted QQ bot. | ✅ 活跃 |
 | [dsh-voice-conversation-qq-web](resources/dsh-voice-conversation-qq-web.md) | ⭐1 | Fish Audio TTS and optional ASR for DeepSeek Harness Web and OneBot voice conversations. Bilingual setup guide. | ✅ 活跃 |
 | [dsh-voicepack-plugin](resources/dsh-voicepack-plugin.md) | ⭐1 | Voice pack for the DSH WeChat persona: 15 Edge neural voices (female/male/dialects) plus RVC timbres, sent as native WeChat voice bubbles. | ✅ 活跃 |
+| [dsh-wechat-access](resources/dsh-wechat-access.md) | ⭐1 | 把 DeepSeek Harness 接到微信。 | ✅ 活跃 |
 | [dsh-Wechat-Agent](resources/dsh-wechat-agent.md) | ⭐1 | DeepSeek Harness 微信 Agent：统一助手、人物卡与记忆、DSH 工作任务、定时提醒、图片表情与朋友圈自动化。Windows x64。 | ✅ 活跃 |
 | [dsh-wechat-bg](resources/dsh-wechat-bg.md) | ⭐1 | 用手机给 DSH 换一张全屏背景：设置 → 背景图 → 手机微信扫一扫 → 从相册选一张照片 → 电脑上的 DSH 立即换上。 | ✅ 活跃 |
+| [dsh-wechat-bot](resources/dsh-wechat-bot-1.md) | ⭐1 | 微信bot | ✅ 活跃 |
 | [dsh-wechat-bridge](resources/dsh-wechat-bridge-4.md) | ⭐1 | 把微信接入 DeepSeek Harness：扫码登录后， | ✅ 活跃 |
 | [dsh-wechat-channel](resources/dsh-wechat-channel.md) | ⭐1 | 微信公众号通道插件：在微信里发消息操控 DeepSeek Harness，结果经客服消息接口推回微信。回调签名校验 + openid 白名单，零运行时依赖。 | ✅ 活跃 |
 | [dsh-wechat-deploy-plugin](resources/dsh-wechat-deploy-plugin.md) | ⭐1 | DSH WeChat hook deploy/diagnose tools: status, prepare, launch, restart, build and service management for the pinned WeChat 4.1.10.27 hook. | ✅ 活跃 |
@@ -1731,7 +1826,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-ssh-hub](resources/dsh-ssh-hub.md) | – | Multi-server SSH terminal panel for DeepSeek Harness Web GUI — multiple SSH terminals in a bottom panel | ✅ 活跃 |
 | [dsh-wechat-bridge](resources/dsh-wechat-bridge-2.md) | – | 个人微信桥接插件：扫码绑定后直接在微信里与本机 DeepSeek Harness Agent 对话（文字/图片/语音/文件、流式回复、会话持久化、三端通用）。 | ✅ 活跃 |
 
-**浏览器控制（355）**
+**浏览器控制（369）**
 
 | 项目 | 星数 | 说明 | 状态 |
 |---|---|---|---|
@@ -1742,6 +1837,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [keel](resources/keel.md) | ⭐403 | Just open your browser — get all your work done. | ✅ 活跃 |
 | [dsh-popout-sidebar](resources/dsh-popout-sidebar.md) | ⭐209 | A sidebar can pop out a separate browser tab (drag it to another monitor) | ✅ 活跃 |
 | [codex-mobile-bridge](resources/codex-mobile-bridge.md) | ⭐199 | 从手机、平板或电脑浏览器继续 Codex Claude DSH Zcode App、CLI、WSL CLI 会话，兼容官方登录、API 与自定义模型服务。Self-hosted browser access to your existing Codex Claude DSH Zcode App、CLI、WSL CLI chats, with local/SSH sessions, approvals and notifications. | ✅ 活跃 |
+| [LGUI](resources/lgui.md) | ⭐183 | Game UI framework for AI agents (Claude Code, Codex, Cursor, OpenCode, DeepSeek Harness / DSH) by Lumio Games. Build & test UI in the browser with no engine, export to Unity. 适配主流 AI Agent 的跨引擎游戏 UI 框架。 | ✅ 活跃 |
 | [dsh-tabbit](resources/dsh-tabbit.md) | ⭐96 | Tabbit Browser plugins for Deepseek Harness | ✅ 活跃 |
 | [dsh-douyin-scroll](resources/dsh-douyin-scroll-1.md) | ⭐85 | ⚠️ 可见浏览器只在扫码登录时用一次；其余全是无头 Chrome 或纯 HTTP。 | ✅ 活跃 |
 | [dsh-ego-browser](resources/dsh-ego-browser.md) | ⭐85 | DSH（DeepSeek Harness）插件：把 ego-lite 浏览器（给 AI Agent 用的 Chromium）接入 HARNESS——13 个结构化 ego_* 工具（文本语义快照、语义定位点击、表单填充、截图、CDP 控制、任务空间隔离），内置 ego 运行时，Linux + Chrome 开箱即用，无需克隆官方仓库或手动构建。 | ✅ 活跃 |
@@ -1775,6 +1871,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-browser](resources/dsh-browser-xylt.md) | ⭐8 | Browser capability for DeepSeek Harness: headed Edge/Playwright provider, SSRF-safe navigation, a11y-ref clicking, permission gate with auto-remember, gated evaluate | ✅ 活跃 |
 | [dsh-browser-agent](resources/dsh-browser-agent.md) | ⭐8 | Chrome side-panel browser agent powered by DeepSeek Harness | ✅ 活跃 |
 | [dsh-browser-scope](resources/dsh-browser-scope.md) | ⭐8 | Agent-native browser DevTools workbench for DeepSeek Harness. / 让你的DSH获得非常强大的 Chromium DevTools 能力 | ✅ 活跃 |
+| [dsh-ssh](resources/dsh-ssh-6.md) | ⭐8 | Remote workspaces for DeepSeek Harness (dsh): SSH, WSL and Docker in one list, with a one-click browser view of the remote DSH. | ✅ 活跃 |
 | [dsh-zcode-plugins](resources/dsh-zcode-plugins.md) | ⭐8 | Unofficial DeepSeek Harness bundles for the ZCode built-in plugins DSH does not ship: PDF, browser-use with a built-in-sidebar mirror, image-search, and a keyless reverse image search. | ✅ 活跃 |
 | [querit-plugins](resources/querit-plugins.md) | ⭐8 | Official Querit integrations for AI agents: real-time, cited web search and page fetch for Pi, DSH, OpenCode, Claude Code, n8n, Zapier, and Browserbase. | ✅ 活跃 |
 | [dsh-doyourweb](resources/dsh-doyourweb.md) | ⭐7 | Reference and control existing Chrome and Edge tabs from DeepSeek Harness (DSH plugin + companion extension) | ✅ 活跃 |
@@ -1824,10 +1921,12 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-native-browser](resources/dsh-native-browser.md) | ⭐3 | A production-grade, DSH-native browser runtime for DeepSeek Harness with visible human-agent collaboration. | ✅ 活跃 |
 | [dsh-playwright-cli](resources/dsh-playwright-cli.md) | ⭐3 | DeepSeek Harness (DSH) host plugin wrapping the Playwright CLI: install browsers, run tests, open the HTML report from the agent loop. | ✅ 活跃 |
 | [dsh-plugin-ui-debug](resources/dsh-plugin-ui-debug.md) | ⭐3 | DSH 插件 UI 调试神器：让 AI 在真实 Chrome 中帮你看界面、点按钮、拖组件，一键安装零配置 | ✅ 活跃 |
+| [dsh-price-compare](resources/dsh-price-compare.md) | ⭐3 | A DeepSeek Harness plugin that queries JD (京东) and Taobao (淘宝) prices through a logged-in Chrome session via cdp-bridge. | ✅ 活跃 |
 | [dsh-remote-picker](resources/dsh-remote-picker.md) | ⭐3 | Remote-access directory-picker fix for DeepSeek Harness: force the in-browser browse interaction when serving remote browsers (tailscale serve / cloudflared / --trusted-host) | ✅ 活跃 |
 | [dsh-running-liang](resources/dsh-running-liang.md) | ⭐3 | A Chrome-dino style mini-game for DeepSeek Harness Web: play while waiting for the agent, score from 梁子 to 梁圣 | ✅ 活跃 |
 | [dsh-skill-center](resources/dsh-skill-center.md) | ⭐3 | DeepSeek Harness 的技能浏览器。装之前先体检（名字不合法的会被 DSH 静默跳过），装下来的是某一次 commit 而不是分支。 A skill browser for DeepSeek Harness: it checks a skill before installing it, and installs a commit rather than a branch. | ✅ 活跃 |
 | [dsh-skip-browser-auth](resources/dsh-skip-browser-auth.md) | ⭐3 | DSH 插件：（Web Profile 专用）自动跳过 BrowserAuth，访问 Web 地址即可直接使用，无需每次复制启动 URL 中的随机 Token 到浏览器。 | ✅ 活跃 |
+| [dsh-tab-bar](resources/dsh-tab-bar.md) | ⭐3 | DSH插件：像浏览器一样，每个对话一个标签页，点一下就能切换。 Just like in a browser, each conversation has its own tab. Click a tab to switch to that conversation. | ✅ 活跃 |
 | [dsh-voice-funasr](resources/dsh-voice-funasr.md) | ⭐3 | Local offline voice input for DSH using FunASR ONNX, with Web Speech fallback, optional LLM polishing, and a browser settings panel. | ✅ 活跃 |
 | [dsh-watch](resources/dsh-watch.md) | ⭐3 | Put a watch on a stream: background listeners that wake the DeepSeek Harness agent with new matching lines — and a daemon host so a watcher runs unattended for weeks, with no task and no browser. Not affiliated with DeepSeek. | ✅ 活跃 |
 | [dsh-web-fetch-playwright](resources/dsh-web-fetch-playwright.md) | ⭐3 | Playwright/CDP web-fetch provider for DeepSeek Harness: renders pages in a real browser, denoises them (Readability + DOMPurify), and returns markdown. | ✅ 活跃 |
@@ -1870,6 +1969,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-pathlink](resources/dsh-pathlink.md) | ⭐2 | Ctrl+click file paths and links in DeepSeek Harness chat: paths open their folder in the OS file manager, links open in a new browser tab. | ✅ 活跃 |
 | [DSH-Patrol](resources/dsh-patrol.md) | ⭐2 | Browser patrol & website inspection plugin for DeepSeek Harness (DSH). Teach once, replay deterministic runbooks with managed Chromium, screenshots, credentials, checkpoints and selector recovery. | ✅ 活跃 |
 | [dsh-pilot](resources/dsh-pilot-1.md) | ⭐2 | ✋ Hands for your DeepSeek Harness agent — autonomous browser operation by accessibility refs, with a permission model that follows your dsh session. | ✅ 活跃 |
+| [dsh-plugin-boss-radar](resources/dsh-plugin-boss-radar.md) | ⭐2 | DSH 插件：求职雷达——用本机 Chrome 采 BOSS 直聘岗位，按业务方向归类，标出首次发现时间与招聘者活跃度；登录在面板里扫码完成，数据只存本机。 | ✅ 活跃 |
 | [dsh-plugin-browser-use](resources/dsh-plugin-browser-use.md) | ⭐2 | Reuse your own logged-in Chrome in dsh (DeepSeek Harness): scrape login-walled sites, fill forms, and click through pages with native wc3_* tools — no re-login, no anti-bot friction. | ✅ 活跃 |
 | [dsh-plugin-manager](resources/dsh-plugin-manager-8.md) | ⭐2 | DSH web plugin: enable/disable installed plugins from the browser + audit every plugin download (source & time) | ✅ 活跃 |
 | [dsh-plugin-manager](resources/dsh-plugin-manager-20.md) | ⭐2 | 一个可实际使用的 DeepSeek Harness WebUI 插件管理器：在浏览器里搜索 npm 仓库、安装、启用/停用、卸载 profile 插件，不再依赖命令行 dsh plugin。WebUI plugin manager for DeepSeek Harness (dsh): search npm, install, enable/disable, and uninstall plugins from the browser. | ✅ 活跃 |
@@ -1897,8 +1997,10 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [browser-pilot](resources/browser-pilot.md) | ⭐1 | Agent-friendly controlled browser automation. Zero retention by default: never writes URLs or credentials to disk. | ✅ 活跃 |
 | [BrowserRig](resources/browserrig.md) | ⭐1 | Open-source local driver for trusted agents to control your existing signed-in Chromium browser without browser-wide remote-debugging approval. | ✅ 活跃 |
 | [chromex-browser](resources/chromex-browser.md) | ⭐1 | A complete, hardware-accelerated Web Browser inside VS Code with Widevine DRM video playback, native audio, and zero iframe restrictions. | ✅ 活跃 |
+| [deepseek-harness](resources/deepseek-harness-5.md) | ⭐1 | DeepSeek Harness source with the dsh-web-workbench plugin suite (right workbench, terminal, timeline, review, files and browser preview). | ✅ 活跃 |
 | [deepseek-harness-plugin](resources/deepseek-harness-plugin.md) | ⭐1 | DeepSeek Harness (dsh) plugins + scaffold: file tree with live git status, browser-reader, MiniMax search, cron scheduler, flash-worker preset, DingTalk bridge. MIT. | ✅ 活跃 |
 | [ds-superbot](resources/ds-superbot.md) | ⭐1 | Multi-role engineering team for DeepSeek Harness: dispatch-time role charters, plan gate, QA, browser acceptance, review, and a right-sidebar team panel. | ✅ 活跃 |
+| [dsh-360-browser](resources/dsh-360-browser.md) | ⭐1 | DSH plugin: browser tools for 360 Chrome X and 360 Secure Browser over CDP | ✅ 活跃 |
 | [dsh-4-role-workflow](resources/dsh-4-role-workflow.md) | ⭐1 | 4-agent workflow (PM + Browser + Programmer + DataEng) for complex DSH tasks. Real run in docs/run-example.md. | ✅ 活跃 |
 | [dsh-access](resources/dsh-access.md) | ⭐1 | Access: encrypted credentials, connectors, and CDP sidebar browser automation for DeepSeek Harness | ✅ 活跃 |
 | [dsh-agent-bridge](resources/dsh-agent-bridge-3.md) | ⭐1 | Use Claude Code and Codex sessions inside DeepSeek Harness (DSH): list, open, continue, pin, rename and archive them in the DSH Workspace browser. | ✅ 活跃 |
@@ -1958,6 +2060,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-chrome-devtools](resources/dsh-chrome-devtools-1.md) | ⭐1 | Give your DeepSeek Harness Agent a real Chrome browser to drive and inspect. | ✅ 活跃 |
 | [dsh-chrome-extension](resources/dsh-chrome-extension.md) | ⭐1 | 复用登录态 · 后台执行不打扰 · 圈选元素 + 批注 · 侧栏即完整客户端 | ✅ 活跃 |
 | [dsh-chrome-suite](resources/dsh-chrome-suite.md) | ⭐1 | DSH window chrome suite: restart button, session archive button, wallet · DSH 窗口边框家族：重启按钮 / 会话归档按钮 / 钱包 | ✅ 活跃 |
+| [dsh-clash-online](resources/dsh-clash-online.md) | ⭐1 | Clash / Mihomo proxy console for DeepSeek Harness - routes both the harness (Node/undici) and its built-in browser (Chromium) through your proxy. | ✅ 活跃 |
 | [dsh-client-ui-question-history](resources/dsh-client-ui-question-history.md) | ⭐1 | Floating right-edge question-history panel for the DeepSeek Harness web GUI: it lists the current session's user questions in conversation order and jumps the transcript to the clicked question. The browser half registers the panel into the frame's shell.overl | ✅ 活跃 |
 | [dsh-cloudflare-browser-run](resources/dsh-cloudflare-browser-run.md) | ⭐1 | dsh browser-run: CF Browser Run web tools (markdown/screenshot/pdf) for DeepSeek Harness | ✅ 活跃 |
 | [dsh-cnki-agent](resources/dsh-cnki-agent.md) | ⭐1 | CNKIAgent：DeepSeek Harness 知网论文研究助手插件。通过 dsh-browser-cdp 驱动本机 Edge 真实检索知网，按核心期刊编辑视角精读，分步写作（大纲→引言→正文→校订），并带右侧栏文献库面板。 | ✅ 活跃 |
@@ -2004,6 +2107,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-multi-root-explorer](resources/dsh-multi-root-explorer.md) | ⭐1 | Workspace Explorer for DeepSeek Harness: multi-root conversation tree plus a read-only resource browser in the sidebar. | ✅ 活跃 |
 | [dsh-muse-media](resources/dsh-muse-media.md) | ⭐1 | Muse (muse.ai) image and video generation for DeepSeek Harness: drives your own Chrome over CDP, one profile per account, weekly allowance in the composer. | ✅ 活跃 |
 | [dsh-museav-assets](resources/dsh-museav-assets-1.md) | ⭐1 | DeepSeek Harness 素材浏览插件：按工作区查看 MUSE AV 素材与出图记录，复制素材直链。DSH asset browser for MUSE AV workspaces, image libraries and generation history. | ✅ 活跃 |
+| [dsh-nav-history](resources/dsh-nav-history.md) | ⭐1 | DSH plugin: global back/forward navigation history across sessions and whole-page panels, with a configurable bottom strip and browser-style shortcuts. | ✅ 活跃 |
 | [dsh-notice-center](resources/dsh-notice-center.md) | ⭐1 | Turn the tab icon into a green/amber status light and send browser notifications when a session finishes or awaits your input, with 47 selectable notification sounds. | ✅ 活跃 |
 | [dsh-notify](resources/dsh-notify-24.md) | ⭐1 | One notification plugin for DSH: classify once on the Host, fan out to the browser and to your phone. | ✅ 活跃 |
 | [dsh-pane-suite](resources/dsh-pane-suite.md) | ⭐1 | DSH right column suite: document viewer and embedded browser · DSH 右栏家族：文档查看器与内嵌浏览器 | ✅ 活跃 |
@@ -2016,6 +2120,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-plugin-ftp-server](resources/dsh-plugin-ftp-server.md) | ⭐1 | Configurable FTP file server for DeepSeek Harness with a browser settings panel (zero-dependency FTP core). | ✅ 活跃 |
 | [dsh-plugin-local-agent-bridge](resources/dsh-plugin-local-agent-bridge.md) | ⭐1 | Drive the Claude Code and Codex installations already on your machine from the DeepSeek Harness browser UI. | ✅ 活跃 |
 | [dsh-plugin-mermaid](resources/dsh-plugin-mermaid-1.md) | ⭐1 | DeepSeek Harness (dsh) plugin: mermaid_render tool renders Mermaid source to SVG in-process (mermaid 11 + jsdom, no browser needed) | ✅ 活跃 |
+| [dsh-plugin-modern-web-guidance](resources/dsh-plugin-modern-web-guidance.md) | ⭐1 | DeepSeek Harness (dsh) plugin that gives the agent Google Chrome's Modern Web Guidance: curated, token-efficient guides on modern web platform APIs, so the agent stops writing legacy HTML/CSS/JS. | ✅ 活跃 |
 | [dsh-plugin-open-in-browser](resources/dsh-plugin-open-in-browser.md) | ⭐1 | Open any DSH sidebar file, including HTML/PDF/images whose built-in preview fails, in the system default browser — one click from a tab chip's context menu. | ✅ 活跃 |
 | [dsh-plugin-ssh](resources/dsh-plugin-ssh-1.md) | ⭐1 | SSH remote workspaces for DeepSeek Harness: agent tools plus a sidebar panel (files browser, directory picker, password prompt) | ✅ 活跃 |
 | [dsh-plugin-terminal-upgrades](resources/dsh-plugin-terminal-upgrades.md) | ⭐1 | Terminal upgrades for DeepSeek Harness: option-click a link in the terminal to open it in your browser. | ✅ 活跃 |
@@ -2036,6 +2141,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-remote-ssh](resources/dsh-remote-ssh-3.md) | ⭐1 | Run your DSH workspace on a remote host over SSH - connection sidebar, remote directory browser, per-session routing, agent ssh_exec/route-status; files and commands execute on your target while sessions, GUI and $DSH_HOME stay local. | ✅ 活跃 |
 | [dsh-scrapling](resources/dsh-scrapling.md) | ⭐1 | A web-scraping extension for dsh: Scrapling as agent tools — JavaScript rendering, CSS/XPath extraction with self-healing selectors, sessions with login state, a background crawler and page Q&A. You supply the interpreter and the browser engine; everything run | ✅ 活跃 |
 | [dsh-search](resources/dsh-search.md) | ⭐1 | Local-browser web search & page fetch plugin for DeepSeek Harness (dsh): browser_search / browser_fetch over Chrome DevTools Protocol, no API key. | ✅ 活跃 |
+| [dsh-session-bridge](resources/dsh-session-bridge-3.md) | ⭐1 | 把你自己已登录的浏览器变成 DSH 的 browser_* 工具：不新开实例、不抢焦点、多浏览器并存。Turn the browser you are already signed into into DSH's browser_* tools — background clicks, typing and screenshots with zero focus stealing. | ✅ 活跃 |
 | [dsh-session-cost](resources/dsh-session-cost-5.md) | ⭐1 | Per-session spend tracking for DeepSeek Harness: a versioned official DeepSeek CNY rate card, a live per-session cost projection, a durable reconciled ledger, and browser surfaces (dock cost strip, per-session cost tab, and a usage dashboard grouped by project | ✅ 活跃 |
 | [dsh-session-tabs](resources/dsh-session-tabs.md) | ⭐1 | Browser-style session tab bar for DeepSeek Harness (DSH): one tab per opened session at the very top of the web app — click to switch, close, and start new sessions. 浏览器式会话标签页导航栏. | ✅ 活跃 |
 | [dsh-session-url](resources/dsh-session-url.md) | ⭐1 | DSH Web GUI plugin: one conversation, one link — mirrors the main-view session into the URL fragment (and opens the linked conversation on load). Browser half only, no dependencies, no telemetry. | ✅ 活跃 |
@@ -2044,6 +2150,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-sidebar-footer-stack](resources/dsh-sidebar-footer-stack.md) | ⭐1 | DeepSeek Harness plugin: stacks the sidebar footer slot entries vertically, unifies their card chrome, and lets you drag them to reorder. | ✅ 活跃 |
 | [dsh-sidebar-mobile-browser](resources/dsh-sidebar-mobile-browser.md) | ⭐1 | 给 DeepSeek Harness（DSH） 右侧边栏加一个「移动端预览」标签页：按手机 / 平板尺寸打开网页， | ✅ 活跃 |
 | [dsh-sidebar-overlay](resources/dsh-sidebar-overlay.md) | ⭐1 | Floating sidebar overlay for DeepSeek Harness: independently rendered workspace/session browser in the official shell.overlay seat, without touching the official sidebar or grid. | ✅ 活跃 |
+| [dsh-sidebar-plantuml](resources/dsh-sidebar-plantuml.md) | ⭐1 | Render PlantUML diagrams in the DSH sidebar Markdown preview — pure browser TeaVM, no Java or PlantUML server. | ✅ 活跃 |
 | [dsh-sidebrowser](resources/dsh-sidebrowser.md) | ⭐1 | DSH 官方侧边栏浏览器：结构化观察、原生输入、提取与操作后复核。 | ✅ 活跃 |
 | [dsh-sidepanel-web](resources/dsh-sidepanel-web.md) | ⭐1 | Right-sidebar browser for DeepSeek Harness Web: CDP rendering for public sites, same-origin proxy for local/dev, device emulation, and element-pick annotations into the chat. | ✅ 活跃 |
 | [dsh-skill-browser](resources/dsh-skill-browser.md) | ⭐1 | DSH web 插件：在「设置」里新增一个 **Skills** 页面，列出本机已安装的所有 skills，并一键打开每个 skill 所在的文件夹。 | ✅ 活跃 |
@@ -2065,8 +2172,10 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-web-annotator](resources/dsh-web-annotator-1.md) | ⭐1 | Annotate pages and ask questions inside the existing DeepSeek Harness Browser. | ✅ 活跃 |
 | [dsh-web-automation](resources/dsh-web-automation.md) | ⭐1 | Local-first web stack plugin for DeepSeek Harness: multi-engine keyless web search (DuckDuckGo/Bing, optional Exa/DeepSeek/Jina/SearXNG), SQLite-cached fetch, platform search (GitHub, Reddit, YouTube, …), history & stats, and optional Playwright browser automation. No paid search API, no cloud. | ✅ 活跃 |
 | [dsh-web-bridge](resources/dsh-web-bridge-3.md) | ⭐1 | Free web search for DeepSeek Harness (ctx.web provider). Drives Bing, DuckDuckGo or Marginalia via HTTP or a real browser. No API key, no quota, no Docker. | ✅ 活跃 |
+| [dsh-web-read](resources/dsh-web-read.md) | ⭐1 | Read public web pages with a sandboxed headless browser, optional JavaScript rendering and script inspection for DeepSeek Harness. | ✅ 活跃 |
 | [dsh-web-search-ddg](resources/dsh-web-search-ddg.md) | ⭐1 | Zero-token DuckDuckGo search provider for the DeepSeek Harness (DSH) web seam — local headless browser, no API key, no model billing | ✅ 活跃 |
 | [dsh-web-workbench](resources/dsh-web-workbench.md) | ⭐1 | DeepSeek Harness native plugin for real browser interaction, PDF reading, offline Chinese/English OCR and video frames. | ✅ 活跃 |
+| [dsh-whale-link](resources/dsh-whale-link.md) | ⭐1 | DSH plugin that joins your machine to WhaleLink: reach your agent from any phone or browser with voice input and spoken replies, over an encrypted outbound tunnel with no public IP. WhaleLink 插件：用语音从手机或任意浏览器遥控 DSH 智能体，回复直接朗读；出站加密隧道，无需公网 IP。 | ✅ 活跃 |
 | [dsh-whiteboard-video](resources/dsh-whiteboard-video.md) | ⭐1 | dsh-whiteboard-video · 手绘讲解视频 DeepSeek Harness（dsh）插件：图文讲解视频技能——把讲解稿变成「手绘会动的画面」讲解视频。图形由代码逐笔绘出、文字逐字写出、讲到哪画到哪（音画对齐）。五套风格，本地 Chrome 渲染，零生图 API 成本，任何改动秒级重渲。Whiteboard teacher video dsh plugin: hand-drawn explainer video skill | ✅ 活跃 |
 | [dsh-wordcraft](resources/dsh-wordcraft.md) | ⭐1 | WordCraft editor panel for DeepSeek Harness: live DOCX editing in the right Sidebar Browser, synchronized with agent tool calls. | ✅ 活跃 |
 | [dsh-workspace-studio](resources/dsh-workspace-studio-1.md) | ⭐1 | DeepSeek Harness plugin: workspace file browser + code viewer + session change diff + per-hunk partial revert (Trae-style). Windows verified only; Linux/macOS untested — use with caution. | ✅ 活跃 |
@@ -2091,9 +2200,9 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-plugin-web-notify](resources/dsh-plugin-web-notify.md) | – | Browser notifications for the DeepSeek Harness Web GUI. | ✅ 活跃 |
 | [dsh-ui-zoom](resources/dsh-ui-zoom.md) | – | Масштабирование всего UI DeepSeek Harness как в браузере: Ctrl +/−/0, Ctrl+колесо, виджет с процентом. Browser-style UI zoom. | ✅ 活跃 |
 
-**开发者工具（311）**
+**开发者工具（326）**
 
-*其他（281）*
+*其他（296）*
 
 | 项目 | 星数 | 说明 | 状态 |
 |---|---|---|---|
@@ -2107,6 +2216,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-better-bridge](resources/dsh-better-bridge.md) | ⭐53 | DeepSeek Harness × Better DeepSeek bridge — run DeepSeek Harness on the free DeepSeek web chat (chatbrain relay) | ✅ 活跃 |
 | [mjolnir](resources/mjolnir.md) | ⭐47 | Manage Codex, Claude Code, Muse Code, Kimi Code, Grok Build, and DeepSeek Harness with durable sessions, isolated environments, quotas, and remote control. A Rust terminal and web control plane for Agent Client Protocol (ACP) coding agents. | ✅ 活跃 |
 | [dsh-acp-interactive](resources/dsh-acp-interactive.md) | ⭐39 | Editor-facing ACP server for Zed and other ACP clients, composed from published DeepSeek Harness plugins. Community-maintained; not affiliated with DeepSeek. | ✅ 活跃 |
+| [dsh-google-one](resources/dsh-google-one.md) | ⭐30 | Google Antigravity ACP, Gemini API (AI Studio), Vertex AI, and optional Colab tools for DeepSeek Harness. | ✅ 活跃 |
 | [qq-bridge-plus](resources/qq-bridge-plus.md) | ⭐18 | 基于 Derpyu520/qq-bridge（https://github.com/Derpyu520/qq-bridge）的二次创作（改进版），特别鸣谢原作者 · QQ ↔ DeepSeek Harness 桥接：跨会话共享记忆、记忆快照与回滚、卡忙自愈看门狗、主动机会时间窗 | ✅ 活跃 |
 | [codely-dsh-bridge](resources/codely-dsh-bridge.md) | ⭐17 | Codely 是 Unity 中国（Tuanjie/团结）旗下的 AI 编程智能体（官方 agent：Tuanjie Cowork）。本项目将 Codely 账号的模型额度（LiteLLM 网关）代理到 dsh（DeepSeek Harness）中使用，并提供多账号管理：额度实时查看、一键丝滑切换、设备码登录。 | ✅ 活跃 |
 | [dsh-hdc-bridge](resources/dsh-hdc-bridge.md) | ⭐16 | DSH 原生鸿蒙开发助手：hdc 设备闭环调试 + 设备面板（官方 client 插件形态）+ 离线官方知识层（Tier-1 随包）+ DevEco CLI 构建/签名/模拟器控制 / DSH-native HarmonyOS dev assistant: hdc device loop, live device panel, offline official knowledge, DevEco CLI build/sign/emulator | ✅ 活跃 |
@@ -2127,6 +2237,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-bridges](resources/dsh-bridges.md) | ⭐7 | 将 DeepSeek Harness 桥接到已配置其它 Harness Agent 的项目。支持 CodeBuddy / Codex / OpenCode / Claude Code / ... | ✅ 活跃 |
 | [agent-blackbox](resources/agent-blackbox.md) | ⭐6 | AI 编程 agent 的飞行记录仪：本地优先，回放、归因与对比 DSH / Claude Code / Codex / ACP 会话。零运行时依赖，无遥测。 | ✅ 活跃 |
 | [boardwise](resources/boardwise.md) | ⭐6 | AI harness for EasyEDA Pro — offline schematic/PCB design review, live bridge (daemon + editor extension), review-to-local-edit with verified persistence | ✅ 活跃 |
+| [dsh-antigravity-native](resources/dsh-antigravity-native.md) | ⭐6 | Native DSH model, workspace, session and chat integration for existing Antigravity ACP logins. | ✅ 活跃 |
 | [dsh-acp-adapter](resources/dsh-acp-adapter.md) | ⭐5 | Use AI agents from the DSH session UI. | ✅ 活跃 |
 | [dsh-antigravity-acp](resources/dsh-antigravity-acp-1.md) | ⭐5 | DeepSeek Harness host bundle: official Antigravity ACP (Gemini) as a primary model, DSH-owned tools | ✅ 活跃 |
 | [dsh-cindy-host](resources/dsh-cindy-host.md) | ⭐5 | DSH ⇄ Cindy 手机客户端桥接插件（Host 侧）：会话/消息/审批/todo/goal 的手机通道，含实测定案与项目记忆 | ✅ 活跃 |
@@ -2158,6 +2269,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-plugin-vision-bridge](resources/dsh-plugin-vision-bridge.md) | ⭐4 | 【已停止维护】DeepSeek Harness 视觉桥接插件：新版 Harness 已原生支持图片识别，请使用原生能力，本仓库仅作历史参考。 | ✅ 活跃 |
 | [dsh-qqbridge](resources/dsh-qqbridge.md) | ⭐4 | 把 QQ 接入 DSH 的部署插件。带 lite 模式（¥0.001/次）。 | ✅ 活跃 |
 | [dsh-session-hub](resources/dsh-session-hub.md) | ⭐4 | Aggregate and natively control multiple remote DeepSeek Harness (DSH) servers' sessions from one official Web UI — hub gateway + official-UI bridge. 多服务器 DSH 会话聚合与原生操控 | ✅ 活跃 |
+| [dsh-soul-memory](resources/dsh-soul-memory.md) | ⭐4 | DSH 分层记忆插件：核心记忆 + 归档笔记 + 踩坑记录 + 编码规范 + 会话图谱 + billion-context 桥接 | ✅ 活跃 |
 | [dsh-tts-bridge](resources/dsh-tts-bridge.md) | ⭐4 | DSH 朗读桥：会话里的话自动交给 DeepSeek 网页端朗读，声音从你自己的电脑里出来 | ✅ 活跃 |
 | [RocketX](resources/rocketx.md) | ⭐4 | 以原版 Rocket.Chat 为内核、集成 Codex App Server、Deepseek Harness、Azure DevOps、体验对标飞书的团队协作客户端。 | ✅ 活跃 |
 | [agent-bridge](resources/agent-bridge-3.md) | ⭐3 | Connect external AI coding Agents (Claude Code, Codex, WorkBuddy, Doubao, DSH, Antigravity, Factory Droid) to Nia Teams as two-way group chat participants with signed TaskBar approvals. | ✅ 活跃 |
@@ -2244,6 +2356,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-agent-bridge](resources/dsh-agent-bridge-4.md) | ⭐1 | DSH 插件：浏览本机 Agent 项目、记忆和 Skills，导入与导出交接。 | ✅ 活跃 |
 | [dsh-agent-mailbox](resources/dsh-agent-mailbox.md) | ⭐1 | dsh (DeepSeek Harness) 跨 agent 信箱插件：mailbox_send/check/reply/list/done/broadcast + task_create/list，桥接 agent-mailbox，零依赖 Node 22 | ✅ 活跃 |
 | [dsh-agnes-omni](resources/dsh-agnes-omni.md) | ⭐1 | Agnes omni-modal plugin for DeepSeek Harness: agnes_vision (image understanding) + agnes_image (text-to-image / image-to-image) + a vision bridge that lets you send images in chat. API key via DSH credentials, never in code. | ✅ 活跃 |
+| [dsh-agy](resources/dsh-agy-1.md) | ⭐1 | Use the Google Antigravity CLI from DeepSeek Harness over ACP: model route, delegation tools, quota badge. | ✅ 活跃 |
 | [dsh-agy-acp](resources/dsh-agy-acp.md) | ⭐1 | Next-generation Google Antigravity (agy acp) bridge plugin for DeepSeek Harness | ✅ 活跃 |
 | [dsh-agy-native](resources/dsh-agy-native.md) | ⭐1 | TOS-safe native DeepSeek Harness LLM adapter for Google AI Pro/Ultra subscriptions via the official Antigravity CLI (agy acp) — eager native DSH tools, warm session pool, and Context OS support. | ✅ 活跃 |
 | [dsh-aiops](resources/dsh-aiops.md) | ⭐1 | DSH AIOps 是一套面向 Kubernetes 的智能运维系统，集成告警接入、故障诊断、Prometheus 数据发现、路由策略与可观测能力，帮助团队快速定位并处理集群异常。 | ✅ 活跃 |
@@ -2253,6 +2366,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-antigravity-acp](resources/dsh-antigravity-acp-3.md) | ⭐1 | Antigravity ACP for DSH 的二次开源分支：识别 xhigh 档位但不暴露、补齐上下文用量锚点（基于 KouzakiUmi/dsh-antigravity-acp，MIT） | ✅ 活跃 |
 | [dsh-auto-vision](resources/dsh-auto-vision-1.md) | ⭐1 | Bridges images into text for non-vision DeepSeek Harness models — your message stays untouched, zero manual setup. | ✅ 活跃 |
 | [dsh-BiliBridge](resources/dsh-bilibridge.md) | ⭐1 | DSH 插件：把 B站读取、受审批的账号写入和两阶段视频证据提取，暴露给主 Agent（DeepSeek）。 | ✅ 活跃 |
+| [dsh-blender-studio](resources/dsh-blender-studio.md) | ⭐1 | DeepSeek Harness Blender 3D Studio (7 tools · 9 skills · Blender 3.6–5.x): workflow recording & cross-project replay, Cycles GPU auto-fallback, OPTIX-safe clay, EEVEE raytracing, multi-shot batching, PBR GLB 3D viewer v3, atomic patch_script, wait:true, Live Bridge 0.5.1, 8 templates + 5 pro exemplars, 24 DSH_KIT helpers, QC-3D & 13 themes. | ✅ 活跃 |
 | [dsh-bridge](resources/dsh-bridge-2.md) | ⭐1 | Your harness muscle memory, verified and installed into DeepSeek Harness - familiar commands, connectors flow, and a trust-verified plugin catalog | ✅ 活跃 |
 | [dsh-bridge](resources/dsh-bridge-3.md) | ⭐1 | DSH Bridge 是 DeepSeek Harness 的原生 macOS 菜单栏快速入口，不是完整聊天客户端，也不是 DSH Web 的套壳。 | ✅ 活跃 |
 | [dsh-bridge-tunnel-hub](resources/dsh-bridge-tunnel-hub.md) | ⭐1 | dsh-bridge 公网隧道地址登记：把每台机器的隧道地址汇总到一个 Gist，随时查得到 | ✅ 活跃 |
@@ -2268,9 +2382,11 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-codex-bridge](resources/dsh-codex-bridge-5.md) | ⭐1 | DSH 插件：在输入框下方按具体项目分组列出可接续的 Codex 聊天，只插入草稿不自动发送 | ✅ 活跃 |
 | [dsh-codex-pilot](resources/dsh-codex-pilot.md) | ⭐1 | DSH plugin: drive the Codex CLI from DeepSeek Harness (run/resume/queue/probe) + standalone bridge | ✅ 活跃 |
 | [dsh-codex-skill-bridge](resources/dsh-codex-skill-bridge.md) | ⭐1 | 把本机 Codex 的skills，一条命令搬进 DeepSeek Harness。这个插件就是那座桥。 装一次，之后：  DSH 里能直接扫描、检视、导入这些skills，导入过的技能会出现在 DSH 的skill列表里，和原生skill一样被模型按需加载； skill的「描述」会按 DSH 的提示词预算压缩好，不会把上下文撑爆； 上游改了、删了，你能一条命令查出来；不想用了，也能干净地撤掉。 它自己不执行任何被导入的skill：脚本只是被列出来给你看，正文只是被读取和登记。  一句话：Codex 装过的skill，DSH 里不用重装一遍。 | ✅ 活跃 |
+| [dsh-comfyui](resources/dsh-comfyui-3.md) | ⭐1 | ComfyUI workflow bridge for DeepSeek Harness — 让模型按需生图/编辑/扩图/生视频/做语音，工作流在面板拖拽上传、自动识别参数。 | ✅ 活跃 |
 | [dsh-comm](resources/dsh-comm.md) | ⭐1 | 给你的DSH加入集成串口、TCP服务端、TCP客户端、UDP功能的调试助手，模型可直接读到调试助手接收，发送的内容，也可代替你向对端发送数据 | ✅ 活跃 |
 | [dsh-connect-qwenwork](resources/dsh-connect-qwenwork.md) | ⭐1 | 把千问办公（QwenWork）接入 DeepSeek Harness：读取本机已登录的会话，在 127.0.0.1 起一个 OpenAI 兼容回环桥，把 DSH 的模型请求翻译成千问办公的 ACP 会话协议。 | ✅ 活跃 |
 | [dsh-conversation-bridge](resources/dsh-conversation-bridge.md) | ⭐1 | DeepSeek web JSON to resumable Harness sessions: native rolling compaction and isolated local retrieval. | ✅ 活跃 |
+| [dsh-coordination-bridge](resources/dsh-coordination-bridge.md) | ⭐1 | Wake idle DSH sessions when the local coordination room mentions them: maps members to sessions by sessionId and delivers @ mentions with followup. | ✅ 活跃 |
 | [dsh-cortex-extractors](resources/dsh-cortex-extractors.md) | ⭐1 | OCR/ASR extraction bridge for DSH Cortex: Windows OCR, Tesseract, optional local PaddleOCR and whisper.cpp. | ✅ 活跃 |
 | [dsh-creator-mode-plus](resources/dsh-creator-mode-plus.md) | ⭐1 | Fail-closed Creator Mode+ bridge for DeepSeek Harness, supervised externally by DSHX. | ✅ 活跃 |
 | [dsh-device-bridge](resources/dsh-device-bridge.md) | ⭐1 | DeepSeek Harness plugin: dsh-device-bridge | ✅ 活跃 |
@@ -2298,6 +2414,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-matlab-bridge](resources/dsh-matlab-bridge.md) | ⭐1 | DSH plugin + MATLAB daemon bridging AI and MATLAB R2025b via file IPC — 20 matlab_* tools for editor code and Simulink models. No COM, no network.基于文件 IPC 的 AI ↔ MATLAB R2025b 深度交互：读写编辑器代码、创建/修改/运行 Simulink 模型，无 COM、无网络。 | ✅ 活跃 |
 | [dsh-matrix-agent](resources/dsh-matrix-agent.md) | ⭐1 | DeepSeek Harness（dsh）的 Matrix agent 桥接插件：把 Matrix 房间桥接到 harness agent 会话，每个房间一个会话，支持在聊天里远程监控、审批和追加指令；多分身架构 + 媒体/富文本/回复/编辑信息完整处理。 | ✅ 活跃 |
 | [dsh-media-bridge](resources/dsh-media-bridge.md) | ⭐1 | DSH 插件：语音转写 / TTS / 生图 / 生视频，每次调用只打一个上游，失败返回结构化错误码 | ✅ 活跃 |
+| [dsh-memory-bridge](resources/dsh-memory-bridge-1.md) | ⭐1 | DSH 本地记忆桥接插件：按话题把主会话长期记忆检索后注入 dsh-pet 桌宠上下文，桌宠问答落本地缓存；召回与缓存全程本地不联网，自动提炼可选、默认关。 | ✅ 活跃 |
 | [dsh-memory-tencentdb](resources/dsh-memory-tencentdb.md) | ⭐1 | DeepSeek Harness (dsh) ↔ TencentDB Agent Memory (TAM) long-term memory bridge: L0 conversation capture + recall injection via TAM v3 data plane | ✅ 活跃 |
 | [dsh-miloco-bridge](resources/dsh-miloco-bridge.md) | ⭐1 | DSH bridge for Xiaomi Miloco: isolated Agent preset, push loop, perception-priority filtering | ✅ 活跃 |
 | [dsh-mimavault](resources/dsh-mimavault.md) | ⭐1 | MimaVault bridge for DeepSeek Harness: search passwords / API keys / TOTP without leaking plaintext into the model context. | ✅ 活跃 |
@@ -2305,6 +2422,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-mobile-console](resources/dsh-mobile-console.md) | ⭐1 | Open this DeepSeek Harness (DSH) on a phone: one QR code, a LAN bridge that runs only while it is on, no --host rebind, and the real Web GUI — a DSH plugin.在手机上打开本机的 DeepSeek Harness：一个二维码 + 一条按需开启的局域网桥，不需要 --host 0.0.0.0，手机上打开的就是原版界面与同一份会话。 | ✅ 活跃 |
 | [dsh-multi-acp](resources/dsh-multi-acp.md) | ⭐1 | 让 DSH 的一个会话由外部 ACP agent CLI 作为根 agent 驱动 | ✅ 活跃 |
 | [dsh-ntr-plus](resources/dsh-ntr-plus.md) | ⭐1 | dsh-ntr 0.1.5 的个人构建版：普通对话可直接切到 CodeBuddy / Claude Code 等 ACP agent 的模型，首次切换自动带上会话历史。 | ✅ 活跃 |
+| [dsh-ocs-bridge](resources/dsh-ocs-bridge.md) | ⭐1 | OCS 网课助手 ↔ DeepSeek Harness 本地答题桥：共用模型答题、本地题库命中、解题记录与用量统计 | ✅ 活跃 |
 | [dsh-ollama-vision-bridge](resources/dsh-ollama-vision-bridge.md) | ⭐1 | DSH plugin: text-only chat models get local Ollama VL image descriptions (qwen3-vl:8b), VRAM cooling | ✅ 活跃 |
 | [dsh-open-ecosystem](resources/dsh-open-ecosystem.md) | ⭐1 | 面向 DeepSeek Harness (dsh) 的开源集成与适配集合： | ✅ 活跃 |
 | [dsh-opencode-acp](resources/dsh-opencode-acp.md) | ⭐1 | Run opencode as an ACP subagent in DeepSeek Harness — delegation tool, settings page, run history. | ✅ 活跃 |
@@ -2312,6 +2430,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-opencode-cli-bridge](resources/dsh-opencode-cli-bridge.md) | ⭐1 | DeepSeek Harness 插件，经本机 OpenCode CLI 使用 OpenCode 兼容模型——原生 LlmAdapter 透传桥，OC 会话持久续接 | ✅ 活跃 |
 | [dsh-pet-configurable-llm](resources/dsh-pet-configurable-llm.md) | ⭐1 | 为 dsh-pet 提供的可配置 LLM 接入层：OpenAI 兼容 API，把桌宠对话接到专用 DSH 会话，复用 AGENTS.md 人格与 memories/ 长期记忆，并注入召回与回顾。 Configurable OpenAI-compatible LLM bridge for dsh-pet: routes pet chats into a dedicated DSH session, reusing AGENTS.md persona and memories/ long-term memory with recall + review injection. | ✅ 活跃 |
 | [dsh-phone-bridge](resources/dsh-phone-bridge-1.md) | ⭐1 | DSH plugin: talk to your DeepSeek Harness from your phone. Send text and photos, read replies as they stream — across any network via your own Tailscale tailnet. 用手机跟电脑上的 DSH 对话，不同 Wi-Fi 也能用。 | ✅ 活跃 |
+| [dsh-plugin-agentdeck](resources/dsh-plugin-agentdeck.md) | ⭐1 | Zero-config mobile remote control plugin for DeepSeek Harness (dsh) via AgentDeck — auto-installs ACP & agentdeckd with autostart, pairing QR code, and keep-awake controls. | ✅ 活跃 |
 | [dsh-plugin-ai-bridge](resources/dsh-plugin-ai-bridge.md) | ⭐1 | 简体中文 · English · 日本語 · 한국어 | ✅ 活跃 |
 | [dsh-plugin-boss-zhipin](resources/dsh-plugin-boss-zhipin.md) | ⭐1 | DeepSeek Harness plugin: BOSS鐩磋仒 automated job application skill (profile-driven screening, Kimi WebBridge, resumable runs, HTML reports). | ✅ 活跃 |
 | [dsh-plugin-im-bridge](resources/dsh-plugin-im-bridge.md) | ⭐1 | 把 QQ / 微信等 IM 接成 DSH 的对话入口：手机上给机器人发消息，电脑上的 agent 干活（QQ 与微信可收发并接 agent，企微 / 飞书 / 钉钉目前只能收） | ✅ 活跃 |
@@ -2322,7 +2441,10 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-plugins](resources/dsh-plugins-134.md) | ⭐1 | A set of local plugins for DeepSeek Harness: ask-always, pause-resume, peak-guard, comfyui, project-manager, pet-bridge. | ✅ 活跃 |
 | [dsh-qmt-bridge](resources/dsh-qmt-bridge.md) | ⭐1 | 无 miniQMT 权限时，用 QMT 内置 Python + 签名订单文件桥连接 DSH 与 QMT。 | ✅ 活跃 |
 | [dsh-qq-rooms](resources/dsh-qq-rooms.md) | ⭐1 | QQ rooms for DSH: chat = room, whitelist/blacklist, group mention. Based on dsh-qq-bridge (MIT). | ✅ 活跃 |
+| [dsh-remote-access-proxy](resources/dsh-remote-access-proxy.md) | ⭐1 | DSH web GUI remote-access proxy plugin: random-path + HttpOnly-cookie gate with DSH launch-token bridge, plus a settings UI card. | ✅ 活跃 |
 | [dsh-root-bridge](resources/dsh-root-bridge.md) | ⭐1 | 人有多大胆，地有多大产！为DeepSeekharness增加三种权限管理模式，“申请root权限执行”模式和“完全root模式”，“Fakeroot模式”，“完全root模式“，通过polkit认证由用户在GUI中输入密码，授予会话级 root 权限。 | ✅ 活跃 |
+| [dsh-root-bridge](resources/dsh-root-bridge-1.md) | ⭐1 | DSH Go 引擎的本地 root 执行通道（KSU/Magisk 模块 + dsh-go 原生插件），不开端口、不走网络。 | ✅ 活跃 |
+| [dsh-rtk-bridge](resources/dsh-rtk-bridge.md) | ⭐1 | DeepSeek Harness plugin: compress shell tool output through the local rtk CLI (Rust Token Killer) to save model tokens | ✅ 活跃 |
 | [dsh-scene-skeleton-pipeline](resources/dsh-scene-skeleton-pipeline.md) | ⭐1 | 基于 DSH 的开源插件，提供 3D 场景解析与骨骼管线的自动化工作流，支持 TS 扩展与深度集成。 | An open-source DSH plugin for automating 3D scene and skeleton pipelines. Supports TypeScript extensions and deep integration. | ✅ 活跃 |
 | [dsh-session-bridge](resources/dsh-session-bridge-2.md) | ⭐1 | Read and message every DeepSeek Harness (DSH) session from one CLI or as a DSH plugin — list sessions, read transcripts, send messages, chat across sessions with a one-line per-turn menu. | ✅ 活跃 |
 | [dsh-shiori-bridge](resources/dsh-shiori-bridge.md) | ⭐1 | Bridge across DeepSeek Harness sessions: list, read, relay, dispatch to subagents, and run a small project board. 中文名：汐儿的桥。 | ✅ 活跃 |
@@ -2337,6 +2459,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-tuanjie-plugin](resources/dsh-tuanjie-plugin.md) | ⭐1 | DeepSeek Harness plugin: drive the Tuanjie editor via its Codely bridge - scenes, GameObjects, component properties, editor commands, and C# execution. | ✅ 活跃 |
 | [dsh-unreal](resources/dsh-unreal.md) | ⭐1 | dsh plugin用于桥接unreal | ✅ 活跃 |
 | [dsh-unreal-agentlink](resources/dsh-unreal-agentlink.md) | ⭐1 | DSH 插件，桥接 UnrealAgentLink (UEBox)，DSH生态专属优化。 | ✅ 活跃 |
+| [dsh-virtuoso-bridge](resources/dsh-virtuoso-bridge.md) | ⭐1 | Have your virtuoso-bridge-lite maintained and integrated seamlessly into dsh | ✅ 活跃 |
 | [dsh-vision](resources/dsh-vision-13.md) | ⭐1 | DSH 本地视觉能力插件：macOS Vision OCR + ollama qwen3-vl 语义描述 + 上传图片桥接 | ✅ 活跃 |
 | [dsh-vision-bridge](resources/dsh-vision-bridge-3.md) | ⭐1 | Give a text-only dsh model eyes: pasted images recognized into text via an OpenAI-compatible vision endpoint. | ✅ 活跃 |
 | [dsh-vision-bridge](resources/dsh-vision-bridge-6.md) | ⭐1 | DSH 视觉桥接插件：让无视觉能力的主模型看图（会话收图 + 自动转文字 + view_image 工具） | ✅ 活跃 |
@@ -2374,6 +2497,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [slcatwujian-dsh-vision-plugin](resources/slcatwujian-dsh-vision-plugin.md) | ⭐1 | 让不支持图片输入的主模型通过已配置的视觉模型理解图片的 DSH 插件：自动桥接、像素坐标描述、vision_ask 追问工具与设置页 | ✅ 活跃 |
 | [source-code-mgmt](resources/source-code-mgmt.md) | ⭐1 | DSH 源代码管理插件：把环境检查、SSH 密钥与连接、代码管理、克隆仓库与发布 npm 包串成「代码管理」面板，GitHub / Gitee 双平台通用。 | ✅ 活跃 |
 | [vision-translation](resources/vision-translation.md) | ⭐1 | Vision translation for DSH: image → structured <vision-context> primitives via an auxiliary VLM bridge. DeepSeek Harness plugin (视觉翻译，图→视觉基元文本) | ✅ 活跃 |
+| [xparse-bridge](resources/xparse-bridge.md) | ⭐1 | A dsh plugin to allow dsh to use textin xparse API while your workbuddy is already connected to the same textin xparse API and same account. | ✅ 活跃 |
 | [dsh-ghcli-manager](resources/dsh-ghcli-manager.md) | – | dsh-ghCLI 是面向 DeepSeek Harness（DSH）的 gh CLI 集成插件 | ✅ 活跃 |
 | [dsh-qwen-multimodal](resources/dsh-qwen-multimodal.md) | – | DSH bundle: Qwen multimodal bridge — vision (qwen3-vl), speech-to-text (qwen3-asr), text-to-image (qwen-image), for DeepSeek Harness | ✅ 活跃 |
 | [dsh-session-bridge](resources/dsh-session-bridge.md) | – | Session-level multi-thread orchestration for DeepSeek Harness: create ordinary sessions, send queued or interrupt prompts to any session by id, and enumerate sessions. Installs globally, independent of any agent preset. | ✅ 活跃 |

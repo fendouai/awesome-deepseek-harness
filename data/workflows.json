@@ -1091,8 +1091,8 @@
     "type": "workflow",
     "category": "workflow",
     "repository": "https://github.com/gluztm/dsh-chief",
-    "description": "把盯流程的活交给 AI，你只管拍板。AI 管 AI —— 它自己盯流程、自己调度子代理，跑崩了先拦住。 Hand the workflow-watching to AI. You only make the call - it minds the flow, keeps subagents on track, and stops a runaway before it reaches you.",
-    "description_zh": "把盯流程的活交给 AI，你只管拍板。AI 管 AI —— 它自己盯流程、自己调度子代理，跑崩了先拦住。 Hand the workflow-watching to AI. You only make the call - it minds the flow, keeps subagents on track, and stops a runaway before it reaches you.",
+    "description": "A quiet sidekick beside DeepSeek Harness (v2.3.0): muted defaults with 3-tier head-pat chatter, L0 read-only advisor consult & anti-overblocking guardrails, persistent Cognitive Desktop sizing, 5 polished V3 themes, separate Chief Memory vs Project Archive (Dream Roam 2.0 Wiki), and 6-channel mobile pagers.",
+    "description_zh": "蹲在 DeepSeek Harness 旁的小助手（v2.3.0）：默认静默零打扰与摸头三档说话频率、L0 只读自主顾问会诊与少设限停误拦事前安全防护、常驻认知桌面原地调容、五套精修 V3 主题、参谋记忆与工程档案分家（梦境漫游 2.0 Wiki）及 6 通道手机传呼。",
     "capabilities": [
       "coding",
       "multi-agent",
@@ -1100,7 +1100,7 @@
     ],
     "status": "active",
     "verified": false,
-    "stars": 10,
+    "stars": 116,
     "license": "AGPL-3.0"
   },
   {

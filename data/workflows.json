@@ -238,8 +238,8 @@
     "type": "workflow",
     "category": "workflow",
     "repository": "https://github.com/gluztm/dsh-chief",
-    "description": "Quiet DeepSeek Harness sidekick: muted defaults, 5 V3 themes, tiered head-pat chatter, L0 read-only advisor consult, Cognitive Desktop, separate memory/project archive, and 6-channel mobile pagers.",
-    "description_zh": "蹲在 DeepSeek Harness 旁的小助手：默认静默，五套 V3 主题与三档摸头说话频率、L0 只读自主顾问会诊、常驻认知桌面、参谋记忆与工程档案分家、6 通道手机传呼。",
+    "description": "Quiet DeepSeek Harness sidekick (v2.6.0): 0-byte muted defaults, pre-execute guard walls, L0 advisor, Cold-Resume Compact & subagent archival, Core Extension Bus (dsh-chief.extension/v1), blocker dock, 5 themes, 3D Memory Starfield & DSH 0.2.3+ compat.",
+    "description_zh": "蹲在 DeepSeek Harness 旁的小助手（v2.6.0）：0 字节默认静默、事前安全防线、独立 L0 顾问、冷对话防膨胀压缩与子代理归档、Core 扩展总线（dsh-chief.extension/v1）、双端阻塞条、五套主题、3D 记忆星空与 DSH 0.2.3+ 兼容。",
     "capabilities": [
       "coding",
       "multi-agent",
@@ -247,7 +247,7 @@
     ],
     "status": "active",
     "verified": false,
-    "stars": 116,
+    "stars": 169,
     "license": "AGPL-3.0"
   },
   {

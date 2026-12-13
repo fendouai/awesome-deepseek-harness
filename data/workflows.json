@@ -238,8 +238,8 @@
     "type": "workflow",
     "category": "workflow",
     "repository": "https://github.com/gluztm/dsh-chief",
-    "description": "Quiet DeepSeek Harness sidekick (v2.6.0): 0-byte muted defaults, pre-execute guard walls, L0 advisor, Cold-Resume Compact & subagent archival, Core Extension Bus (dsh-chief.extension/v1), blocker dock, 5 themes, 3D Memory Starfield & DSH 0.2.3+ compat.",
-    "description_zh": "蹲在 DeepSeek Harness 旁的小助手（v2.6.0）：0 字节默认静默、事前安全防线、独立 L0 顾问、冷对话防膨胀压缩与子代理归档、Core 扩展总线（dsh-chief.extension/v1）、双端阻塞条、五套主题、3D 记忆星空与 DSH 0.2.3+ 兼容。",
+    "description": "DSH Chief v3.0.0 for DeepSeek Harness keeps goals, task boards and project notes together across chats. Start a fresh chat on the same task line, review risks in read-only mode and keep project memory separate from global preferences.",
+    "description_zh": "DSH 参谋长 v3.0.0 把协作重心从单次对话移到任务线。换个新对话，接着用原来的目标、任务板和工程档案。支持只读风险复核、精简与专家模式，全局偏好和项目记忆分开保存。",
     "capabilities": [
       "coding",
       "multi-agent",
@@ -247,7 +247,7 @@
     ],
     "status": "active",
     "verified": false,
-    "stars": 169,
+    "stars": 188,
     "license": "AGPL-3.0"
   },
   {

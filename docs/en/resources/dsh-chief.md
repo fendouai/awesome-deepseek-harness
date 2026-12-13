@@ -1,25 +1,25 @@
 ---
 title: "dsh-chief"
-description: "Quiet DeepSeek Harness sidekick (v2.6.0): 0-byte muted defaults, pre-execute guard walls, L0 advisor, Cold-Resume Compact & subagent archival, Core Extension Bus (dsh-chief.extension/v1), blocker dock, 5 themes, 3D Memory Starfield & DSH 0.2.3+ compat."
+description: "DSH Chief v3.0.0 for DeepSeek Harness keeps goals, task boards and project notes together across chats. Start a fresh chat on the same task line, review risks in read-only mode and keep project memory separate from global preferences."
 keywords: "dsh-chief, workflow, coding, multi-agent, deepseek harness, dsh"
 ---
 # dsh-chief
 
-> ⭐ **169** · ✅ active · workflow
+> ⭐ **188** · ✅ active · workflow
 
 | | | | |
 |---|---|---|---|
 | Type | workflow | Category | Workflows |
-| Stars | ⭐ 169 | Status | ✅ active |
+| Stars | ⭐ 188 | Status | ✅ active |
 | Author | [gluztm](https://github.com/gluztm) | Updated | — |
 
 ## One-liner
 
-> Quiet DeepSeek Harness sidekick (v2.6.0): 0-byte muted defaults, pre-execute guard walls, L0 advisor, Cold-Resume Compact & subagent archival, Core Extension Bus (dsh-chief.extension/v1), blocker dock, 5 themes, 3D Memory Starfield & DSH 0.2.3+ compat.
+> DSH Chief v3.0.0 for DeepSeek Harness keeps goals, task boards and project notes together across chats. Start a fresh chat on the same task line, review risks in read-only mode and keep project memory separate from global preferences.
 
 ## About
 
-Quiet DeepSeek Harness sidekick (v2.6.0): 0-byte muted defaults, pre-execute guard walls, L0 advisor, Cold-Resume Compact & subagent archival, Core Extension Bus (dsh-chief.extension/v1), blocker dock, 5 themes, 3D Memory Starfield & DSH 0.2.3+ compat.
+DSH Chief v3.0.0 for DeepSeek Harness keeps goals, task boards and project notes together across chats. Start a fresh chat on the same task line, review risks in read-only mode and keep project memory separate from global preferences.
 
 ## 🔗 Links
 

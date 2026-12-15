@@ -171,7 +171,7 @@ dsh web
 | 9 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | ⭐10,974 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | ✅ 活跃 |
 | 10 | [openmotion](https://github.com/nexu-io/openmotion) | ⭐9,504 | The open-source full-stack studio for Opus 5.5 motion video. Reverse engineering for any video. Code video with HTML: recreate, edit and render. BYOA + BYOK · Motion.md · Images, Video, Music & Voice. | ✅ 活跃 |
 
-#### 完整列表（13117）
+#### 完整列表（13118）
 
 - [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) ⭐210,647 — DeepSeek Harness: Everything is a Plugin.（✅ 活跃）
 - [AiToEarn](https://github.com/yikart/AiToEarn) ⭐27,300 — Let's use AI to Earn!（✅ 活跃）
@@ -12895,6 +12895,7 @@ dsh web
 - [shua-douyin](https://github.com/qiumingzhi2006-web/shua-douyin) ⭐1 — A DSH bundle that reads the Douyin For-You feed with a secondaryaccount, writes a one-line reaction, and records theresult.（✅ 活跃）
 - [shuimo-skin](https://github.com/cnskycn/shuimo-skin) ⭐1 — ????????? for DeepSeek Harness Web: rice-paper palette + ink bamboo/mountains/plum/seal decorations + falling leaves（✅ 活跃）
 - [shushu-plugin](https://github.com/520qiyanshi/shushu-plugin) ⭐1 — DSH数术插件 · 六壬与八字知识库：古今并收，一条一文件的断法笔记 + 记忆插件 + 检索工具（✅ 活跃）
+- [SimpleDSHPlugins](https://github.com/SimpleAI2026/SimpleDSHPlugins) ⭐1 — 一个仓库里的两个 DeepSeek Harness 插件：MyCreatorPlugin 是图片、视频、灵感、游戏和小说创作工作台；Star500Plugin 是列出 GitHub Stars 大于 500 插件的精选面板。（✅ 活跃）
 - [slumberpavilion](https://github.com/AngleNaris/slumberpavilion) ⭐1 — 沉眠阁 — 把已归档的 DSH 会话搬出加载路径，并提供归档/读取/还原/删除工具（✅ 活跃）
 - [smart-compaction](https://github.com/JoblessJoe/smart-compaction) ⭐1 — Let the dsh model compact its own context at a safe point (compact_now) and see real token usage (context_status).（✅ 活跃）
 - [smart-dictation-dsh](https://github.com/triagmas/smart-dictation-dsh) ⭐1 — Local Russian dictation for DeepSeek Harness: GigaAM v3, English technical terms, personal glossary, no cloud speech API.（✅ 活跃）
@@ -20918,7 +20919,7 @@ awesome-deepseek-harness/
 | 9 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | ⭐10,974 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | ✅ 活跃 |
 | 10 | [openmotion](https://github.com/nexu-io/openmotion) | ⭐9,504 | The open-source full-stack studio for Opus 5.5 motion video. Reverse engineering for any video. Code video with HTML: recreate, edit and render. BYOA + BYOK · Motion.md · Images, Video, Music & Voice. | ✅ 活跃 |
 
-#### 完整列表（13117）
+#### 完整列表（13118）
 
 - [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) ⭐210,647 — DeepSeek Harness: Everything is a Plugin.（✅ 活跃）
 - [AiToEarn](https://github.com/yikart/AiToEarn) ⭐27,300 — Let's use AI to Earn!（✅ 活跃）
@@ -33642,6 +33643,7 @@ awesome-deepseek-harness/
 - [shua-douyin](https://github.com/qiumingzhi2006-web/shua-douyin) ⭐1 — A DSH bundle that reads the Douyin For-You feed with a secondaryaccount, writes a one-line reaction, and records theresult.（✅ 活跃）
 - [shuimo-skin](https://github.com/cnskycn/shuimo-skin) ⭐1 — ????????? for DeepSeek Harness Web: rice-paper palette + ink bamboo/mountains/plum/seal decorations + falling leaves（✅ 活跃）
 - [shushu-plugin](https://github.com/520qiyanshi/shushu-plugin) ⭐1 — DSH数术插件 · 六壬与八字知识库：古今并收，一条一文件的断法笔记 + 记忆插件 + 检索工具（✅ 活跃）
+- [SimpleDSHPlugins](https://github.com/SimpleAI2026/SimpleDSHPlugins) ⭐1 — 一个仓库里的两个 DeepSeek Harness 插件：MyCreatorPlugin 是图片、视频、灵感、游戏和小说创作工作台；Star500Plugin 是列出 GitHub Stars 大于 500 插件的精选面板。（✅ 活跃）
 - [slumberpavilion](https://github.com/AngleNaris/slumberpavilion) ⭐1 — 沉眠阁 — 把已归档的 DSH 会话搬出加载路径，并提供归档/读取/还原/删除工具（✅ 活跃）
 - [smart-compaction](https://github.com/JoblessJoe/smart-compaction) ⭐1 — Let the dsh model compact its own context at a safe point (compact_now) and see real token usage (context_status).（✅ 活跃）
 - [smart-dictation-dsh](https://github.com/triagmas/smart-dictation-dsh) ⭐1 — Local Russian dictation for DeepSeek Harness: GigaAM v3, English technical terms, personal glossary, no cloud speech API.（✅ 活跃）

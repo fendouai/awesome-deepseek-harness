@@ -232520,5 +232520,23 @@
     "stars": 0,
     "install": "dsh plugin --profile web add dsh-plugin-bulkpublish",
     "license": "MIT"
+  },
+  {
+    "id": "simpledshplugins",
+    "name": "SimpleDSHPlugins",
+    "type": "plugin",
+    "category": "vision",
+    "repository": "https://github.com/SimpleAI2026/SimpleDSHPlugins",
+    "description": "A repository with two DeepSeek Harness plugins: MyCreatorPlugin, a creator workbench for image, video, inspiration, game, and novel modes, and Star500Plugin, a curated panel of plugins with more than 500 GitHub stars.",
+    "description_zh": "一个仓库里的两个 DeepSeek Harness 插件：MyCreatorPlugin 是图片、视频、灵感、游戏和小说创作工作台；Star500Plugin 是列出 GitHub Stars 大于 500 插件的精选面板。",
+    "capabilities": [
+      "vision",
+      "ui"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 1,
+    "install": "dsh plugin --profile web add github:SimpleAI2026/SimpleDSHPlugins#path:/MyCreatorPlugin",
+    "license": "MIT"
   }
 ]

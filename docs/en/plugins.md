@@ -1,6 +1,6 @@
 ---
 title: "Plugins"
-description: "Top 10 and full list of 13117 curated plugins for DeepSeek Harness (dsh)."
+description: "Top 10 and full list of 13118 curated plugins for DeepSeek Harness (dsh)."
 keywords: "deepseek harness, dsh, plugins, plugin, awesome"
 ---
 # Plugins
@@ -30,12 +30,12 @@ keywords: "deepseek harness, dsh, plugins, plugin, awesome"
 | 9 | [dsh-Go](resources/dsh-go-3.md) | ⭐10,974 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | ✅ active |
 | 10 | [openmotion](resources/openmotion.md) | ⭐9,504 | The open-source full-stack studio for Opus 5.5 motion video. Reverse engineering for any video. Code video with HTML: recreate, edit and render. BYOA + BYOK · Motion.md · Images, Video, Music & Voice. | ✅ active |
 
-## Complete list (13117)
+## Complete list (13118)
 
 
-**Vision & multimodal (4656)**
+**Vision & multimodal (4657)**
 
-*Other (3635)*
+*Other (3636)*
 
 | Project | Stars | Description | Status |
 |---|---|---|---|
@@ -3633,6 +3633,7 @@ keywords: "deepseek harness, dsh, plugins, plugin, awesome"
 | [select-assist](resources/select-assist.md) | ⭐1 | 划词助手：任意 Windows 应用里选中文字，弹出解释 / 总结 / 翻译 / 朗读。DeepSeek Harness 插件。 | ✅ active |
 | [SemaRail](resources/semarail.md) | ⭐1 | Governed semantic layer for AI agents, with a DeepSeek Harness plugin that turns Harness into a data agent. | ✅ active |
 | [session-archive-manager](resources/session-archive-manager.md) | ⭐1 | DeepSeek Harness 插件：在设置中查看并管理归档会话，支持取消归档、删除、批量删除与全量删除。Manage archived sessions from DeepSeek Harness Settings: view, unarchive, delete, batch delete, delete all. | ✅ active |
+| [SimpleDSHPlugins](resources/simpledshplugins.md) | ⭐1 | A repository with two DeepSeek Harness plugins: MyCreatorPlugin, a creator workbench for image, video, inspiration, game, and novel modes, and Star500Plugin, a curated panel of plugins with more than 500 GitHub stars. | ✅ active |
 | [smart-dictation-dsh](resources/smart-dictation-dsh.md) | ⭐1 | Local Russian dictation for DeepSeek Harness: GigaAM v3, English technical terms, personal glossary, no cloud speech API. | ✅ active |
 | [spar-to-dsh](resources/spar-to-dsh.md) | ⭐1 | Плагин для DeepSeek Harness: агент спорит со второй моделью, которая читает тот же проект, а слепой судья выносит приговор с проверкой артефактов | ✅ active |
 | [stillpoint](resources/stillpoint.md) | ⭐1 | Activity-aware workspace lock & Argon2id + AES-256-GCM encrypted plugin vault for DeepSeek Harness (DSH) | 活动感知工作区锁屏、任务平稳收尾与邮件验证码解锁插件 | ✅ active |

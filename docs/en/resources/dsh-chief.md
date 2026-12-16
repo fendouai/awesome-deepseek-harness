@@ -1,25 +1,25 @@
 ---
 title: "dsh-chief"
-description: "DSH Chief v3.0.0 for DeepSeek Harness keeps goals, task boards and project notes together across chats. Start a fresh chat on the same task line, review risks in read-only mode and keep project memory separate from global preferences."
+description: "DSH Chief v3.1.0 for DeepSeek Harness tracks goals and task lines across chats, adding cross-chat Q&A dedup, verification anti-weakening gates, evidence provenance ledgers, 3-pool hard budgets and on-demand compact summaries."
 keywords: "dsh-chief, workflow, coding, multi-agent, deepseek harness, dsh"
 ---
 # dsh-chief
 
-> ⭐ **188** · ✅ active · workflow
+> ⭐ **200** · ✅ active · workflow
 
 | | | | |
 |---|---|---|---|
 | Type | workflow | Category | Workflows |
-| Stars | ⭐ 188 | Status | ✅ active |
+| Stars | ⭐ 200 | Status | ✅ active |
 | Author | [gluztm](https://github.com/gluztm) | Updated | — |
 
 ## One-liner
 
-> DSH Chief v3.0.0 for DeepSeek Harness keeps goals, task boards and project notes together across chats. Start a fresh chat on the same task line, review risks in read-only mode and keep project memory separate from global preferences.
+> DSH Chief v3.1.0 for DeepSeek Harness tracks goals and task lines across chats, adding cross-chat Q&A dedup, verification anti-weakening gates, evidence provenance ledgers, 3-pool hard budgets and on-demand compact summaries.
 
 ## About
 
-DSH Chief v3.0.0 for DeepSeek Harness keeps goals, task boards and project notes together across chats. Start a fresh chat on the same task line, review risks in read-only mode and keep project memory separate from global preferences.
+DSH Chief v3.1.0 for DeepSeek Harness tracks goals and task lines across chats, adding cross-chat Q&A dedup, verification anti-weakening gates, evidence provenance ledgers, 3-pool hard budgets and on-demand compact summaries.
 
 ## 🔗 Links
 

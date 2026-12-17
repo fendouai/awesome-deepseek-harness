@@ -232520,5 +232520,21 @@
     "stars": 0,
     "install": "dsh plugin --profile web add dsh-plugin-bulkpublish",
     "license": "MIT"
+  },
+{
+    "id": "dsh-composer-weather",
+    "name": "dsh-composer-weather",
+    "type": "plugin",
+    "category": "ui",
+    "repository": "https://github.com/moonmoonCL/dsh-composer-weather",
+    "description": "Restrained fine-snow or fine-rain weather band above the DSH composer; it does not read drafts, capture input, or change the host theme or layout.",
+    "description_zh": "在 DSH 输入框上方约 160px 的局部区域显示克制的细雪（默认）或细雨；不读取草稿、不接管输入，也不改宿主主题或布局。",
+    "capabilities": [
+      "ui"
+    ],
+    "status": "experimental",
+    "verified": false,
+    "stars": 0,
+    "license": "MIT"
   }
 ]

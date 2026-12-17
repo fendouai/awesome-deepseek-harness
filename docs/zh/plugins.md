@@ -1,6 +1,6 @@
 ---
 title: "Plugins"
-description: "DeepSeek Harness (dsh) 精选 plugins：🔥 Top 10 与完整列表（13117 条）。"
+description: "DeepSeek Harness (dsh) 精选 plugins：🔥 Top 10 与完整列表（13118 条）。"
 keywords: "deepseek harness, dsh, plugins, plugin, awesome"
 ---
 # Plugins
@@ -30,7 +30,7 @@ keywords: "deepseek harness, dsh, plugins, plugin, awesome"
 | 9 | [dsh-Go](resources/dsh-go-3.md) | ⭐10,974 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | ✅ 活跃 |
 | 10 | [openmotion](resources/openmotion.md) | ⭐9,504 | The open-source full-stack studio for Opus 5.5 motion video. Reverse engineering for any video. Code video with HTML: recreate, edit and render. BYOA + BYOK · Motion.md · Images, Video, Music & Voice. | ✅ 活跃 |
 
-## 完整列表（13117）
+## 完整列表（13118）
 
 
 **视觉与多模态（4656）**
@@ -9616,9 +9616,9 @@ keywords: "deepseek harness, dsh, plugins, plugin, awesome"
 | [dsh-ai-news](resources/dsh-ai-news.md) | ⭐1 | DeepSeek Harness AI 新闻插件：多源聚合（HN/ArXiv/官方博客/中文媒体）+ 侧边栏大弹窗新闻流 + 面板内 LLM 总结 | ✅ 活跃 |
 | [dsh-news-plugin](resources/dsh-news-plugin.md) | ⭐1 | RSS/新闻摄入插件：返回结构化的标题/链接/来源/日期/摘要，供模型排序与简报。 | ✅ 活跃 |
 
-**界面与体验（1856）**
+**界面与体验（1857）**
 
-*其他（1567）*
+*其他（1568）*
 
 | 项目 | 星数 | 说明 | 状态 |
 |---|---|---|---|
@@ -11178,6 +11178,7 @@ keywords: "deepseek harness, dsh, plugins, plugin, awesome"
 | [xuanji-plugin](resources/xuanji-plugin.md) | ⭐1 | Run Bazi, Qimen, Ziwei, Fengshui, and Tarot readings with script-verified charts. | ✅ 活跃 |
 | [zcode-usage-stats](resources/zcode-usage-stats-1.md) | ⭐1 | 非官方 DSH 插件：在 DeepSeek Harness 设置页渲染全量会话的 Token 用量统计——日历点阵热力图、多模型趋势折线、刻度环仪表盘，支持深浅主题与自定义时间范围。 | ✅ 活跃 |
 | [dsh-client-ui-filesystem-manager](resources/dsh-client-ui-filesystem-manager.md) | – | A customized DeepSeek Harness filetree manager UI plugin. | ✅ 活跃 |
+| [dsh-composer-weather](resources/dsh-composer-weather.md) | – | 在 DSH 输入框上方约 160px 的局部区域显示克制的细雪（默认）或细雨；不读取草稿、不接管输入，也不改宿主主题或布局。 | 🧪 实验性 |
 | [dsh-dashboard](resources/dsh-dashboard-2.md) | – | 使用量仪表盘：离线扫描会话日志，统计每日/每周/每月 token、估算费用、模型/工具/技能/命令榜、输出速度、工作时段与质量指标；gridstack+ECharts 卡片可拖拽编排，支持自定义公式与 AI 编排（提示词往返导入）。 | 🧪 实验性 |
 | [dsh-design-patterns](resources/dsh-design-patterns.md) | – | UI设计模式参考 | ✅ 活跃 |
 | [dsh-kite](resources/dsh-kite.md) | – | 放风筝引擎：agent 编程时屏幕上放一只动画风筝——token 越多事件越密风筝飞得越高，随风漂移摆动，一根线牵在窗口底边；潍坊系框架卡组（沙燕/金鱼/蝴蝶/八卦/龙头等，硬翅软翅板式立体），形状×图案×配色全是可替换数据配置，支持把用户图片糊上风筝面、贴图随风筝姿态实时仿射变换。 | 🧪 实验性 |

@@ -1,6 +1,6 @@
 ---
 title: "Plugins"
-description: "Top 10 and full list of 13117 curated plugins for DeepSeek Harness (dsh)."
+description: "Top 10 and full list of 13118 curated plugins for DeepSeek Harness (dsh)."
 keywords: "deepseek harness, dsh, plugins, plugin, awesome"
 ---
 # Plugins
@@ -30,7 +30,7 @@ keywords: "deepseek harness, dsh, plugins, plugin, awesome"
 | 9 | [dsh-Go](resources/dsh-go-3.md) | ⭐10,974 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | ✅ active |
 | 10 | [openmotion](resources/openmotion.md) | ⭐9,504 | The open-source full-stack studio for Opus 5.5 motion video. Reverse engineering for any video. Code video with HTML: recreate, edit and render. BYOA + BYOK · Motion.md · Images, Video, Music & Voice. | ✅ active |
 
-## Complete list (13117)
+## Complete list (13118)
 
 
 **Vision & multimodal (4656)**
@@ -9616,9 +9616,9 @@ keywords: "deepseek harness, dsh, plugins, plugin, awesome"
 | [dsh-ai-news](resources/dsh-ai-news.md) | ⭐1 | DeepSeek Harness AI 新闻插件：多源聚合（HN/ArXiv/官方博客/中文媒体）+ 侧边栏大弹窗新闻流 + 面板内 LLM 总结 | ✅ active |
 | [dsh-news-plugin](resources/dsh-news-plugin.md) | ⭐1 | RSS/news ingestion returning structured title/link/source/date/summary for downstream model ranking and briefing. | ✅ active |
 
-**UI & experience (1856)**
+**UI & experience (1857)**
 
-*Other (1567)*
+*Other (1568)*
 
 | Project | Stars | Description | Status |
 |---|---|---|---|
@@ -11178,6 +11178,7 @@ keywords: "deepseek harness, dsh, plugins, plugin, awesome"
 | [xuanji-plugin](resources/xuanji-plugin.md) | ⭐1 | Run Bazi, Qimen, Ziwei, Fengshui, and Tarot readings with script-verified charts. | ✅ active |
 | [zcode-usage-stats](resources/zcode-usage-stats-1.md) | ⭐1 | 非官方 DSH 插件：在 DeepSeek Harness 设置页渲染全量会话的 Token 用量统计——日历点阵热力图、多模型趋势折线、刻度环仪表盘，支持深浅主题与自定义时间范围。 | ✅ active |
 | [dsh-client-ui-filesystem-manager](resources/dsh-client-ui-filesystem-manager.md) | – | A customized DeepSeek Harness filetree manager UI plugin. | ✅ active |
+| [dsh-composer-weather](resources/dsh-composer-weather.md) | – | Restrained fine-snow or fine-rain weather band above the DSH composer; it does not read drafts, capture input, or change the host theme or layout. | 🧪 experimental |
 | [dsh-dashboard](resources/dsh-dashboard-2.md) | – | Usage dashboard: offline-scans session logs to chart daily/weekly/monthly tokens, estimated costs, model/tool/skill/command leaderboards, output speed, working hours and quality metrics; gridstack+ECharts cards are drag-and-drop composable, with custom formulas and AI arrangement (prompt round-trip import). | 🧪 experimental |
 | [dsh-design-patterns](resources/dsh-design-patterns.md) | – | UI设计模式参考 | ✅ active |
 | [dsh-kite](resources/dsh-kite.md) | – | Kite-flying engine: while the agent codes, an animated kite drifts and sways in the wind on screen, tethered to the bottom edge of the window — the busier the agent, the denser the events and the higher it flies; ships a Weifang-style framework card deck (sand-swallow, goldfish, butterfly, bagua, dragon-head and more, hard-wing / soft-wing / flat / dimensional frames), with shape x pattern x colors all swappable data configs, and supports pasting user images onto the kite face with real-time affine transforms as the kite banks. | 🧪 experimental |

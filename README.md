@@ -170,7 +170,7 @@ Plugins intended to become active DSH bundles should expose the corresponding `d
 | 9 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | ⭐10,974 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | ✅ active |
 | 10 | [openmotion](https://github.com/nexu-io/openmotion) | ⭐9,504 | The open-source full-stack studio for Opus 5.5 motion video. Reverse engineering for any video. Code video with HTML: recreate, edit and render. BYOA + BYOK · Motion.md · Images, Video, Music & Voice. | ✅ active |
 
-#### Complete list (13117)
+#### Complete list (13118)
 
 - [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) ⭐210,647 — DeepSeek Harness: Everything is a Plugin. (✅ active)
 - [AiToEarn](https://github.com/yikart/AiToEarn) ⭐27,300 — Let's use AI to Earn! (✅ active)
@@ -13057,6 +13057,7 @@ Plugins intended to become active DSH bundles should expose the corresponding `d
 - [dsh-color-theory](https://github.com/uckkk/dsh-color-theory)  — 色彩理论与配色方案参考 (✅ active)
 - [dsh-composer-enter](https://github.com/FrankZhangIronly/dsh-composer-enter)  — DSH web plugin: remap how Enter behaves in the chat composer (send / newline / interject), persisted to settings.yaml. (✅ active)
 - [dsh-composer-resize](https://github.com/rosefinch539/dsh-composer-resize)  — DSH 网页输入框拖拽调节插件 · Drag-to-resize DSH web composer: up to grow, down to shrink (✅ active)
+- [dsh-composer-weather](https://github.com/moonmoonCL/dsh-composer-weather)  — Restrained fine-snow or fine-rain weather band above the DSH composer; it does not read drafts, capture input, or change the host theme or layout. (🧪 experimental)
 - [dsh-composition](https://github.com/uckkk/dsh-composition)  — @{name=dsh-composition; version=0.1.0; description=构图法则参考：摄影、绘画与界面布局通用的构图知识库（三分法、对称、引导线等），辅助画面与界面设计决策; type=module; main=lib/index.js; exports=; files=System.Object[]; dsh=; keywords=System.Object[]; author=istone <ad571@qq.com>; license=MIT; peerDependencies=}.description (✅ active)
 - [dsh-context-economy](https://github.com/huangjua/dsh-context-economy)  — ⚡ Context economy layer for DSH: symbol/import graph indexing with 80-93% token savings (✅ active)
 - [dsh-context-panel](https://github.com/zhangxiang1993621/dsh-context-panel)  — 对话上下文面板：在布局左/右区域展示当前对话用到的技能、规则、文件 (✅ active)
@@ -20917,7 +20918,7 @@ awesome-deepseek-harness/
 | 9 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | ⭐10,974 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | ✅ active |
 | 10 | [openmotion](https://github.com/nexu-io/openmotion) | ⭐9,504 | The open-source full-stack studio for Opus 5.5 motion video. Reverse engineering for any video. Code video with HTML: recreate, edit and render. BYOA + BYOK · Motion.md · Images, Video, Music & Voice. | ✅ active |
 
-#### Complete list (13117)
+#### Complete list (13118)
 
 - [deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) ⭐210,647 — DeepSeek Harness: Everything is a Plugin. (✅ active)
 - [AiToEarn](https://github.com/yikart/AiToEarn) ⭐27,300 — Let's use AI to Earn! (✅ active)
@@ -33804,6 +33805,7 @@ awesome-deepseek-harness/
 - [dsh-color-theory](https://github.com/uckkk/dsh-color-theory)  — 色彩理论与配色方案参考 (✅ active)
 - [dsh-composer-enter](https://github.com/FrankZhangIronly/dsh-composer-enter)  — DSH web plugin: remap how Enter behaves in the chat composer (send / newline / interject), persisted to settings.yaml. (✅ active)
 - [dsh-composer-resize](https://github.com/rosefinch539/dsh-composer-resize)  — DSH 网页输入框拖拽调节插件 · Drag-to-resize DSH web composer: up to grow, down to shrink (✅ active)
+- [dsh-composer-weather](https://github.com/moonmoonCL/dsh-composer-weather)  — Restrained fine-snow or fine-rain weather band above the DSH composer; it does not read drafts, capture input, or change the host theme or layout. (🧪 experimental)
 - [dsh-composition](https://github.com/uckkk/dsh-composition)  — @{name=dsh-composition; version=0.1.0; description=构图法则参考：摄影、绘画与界面布局通用的构图知识库（三分法、对称、引导线等），辅助画面与界面设计决策; type=module; main=lib/index.js; exports=; files=System.Object[]; dsh=; keywords=System.Object[]; author=istone <ad571@qq.com>; license=MIT; peerDependencies=}.description (✅ active)
 - [dsh-context-economy](https://github.com/huangjua/dsh-context-economy)  — ⚡ Context economy layer for DSH: symbol/import graph indexing with 80-93% token savings (✅ active)
 - [dsh-context-panel](https://github.com/zhangxiang1993621/dsh-context-panel)  — 对话上下文面板：在布局左/右区域展示当前对话用到的技能、规则、文件 (✅ active)

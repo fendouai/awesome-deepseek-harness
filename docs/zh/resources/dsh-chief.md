@@ -1,6 +1,6 @@
 ---
 title: "dsh-chief"
-description: "DSH 参谋长 v3.2.0 跨对话串起目标与任务线，升级可信长期记忆与防幻觉生命周期、梦境漫游 3.0 与轻版 SOP 复用、零依赖 LaTeX 公式渲染、正向终端白名单与并发锁加固，并发布 SECURITY.md 明确安全边界。"
+description: "DSH 参谋长 v3.3.0 升级日常参谋与只读复核双模型自主把关，融入 DSH 0.3.x 后台作业与官方编队只读协同，修复 #14 子代理模型白名单路由，新增许愿框 Tab 补全与精简清晰单行界面。"
 keywords: "dsh-chief, workflow, coding, multi-agent, deepseek harness, dsh"
 ---
 # dsh-chief
@@ -15,11 +15,11 @@ keywords: "dsh-chief, workflow, coding, multi-agent, deepseek harness, dsh"
 
 ## 一句话介绍
 
-> DSH 参谋长 v3.2.0 跨对话串起目标与任务线，升级可信长期记忆与防幻觉生命周期、梦境漫游 3.0 与轻版 SOP 复用、零依赖 LaTeX 公式渲染、正向终端白名单与并发锁加固，并发布 SECURITY.md 明确安全边界。
+> DSH 参谋长 v3.3.0 升级日常参谋与只读复核双模型自主把关，融入 DSH 0.3.x 后台作业与官方编队只读协同，修复 #14 子代理模型白名单路由，新增许愿框 Tab 补全与精简清晰单行界面。
 
 ## 详细介绍
 
-DSH 参谋长 v3.2.0 跨对话串起目标与任务线，升级可信长期记忆与防幻觉生命周期、梦境漫游 3.0 与轻版 SOP 复用、零依赖 LaTeX 公式渲染、正向终端白名单与并发锁加固，并发布 SECURITY.md 明确安全边界。
+DSH 参谋长 v3.3.0 升级日常参谋与只读复核双模型自主把关，融入 DSH 0.3.x 后台作业与官方编队只读协同，修复 #14 子代理模型白名单路由，新增许愿框 Tab 补全与精简清晰单行界面。
 
 ## 🔗 链接
 

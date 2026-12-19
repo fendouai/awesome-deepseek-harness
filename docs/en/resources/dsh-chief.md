@@ -1,6 +1,6 @@
 ---
 title: "dsh-chief"
-description: "DSH Chief v3.2.0 for DeepSeek Harness tracks goals and task lines across chats, adding ground-truth/index memory separation, Dream Roam 3.0 & light SOP reuse, zero-dep LaTeX MathML rendering, positive shell allowlist hardening, and explicit SECURITY.md boundaries."
+description: "DSH Chief v3.3.0 for DeepSeek Harness adds dual-model autonomous review (daily chief + read-only reviewer), DSH 0.3.x Monitor/Teams read-only fusion, #14 subagent model allowlist routing, wish-box Tab completion, and simplified single-row UI."
 keywords: "dsh-chief, workflow, coding, multi-agent, deepseek harness, dsh"
 ---
 # dsh-chief
@@ -15,11 +15,11 @@ keywords: "dsh-chief, workflow, coding, multi-agent, deepseek harness, dsh"
 
 ## One-liner
 
-> DSH Chief v3.2.0 for DeepSeek Harness tracks goals and task lines across chats, adding ground-truth/index memory separation, Dream Roam 3.0 & light SOP reuse, zero-dep LaTeX MathML rendering, positive shell allowlist hardening, and explicit SECURITY.md boundaries.
+> DSH Chief v3.3.0 for DeepSeek Harness adds dual-model autonomous review (daily chief + read-only reviewer), DSH 0.3.x Monitor/Teams read-only fusion, #14 subagent model allowlist routing, wish-box Tab completion, and simplified single-row UI.
 
 ## About
 
-DSH Chief v3.2.0 for DeepSeek Harness tracks goals and task lines across chats, adding ground-truth/index memory separation, Dream Roam 3.0 & light SOP reuse, zero-dep LaTeX MathML rendering, positive shell allowlist hardening, and explicit SECURITY.md boundaries.
+DSH Chief v3.3.0 for DeepSeek Harness adds dual-model autonomous review (daily chief + read-only reviewer), DSH 0.3.x Monitor/Teams read-only fusion, #14 subagent model allowlist routing, wish-box Tab completion, and simplified single-row UI.
 
 ## 🔗 Links
 

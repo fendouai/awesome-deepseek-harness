@@ -238,8 +238,8 @@
     "type": "workflow",
     "category": "workflow",
     "repository": "https://github.com/gluztm/dsh-chief",
-    "description": "Quiet DeepSeek Harness sidekick: muted defaults, 5 V3 themes, tiered head-pat chatter, L0 read-only advisor consult, Cognitive Desktop, separate memory/project archive, and 6-channel mobile pagers.",
-    "description_zh": "蹲在 DeepSeek Harness 旁的小助手：默认静默，五套 V3 主题与三档摸头说话频率、L0 只读自主顾问会诊、常驻认知桌面、参谋记忆与工程档案分家、6 通道手机传呼。",
+    "description": "DSH Chief v3.3.0 for DeepSeek Harness adds dual-model autonomous review (daily chief + read-only reviewer), DSH 0.3.x Monitor/Teams read-only fusion, #14 subagent model allowlist routing, wish-box Tab completion, and simplified single-row UI.",
+    "description_zh": "DSH 参谋长 v3.3.0 升级日常参谋与只读复核双模型自主把关，融入 DSH 0.3.x 后台作业与官方编队只读协同，修复 #14 子代理模型白名单路由，新增许愿框 Tab 补全与精简清晰单行界面。",
     "capabilities": [
       "coding",
       "multi-agent",
@@ -247,7 +247,7 @@
     ],
     "status": "active",
     "verified": false,
-    "stars": 116,
+    "stars": 200,
     "license": "AGPL-3.0"
   },
   {

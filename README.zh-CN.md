@@ -14448,9 +14448,9 @@ dsh web
 - [Molio](https://github.com/zhuzhaoyun/Molio) ⭐443 — A local-first personal knowledge layer for AI agents. Build evolving knowledge spaces with LLM Wiki, knowledge graphs, and agent workflows.（✅ 活跃）
 - [genie](https://github.com/automagik-si/genie) ⭐352 — Wishes in, PRs out. CLI agent that interviews you, plans the work, dispatches parallel agents in isolated worktrees, and reviews code before you see it.（✅ 活跃）
 - [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) ⭐278 — Build an easy-to-use workflow for the next generation of video creation with agent（✅ 活跃）
+- [dsh-chief](https://github.com/gluztm/dsh-chief) ⭐221 — DSH 参谋长 v4.0.2 精修精简大屏×专家侧栏双轨成品台，带来定锚成品菜单与制作中/成品分离、独立顾问看图与防循环把关、GUI 高信号减法、贴合形状拓扑聚焦环、经典 iOS 声波语音与模糊音唤醒，以及状态文件紧凑冷归档防膨胀。（✅ 活跃）
 - [dsh-workflows](https://github.com/Minglink/dsh-workflows) ⭐218 — 工作流仓库 - dsh 插件的 .wflite.zip 工作流合集 by MingLin（✅ 活跃）
 - [dsh-agent-team-gui](https://github.com/toolclub/dsh-agent-team-gui) ⭐159 — Persistent multi-model workflow teams for DeepSeek Harness — dynamic lead planning, bounded DAGs, per-agent model/tools, Run Center and Token insights.（✅ 活跃）
-- [dsh-chief](https://github.com/gluztm/dsh-chief) ⭐116 — 蹲在 DeepSeek Harness 旁的小助手：默认静默，五套 V3 主题与三档摸头说话频率、L0 只读自主顾问会诊、常驻认知桌面、参谋记忆与工程档案分家、6 通道手机传呼。（✅ 活跃）
 - [odai](https://github.com/orziz/odai) ⭐111 — AI agent 通用任务治理框架：对齐目标与事实，规划和调度能力，守住授权与风险边界，治理任务执行到真实验收与交付。Governance framework for evidence-driven planning, orchestration, and verified delivery.（✅ 活跃）
 - [dsh-xdpool](https://github.com/XDTrees/dsh-xdpool) ⭐110 — 把你能白嫖的模型额度接进 DSH 同一个池：WorkBuddy 多账号自动容错、十三家扫码登录、76 家免费额度聚合、用量看板、模型路由、本地 OpenAI 网关、积分自动化。（✅ 活跃）
 - [dsh_workflow](https://github.com/omdsh-dev/dsh_workflow) ⭐92 — 把Claude Code的UltraCode模式带给DSH，把 DSH 的一次性多 Agent 调度，升级为可生成、可保存、可治理、可观察、可恢复的 Workflow 层（✅ 活跃）
@@ -35195,9 +35195,9 @@ awesome-deepseek-harness/
 - [Molio](https://github.com/zhuzhaoyun/Molio) ⭐443 — A local-first personal knowledge layer for AI agents. Build evolving knowledge spaces with LLM Wiki, knowledge graphs, and agent workflows.（✅ 活跃）
 - [genie](https://github.com/automagik-si/genie) ⭐352 — Wishes in, PRs out. CLI agent that interviews you, plans the work, dispatches parallel agents in isolated worktrees, and reviews code before you see it.（✅ 活跃）
 - [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) ⭐278 — Build an easy-to-use workflow for the next generation of video creation with agent（✅ 活跃）
+- [dsh-chief](https://github.com/gluztm/dsh-chief) ⭐221 — DSH 参谋长 v4.0.2 精修精简大屏×专家侧栏双轨成品台，带来定锚成品菜单与制作中/成品分离、独立顾问看图与防循环把关、GUI 高信号减法、贴合形状拓扑聚焦环、经典 iOS 声波语音与模糊音唤醒，以及状态文件紧凑冷归档防膨胀。（✅ 活跃）
 - [dsh-workflows](https://github.com/Minglink/dsh-workflows) ⭐218 — 工作流仓库 - dsh 插件的 .wflite.zip 工作流合集 by MingLin（✅ 活跃）
 - [dsh-agent-team-gui](https://github.com/toolclub/dsh-agent-team-gui) ⭐159 — Persistent multi-model workflow teams for DeepSeek Harness — dynamic lead planning, bounded DAGs, per-agent model/tools, Run Center and Token insights.（✅ 活跃）
-- [dsh-chief](https://github.com/gluztm/dsh-chief) ⭐116 — 蹲在 DeepSeek Harness 旁的小助手：默认静默，五套 V3 主题与三档摸头说话频率、L0 只读自主顾问会诊、常驻认知桌面、参谋记忆与工程档案分家、6 通道手机传呼。（✅ 活跃）
 - [odai](https://github.com/orziz/odai) ⭐111 — AI agent 通用任务治理框架：对齐目标与事实，规划和调度能力，守住授权与风险边界，治理任务执行到真实验收与交付。Governance framework for evidence-driven planning, orchestration, and verified delivery.（✅ 活跃）
 - [dsh-xdpool](https://github.com/XDTrees/dsh-xdpool) ⭐110 — 把你能白嫖的模型额度接进 DSH 同一个池：WorkBuddy 多账号自动容错、十三家扫码登录、76 家免费额度聚合、用量看板、模型路由、本地 OpenAI 网关、积分自动化。（✅ 活跃）
 - [dsh_workflow](https://github.com/omdsh-dev/dsh_workflow) ⭐92 — 把Claude Code的UltraCode模式带给DSH，把 DSH 的一次性多 Agent 调度，升级为可生成、可保存、可治理、可观察、可恢复的 Workflow 层（✅ 活跃）

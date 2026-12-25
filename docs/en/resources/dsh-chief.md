@@ -1,25 +1,25 @@
 ---
 title: "dsh-chief"
-description: "Quiet DeepSeek Harness sidekick: muted defaults, 5 V3 themes, tiered head-pat chatter, L0 read-only advisor consult, Cognitive Desktop, separate memory/project archive, and 6-channel mobile pagers."
+description: "DSH Chief v4.0.2 refines the dual-track Simple Full-Page & Expert workbench with anchored deliverable menus, advisor vision and anti-loop review, high-signal GUI declutter, shape-conforming topology focus rings, iOS wave voice, and state cold-archiving."
 keywords: "dsh-chief, workflow, coding, multi-agent, deepseek harness, dsh"
 ---
 # dsh-chief
 
-> ⭐ **116** · ✅ active · workflow
+> ⭐ **221** · ✅ active · workflow
 
 | | | | |
 |---|---|---|---|
 | Type | workflow | Category | Workflows |
-| Stars | ⭐ 116 | Status | ✅ active |
+| Stars | ⭐ 221 | Status | ✅ active |
 | Author | [gluztm](https://github.com/gluztm) | Updated | — |
 
 ## One-liner
 
-> Quiet DeepSeek Harness sidekick: muted defaults, 5 V3 themes, tiered head-pat chatter, L0 read-only advisor consult, Cognitive Desktop, separate memory/project archive, and 6-channel mobile pagers.
+> DSH Chief v4.0.2 refines the dual-track Simple Full-Page & Expert workbench with anchored deliverable menus, advisor vision and anti-loop review, high-signal GUI declutter, shape-conforming topology focus rings, iOS wave voice, and state cold-archiving.
 
 ## About
 
-Quiet DeepSeek Harness sidekick: muted defaults, 5 V3 themes, tiered head-pat chatter, L0 read-only advisor consult, Cognitive Desktop, separate memory/project archive, and 6-channel mobile pagers.
+DSH Chief v4.0.2 refines the dual-track Simple Full-Page & Expert workbench with anchored deliverable menus, advisor vision and anti-loop review, high-signal GUI declutter, shape-conforming topology focus rings, iOS wave voice, and state cold-archiving.
 
 ## 🔗 Links
 

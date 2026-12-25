@@ -1,25 +1,25 @@
 ---
 title: "dsh-chief"
-description: "DSH Chief v3.4.0 for DeepSeek Harness adds a Collaboration Waiting Center with 4-node delegation receipts (job/delivery/review/decision), multi-job aggregation, compaction-safe dedupe, exact-ID restart reconciliation, and controlled reminders."
+description: "DSH Chief v4.0.2 refines the dual-track Simple Full-Page & Expert workbench with anchored deliverable menus, advisor vision and anti-loop review, high-signal GUI declutter, shape-conforming topology focus rings, iOS wave voice, and state cold-archiving."
 keywords: "dsh-chief, workflow, coding, multi-agent, deepseek harness, dsh"
 ---
 # dsh-chief
 
-> ⭐ **210** · ✅ active · workflow
+> ⭐ **221** · ✅ active · workflow
 
 | | | | |
 |---|---|---|---|
 | Type | workflow | Category | Workflows |
-| Stars | ⭐ 210 | Status | ✅ active |
+| Stars | ⭐ 221 | Status | ✅ active |
 | Author | [gluztm](https://github.com/gluztm) | Updated | — |
 
 ## One-liner
 
-> DSH Chief v3.4.0 for DeepSeek Harness adds a Collaboration Waiting Center with 4-node delegation receipts (job/delivery/review/decision), multi-job aggregation, compaction-safe dedupe, exact-ID restart reconciliation, and controlled reminders.
+> DSH Chief v4.0.2 refines the dual-track Simple Full-Page & Expert workbench with anchored deliverable menus, advisor vision and anti-loop review, high-signal GUI declutter, shape-conforming topology focus rings, iOS wave voice, and state cold-archiving.
 
 ## About
 
-DSH Chief v3.4.0 for DeepSeek Harness adds a Collaboration Waiting Center with 4-node delegation receipts (job/delivery/review/decision), multi-job aggregation, compaction-safe dedupe, exact-ID restart reconciliation, and controlled reminders.
+DSH Chief v4.0.2 refines the dual-track Simple Full-Page & Expert workbench with anchored deliverable menus, advisor vision and anti-loop review, high-signal GUI declutter, shape-conforming topology focus rings, iOS wave voice, and state cold-archiving.
 
 ## 🔗 Links
 

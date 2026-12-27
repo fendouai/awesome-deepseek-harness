@@ -18040,7 +18040,7 @@ dsh web
 - [dsh-files-panel](https://github.com/JiayuuWang/dsh-files-panel) ⭐3 — DeepSeek Harness web GUI file panel plugin: browse and edit workspace files in-browser (Monaco editor + vim/emacs keymaps).（✅ 活跃）
 - [dsh-filetree](https://github.com/lak321/dsh-filetree) ⭐3 — DSH (DeepSeek Harness) ?????????: ??? + VSCode ????? (????/??/??)（✅ 活跃）
 - [dsh-funhub](https://github.com/ahao430/dsh-funhub) ⭐3 — DSH（DeepSeek Harness）娱乐工作台插件，集成音乐播放、小说阅读、漫画浏览、HTML5 小游戏和图片广场，支持阅读书源、洛雪音乐音源、漫画源及 RSS 订阅，提供统一资源管理、本地数据存储与 WebDAV 多设备同步。（✅ 活跃）
-- [dsh-git-graph](https://github.com/WhitePlusMS/dsh-git-graph) ⭐3 — Read-only Git Graph view for the DeepSeek Harness web interface. Inspect commit topology, branches, tags, remotes, HEAD, and working-tree status in a dedicated view beside Chat and Trajectory.（✅ 活跃）
+- [dsh-git-graph](https://github.com/WhitePlusMS/dsh-git-graph) ⭐3 — 在 DSH Web 侧栏查看提交图和文件差异、提交修改、管理分支，跨目录切换仓库和子模块。提供给模型的工具只读。（✅ 活跃）
 - [dsh-github](https://github.com/PerryLink/dsh-github) ⭐3 — Official-grade GitHub CI for DeepSeek Harness: composite action.yml, PR review bot with idempotent inline comments and a status-check gate, plus PR/issues tools with every write gated by human approval (Apache-2.0, dsh-plugin).（✅ 活跃）
 - [dsh-github-bot](https://github.com/PerryLink/dsh-github-bot) ⭐3 — GitHub PRs, reviews, issues and CI for DeepSeek Harness, with approval-gated writes.（✅ 活跃）
 - [dsh-github-bridge](https://github.com/gaolei-mark43/dsh-github-bridge) ⭐3 — DSH plugin: connect DSH to GitHub — OAuth device-flow login plus github_* tools (repos, issues, PRs, files, search) and a config-page auth card. / 连接 DSH 与 GitHub 的插件：OAuth 登录认证 + github_* 工具（仓库、issues、PR、文件、搜索）与配置页认证卡片。（✅ 活跃）
@@ -38787,7 +38787,7 @@ awesome-deepseek-harness/
 - [dsh-files-panel](https://github.com/JiayuuWang/dsh-files-panel) ⭐3 — DeepSeek Harness web GUI file panel plugin: browse and edit workspace files in-browser (Monaco editor + vim/emacs keymaps).（✅ 活跃）
 - [dsh-filetree](https://github.com/lak321/dsh-filetree) ⭐3 — DSH (DeepSeek Harness) ?????????: ??? + VSCode ????? (????/??/??)（✅ 活跃）
 - [dsh-funhub](https://github.com/ahao430/dsh-funhub) ⭐3 — DSH（DeepSeek Harness）娱乐工作台插件，集成音乐播放、小说阅读、漫画浏览、HTML5 小游戏和图片广场，支持阅读书源、洛雪音乐音源、漫画源及 RSS 订阅，提供统一资源管理、本地数据存储与 WebDAV 多设备同步。（✅ 活跃）
-- [dsh-git-graph](https://github.com/WhitePlusMS/dsh-git-graph) ⭐3 — Read-only Git Graph view for the DeepSeek Harness web interface. Inspect commit topology, branches, tags, remotes, HEAD, and working-tree status in a dedicated view beside Chat and Trajectory.（✅ 活跃）
+- [dsh-git-graph](https://github.com/WhitePlusMS/dsh-git-graph) ⭐3 — 在 DSH Web 侧栏查看提交图和文件差异、提交修改、管理分支，跨目录切换仓库和子模块。提供给模型的工具只读。（✅ 活跃）
 - [dsh-github](https://github.com/PerryLink/dsh-github) ⭐3 — Official-grade GitHub CI for DeepSeek Harness: composite action.yml, PR review bot with idempotent inline comments and a status-check gate, plus PR/issues tools with every write gated by human approval (Apache-2.0, dsh-plugin).（✅ 活跃）
 - [dsh-github-bot](https://github.com/PerryLink/dsh-github-bot) ⭐3 — GitHub PRs, reviews, issues and CI for DeepSeek Harness, with approval-gated writes.（✅ 活跃）
 - [dsh-github-bridge](https://github.com/gaolei-mark43/dsh-github-bridge) ⭐3 — DSH plugin: connect DSH to GitHub — OAuth device-flow login plus github_* tools (repos, issues, PRs, files, search) and a config-page auth card. / 连接 DSH 与 GitHub 的插件：OAuth 登录认证 + github_* 工具（仓库、issues、PR、文件、搜索）与配置页认证卡片。（✅ 活跃）

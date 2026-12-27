@@ -1,6 +1,6 @@
 ---
 title: "dsh-git-graph"
-description: "Read-only Git Graph view for the DeepSeek Harness web interface. Inspect commit topology, branches, tags, remotes, HEAD, and working-tree status in a dedicated view beside Chat and Trajectory."
+description: "在 DSH Web 侧栏查看提交图和文件差异、提交修改、管理分支，跨目录切换仓库和子模块。提供给模型的工具只读。"
 keywords: "dsh-git-graph, ide, integration, coding, git, deepseek harness, dsh"
 ---
 # dsh-git-graph
@@ -15,11 +15,11 @@ keywords: "dsh-git-graph, ide, integration, coding, git, deepseek harness, dsh"
 
 ## 一句话介绍
 
-> Read-only Git Graph view for the DeepSeek Harness web interface. Inspect commit topology, branches, tags, remotes, HEAD, and working-tree status in a dedicated view beside Chat and Trajectory.
+> 在 DSH Web 侧栏查看提交图和文件差异、提交修改、管理分支，跨目录切换仓库和子模块。提供给模型的工具只读。
 
 ## 详细介绍
 
-Read-only Git Graph view for the DeepSeek Harness web interface. Inspect commit topology, branches, tags, remotes, HEAD, and working-tree status in a dedicated view beside Chat and Trajectory.
+在 DSH Web 侧栏查看提交图和文件差异、提交修改、管理分支，跨目录切换仓库和子模块。提供给模型的工具只读。
 
 ## 🔗 链接
 

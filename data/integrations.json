@@ -11425,8 +11425,8 @@
     "type": "integration",
     "category": "ide",
     "repository": "https://github.com/WhitePlusMS/dsh-git-graph",
-    "description": "Read-only Git Graph view for the DeepSeek Harness web interface. Inspect commit topology, branches, tags, remotes, HEAD, and working-tree status in a dedicated view beside Chat and Trajectory.",
-    "description_zh": "Read-only Git Graph view for the DeepSeek Harness web interface. Inspect commit topology, branches, tags, remotes, HEAD, and working-tree status in a dedicated view beside Chat and Trajectory.",
+    "description": "Review Git history and diffs, commit changes, manage branches and switch repositories across workspace directories in the DSH Web sidebar. The model tool is read-only.",
+    "description_zh": "在 DSH Web 侧栏查看提交图和文件差异、提交修改、管理分支，跨目录切换仓库和子模块。提供给模型的工具只读。",
     "capabilities": [
       "coding",
       "git"

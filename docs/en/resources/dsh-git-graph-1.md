@@ -1,6 +1,6 @@
 ---
 title: "dsh-git-graph"
-description: "Read-only Git Graph view for the DeepSeek Harness web interface. Inspect commit topology, branches, tags, remotes, HEAD, and working-tree status in a dedicated view beside Chat and Trajectory."
+description: "Review Git history and diffs, commit changes, manage branches and switch repositories across workspace directories in the DSH Web sidebar. The model tool is read-only."
 keywords: "dsh-git-graph, ide, integration, coding, git, deepseek harness, dsh"
 ---
 # dsh-git-graph
@@ -15,11 +15,11 @@ keywords: "dsh-git-graph, ide, integration, coding, git, deepseek harness, dsh"
 
 ## One-liner
 
-> Read-only Git Graph view for the DeepSeek Harness web interface. Inspect commit topology, branches, tags, remotes, HEAD, and working-tree status in a dedicated view beside Chat and Trajectory.
+> Review Git history and diffs, commit changes, manage branches and switch repositories across workspace directories in the DSH Web sidebar. The model tool is read-only.
 
 ## About
 
-Read-only Git Graph view for the DeepSeek Harness web interface. Inspect commit topology, branches, tags, remotes, HEAD, and working-tree status in a dedicated view beside Chat and Trajectory.
+Review Git history and diffs, commit changes, manage branches and switch repositories across workspace directories in the DSH Web sidebar. The model tool is read-only.
 
 ## 🔗 Links
 

@@ -1,25 +1,25 @@
 ---
 title: "dsh-plugin-wsl-env"
-description: "Run a DeepSeek Harness session against a WSL distro: ctx.shell, ctx.fs and the GUI terminal served from inside the distro, sandboxed with bubblewrap"
+description: "Runs a DeepSeek Harness desktop session inside a WSL 2 distro: POSIX login shell (ctx.shell) and ctx.fs served from the distro, GUI terminal inside the distro, restricted commands sandboxed with bubblewrap + systemd user scope (fails closed without bubblewrap)"
 keywords: "dsh-plugin-wsl-env, ide, integration, coding, terminal, ui, deepseek harness, dsh"
 ---
 # dsh-plugin-wsl-env
 
-> ⭐ **2** · ✅ active · integration
+> ⭐ **28** · ✅ active · integration
 
 | | | | |
 |---|---|---|---|
 | Type | integration | Category | IDE & editors |
-| Stars | ⭐ 2 | Status | ✅ active |
+| Stars | ⭐ 28 | Status | ✅ active |
 | Author | [Big-Dao](https://github.com/Big-Dao) | Updated | — |
 
 ## One-liner
 
-> Run a DeepSeek Harness session against a WSL distro: ctx.shell, ctx.fs and the GUI terminal served from inside the distro, sandboxed with bubblewrap
+> Runs a DeepSeek Harness desktop session inside a WSL 2 distro: POSIX login shell (ctx.shell) and ctx.fs served from the distro, GUI terminal inside the distro, restricted commands sandboxed with bubblewrap + systemd user scope (fails closed without bubblewrap)
 
 ## About
 
-Run a DeepSeek Harness session against a WSL distro: ctx.shell, ctx.fs and the GUI terminal served from inside the distro, sandboxed with bubblewrap
+Runs a DeepSeek Harness desktop session inside a WSL 2 distro: POSIX login shell (ctx.shell) and ctx.fs served from the distro, GUI terminal inside the distro, restricted commands sandboxed with bubblewrap + systemd user scope (fails closed without bubblewrap)
 
 ## 🔗 Links
 

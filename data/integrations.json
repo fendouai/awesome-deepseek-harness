@@ -18398,8 +18398,8 @@
     "type": "integration",
     "category": "ide",
     "repository": "https://github.com/Big-Dao/dsh-plugin-wsl-env",
-    "description": "Run a DeepSeek Harness session against a WSL distro: ctx.shell, ctx.fs and the GUI terminal served from inside the distro, sandboxed with bubblewrap",
-    "description_zh": "Run a DeepSeek Harness session against a WSL distro: ctx.shell, ctx.fs and the GUI terminal served from inside the distro, sandboxed with bubblewrap",
+    "description": "Runs a DeepSeek Harness desktop session inside a WSL 2 distro: POSIX login shell (ctx.shell) and ctx.fs served from the distro, GUI terminal inside the distro, restricted commands sandboxed with bubblewrap + systemd user scope (fails closed without bubblewrap)",
+    "description_zh": "把 DeepSeek Harness 桌面端会话放进 WSL 2 发行版运行：ctx.shell 提供 POSIX 登录 shell、ctx.fs 直接读取发行版文件，GUI 终端在发行版内打开，受限命令在 bubblewrap + systemd 用户 scope 沙箱中运行（缺少 bubblewrap 时失败关闭）",
     "capabilities": [
       "coding",
       "terminal",
@@ -18407,7 +18407,7 @@
     ],
     "status": "active",
     "verified": false,
-    "stars": 2,
+    "stars": 28,
     "license": "MIT"
   },
   {

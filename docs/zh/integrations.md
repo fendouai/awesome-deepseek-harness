@@ -790,6 +790,7 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-chat-timeline](resources/dsh-chat-timeline.md) | ⭐32 | 1:1 port of DeepSeek's official web right-side chat navigation rail (ScrollNav) as a DeepSeek Harness (DSH) plugin | ✅ 活跃 |
 | [dsh-plugin-guide](resources/dsh-plugin-guide-1.md) | ⭐32 | Installable DSH bundle: the dsh-plugin-guide plugin-development knowledge base as an on-demand agent skill. Official docs archive (EN/ZH), Cordis primer, 114-repo community archive, 1654 archived Discussions, 20+ battle-tested pitfalls. | ✅ 活跃 |
 | [dsh-vscode](resources/dsh-vscode-4.md) | ⭐31 | 在 VS Code 中使用 DeepSeek Harness. Use DeepSeek Harness in VS Code | ✅ 活跃 |
+| [dsh-plugin-wsl-env](resources/dsh-plugin-wsl-env.md) | ⭐28 | 把 DeepSeek Harness 桌面端会话放进 WSL 2 发行版运行：ctx.shell 提供 POSIX 登录 shell、ctx.fs 直接读取发行版文件，GUI 终端在发行版内打开，受限命令在 bubblewrap + systemd 用户 scope 沙箱中运行（缺少 bubblewrap 时失败关闭） | ✅ 活跃 |
 | [dsh-skills-hub](resources/dsh-skills-hub.md) | ⭐26 | Skills Hub for DeepSeek Harness: browse, preview, install and remove third-party skills from ClawHub and SkillHub inside the DSH Web GUI. | ✅ 活跃 |
 | [dsh-vscode](resources/dsh-vscode.md) | ⭐25 | 在 VS Code 侧边栏内嵌使用 DeepSeek Harness（DSH）网页界面的插件 | ✅ 活跃 |
 | [deepseek-harness-vsc-extension](resources/deepseek-harness-vsc-extension.md) | ⭐24 | DeepSeek Harness for VS Code as extension | 💤 停更 |
@@ -986,7 +987,6 @@ keywords: "deepseek harness, dsh, mcp integrations, plugin, awesome"
 | [dsh-plugin-onenote](resources/dsh-plugin-onenote.md) | ⭐2 | Read the Microsoft OneNote notebooks you choose from inside DeepSeek Harness | ✅ 活跃 |
 | [dsh-plugin-pack](resources/dsh-plugin-pack.md) | ⭐2 | DSH plugin pack manifest, schema, validation and publishing guide | ✅ 活跃 |
 | [dsh-plugin-session-group](resources/dsh-plugin-session-group.md) | ⭐2 | DeepSeek Harness (DSH) Web sidebar session list grouped by project (cwd). Pure client-side plugin, zero host routes. | ✅ 活跃 |
-| [dsh-plugin-wsl-env](resources/dsh-plugin-wsl-env.md) | ⭐2 | Run a DeepSeek Harness session against a WSL distro: ctx.shell, ctx.fs and the GUI terminal served from inside the distro, sandboxed with bubblewrap | ✅ 活跃 |
 | [dsh-precise-cache](resources/dsh-precise-cache.md) | ⭐2 | Five-decimal cache-hit readout beside the chat stats line for the DeepSeek Harness Web GUI (dsh-plugin) | ✅ 活跃 |
 | [dsh-remote-tunnel-easy](resources/dsh-remote-tunnel-easy.md) | ⭐2 | DSH plugin bundle: scan a QR to open the deepseek-harness web UI on your phone inside the same session - cloudflared quick tunnel, no database, Windows/macOS/Linux | ✅ 活跃 |
 | [dsh-remote-wsl](resources/dsh-remote-wsl.md) | ⭐2 | Open a project inside a WSL distribution directly in DeepSeek Harness (DSH) | ✅ 活跃 |

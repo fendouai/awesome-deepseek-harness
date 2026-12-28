@@ -17526,6 +17526,7 @@ dsh web
 - [dsh-memewiki](https://github.com/thawline/dsh-memewiki) ⭐30 — 梗百科：内置 6668 条梗/黑话词库，自动查梗并注入上下文，让模型认得群里的梗，不硬猜。移植自 AstrBot 的 astrbot_plugin_memewiki。（✅ 活跃）
 - [everything-kiro](https://github.com/iamaanahmad/everything-kiro) ⭐29 — The complete collection of Kiro IDE configs, agents, skills, hooks, and MCP integrations for maximum productivity.（✅ 活跃）
 - [Plexus](https://github.com/miniLV/Plexus) ⭐29 — 一键配置各类 AI Agent 工具的 MCP、Skills 和规则；支持 Claude Code、Codex、DeepSeek Harness、OpenCode、Cursor、Gemini CLI、Qwen Code 等。 One-click local setup for MCP servers, skills, and rules across AI coding agents.（✅ 活跃）
+- [dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) ⭐28 — 把 DeepSeek Harness 桌面端会话放进 WSL 2 发行版运行：ctx.shell 提供 POSIX 登录 shell、ctx.fs 直接读取发行版文件，GUI 终端在发行版内打开，受限命令在 bubblewrap + systemd 用户 scope 沙箱中运行（缺少 bubblewrap 时失败关闭）（✅ 活跃）
 - [dsh-windows-superagent](https://github.com/HiSeax/dsh-windows-superagent) ⭐28 — Windows-friendly multi-agent orchestration for DSH: WeChat channel, ticket board, policy-driven accept, eval toolchain（✅ 活跃）
 - [browser-hands](https://github.com/214140846/browser-hands) ⭐27 — Give your AI agent hands in your own browser: Chrome extension + local MCP server. Logged-in, parallel, low CPU.（✅ 活跃）
 - [deepseek-harness-docker](https://github.com/runzhliu/deepseek-harness-docker) ⭐27 — @deepseek-ai/dsh 的社区 Docker/K8s 打包，加固镜像。（✅ 活跃）
@@ -18448,7 +18449,6 @@ dsh web
 - [dsh-plugin-telegram](https://github.com/lovedheart/dsh-plugin-telegram) ⭐2 — DSH plugin for Telegram bot integration（✅ 活跃）
 - [dsh-plugin-usage-dashboard](https://github.com/hnmrxz/dsh-plugin-usage-dashboard) ⭐2 — DeepSeek usage & cost dashboard for the DSH bottom status bar: per-session token/cost aggregation with low-balance budget alert.（✅ 活跃）
 - [dsh-plugin-web-annotate](https://github.com/uugvkbvkdjbsdbvwxxl/dsh-plugin-web-annotate) ⭐2 — Annotate elements on a page in the DSH built-in browser and send the comments to the session in one click.（✅ 活跃）
-- [dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) ⭐2 — Run a DeepSeek Harness session against a WSL distro: ctx.shell, ctx.fs and the GUI terminal served from inside the distro, sandboxed with bubblewrap（✅ 活跃）
 - [dsh-plugins](https://github.com/DamonKoy/dsh-plugins) ⭐2 — Codex-inspired enhancement plugin family for DeepSeek Harness: secret-redactor / approve-for-me / mcp-client-v2 / memories / system-proxy / usage-cost（✅ 活跃）
 - [dsh-plugins](https://github.com/kp-z/dsh-plugins) ⭐2 — Plugin collection for DeepSeek Harness (dsh): 10 independent plugins in a pnpm monorepo — git graph, Feishu sync, daily digest, iOS liquid-glass theme, Mermaid communication, spellbook, split view, contract keeper, agent world, example tool.（✅ 活跃）
 - [dsh-popper](https://github.com/1473382/dsh-popper) ⭐2 — DeepSeek Harness plugin (not MCP): a falsification-driven correction loop — explicit claims, deterministic gates, mutually exclusive hypotheses — that turns agent retry loops into auditable evidence for better development quality.（✅ 活跃）
@@ -38273,6 +38273,7 @@ awesome-deepseek-harness/
 - [dsh-memewiki](https://github.com/thawline/dsh-memewiki) ⭐30 — 梗百科：内置 6668 条梗/黑话词库，自动查梗并注入上下文，让模型认得群里的梗，不硬猜。移植自 AstrBot 的 astrbot_plugin_memewiki。（✅ 活跃）
 - [everything-kiro](https://github.com/iamaanahmad/everything-kiro) ⭐29 — The complete collection of Kiro IDE configs, agents, skills, hooks, and MCP integrations for maximum productivity.（✅ 活跃）
 - [Plexus](https://github.com/miniLV/Plexus) ⭐29 — 一键配置各类 AI Agent 工具的 MCP、Skills 和规则；支持 Claude Code、Codex、DeepSeek Harness、OpenCode、Cursor、Gemini CLI、Qwen Code 等。 One-click local setup for MCP servers, skills, and rules across AI coding agents.（✅ 活跃）
+- [dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) ⭐28 — 把 DeepSeek Harness 桌面端会话放进 WSL 2 发行版运行：ctx.shell 提供 POSIX 登录 shell、ctx.fs 直接读取发行版文件，GUI 终端在发行版内打开，受限命令在 bubblewrap + systemd 用户 scope 沙箱中运行（缺少 bubblewrap 时失败关闭）（✅ 活跃）
 - [dsh-windows-superagent](https://github.com/HiSeax/dsh-windows-superagent) ⭐28 — Windows-friendly multi-agent orchestration for DSH: WeChat channel, ticket board, policy-driven accept, eval toolchain（✅ 活跃）
 - [browser-hands](https://github.com/214140846/browser-hands) ⭐27 — Give your AI agent hands in your own browser: Chrome extension + local MCP server. Logged-in, parallel, low CPU.（✅ 活跃）
 - [deepseek-harness-docker](https://github.com/runzhliu/deepseek-harness-docker) ⭐27 — @deepseek-ai/dsh 的社区 Docker/K8s 打包，加固镜像。（✅ 活跃）
@@ -39195,7 +39196,6 @@ awesome-deepseek-harness/
 - [dsh-plugin-telegram](https://github.com/lovedheart/dsh-plugin-telegram) ⭐2 — DSH plugin for Telegram bot integration（✅ 活跃）
 - [dsh-plugin-usage-dashboard](https://github.com/hnmrxz/dsh-plugin-usage-dashboard) ⭐2 — DeepSeek usage & cost dashboard for the DSH bottom status bar: per-session token/cost aggregation with low-balance budget alert.（✅ 活跃）
 - [dsh-plugin-web-annotate](https://github.com/uugvkbvkdjbsdbvwxxl/dsh-plugin-web-annotate) ⭐2 — Annotate elements on a page in the DSH built-in browser and send the comments to the session in one click.（✅ 活跃）
-- [dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) ⭐2 — Run a DeepSeek Harness session against a WSL distro: ctx.shell, ctx.fs and the GUI terminal served from inside the distro, sandboxed with bubblewrap（✅ 活跃）
 - [dsh-plugins](https://github.com/DamonKoy/dsh-plugins) ⭐2 — Codex-inspired enhancement plugin family for DeepSeek Harness: secret-redactor / approve-for-me / mcp-client-v2 / memories / system-proxy / usage-cost（✅ 活跃）
 - [dsh-plugins](https://github.com/kp-z/dsh-plugins) ⭐2 — Plugin collection for DeepSeek Harness (dsh): 10 independent plugins in a pnpm monorepo — git graph, Feishu sync, daily digest, iOS liquid-glass theme, Mermaid communication, spellbook, split view, contract keeper, agent world, example tool.（✅ 活跃）
 - [dsh-popper](https://github.com/1473382/dsh-popper) ⭐2 — DeepSeek Harness plugin (not MCP): a falsification-driven correction loop — explicit claims, deterministic gates, mutually exclusive hypotheses — that turns agent retry loops into auditable evidence for better development quality.（✅ 活跃）

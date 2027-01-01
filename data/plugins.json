@@ -232520,5 +232520,28 @@
     "stars": 0,
     "install": "dsh plugin --profile web add dsh-plugin-bulkpublish",
     "license": "MIT"
+  },
+  {
+    "id": "dsh-tiaforge",
+    "name": "dsh-tiaforge",
+    "type": "plugin",
+    "category": "mcp",
+    "repository": "https://github.com/tia-forge/dsh-tiaforge",
+    "description": "Connects DSH to a local Siemens TIA Portal (V17-V21) through the bundled TiaLink gateway: 48 tools for project inspection, block creation, SCL and ladder editing, compile and read-back verification; read-only without a licence, no Openness server to compile.",
+    "description_zh": "DSH 博途插件：把 DSH 和西门子博途（TIA Portal）连接起来——自带本机网关并注册 48 个工具，读写真实工程、写 SCL 与梯形图（V17-V21），未授权时只读，不用自己编译 Openness server。",
+    "capabilities": [
+      "coding"
+    ],
+    "status": "active",
+    "verified": false,
+    "stars": 21,
+    "_license": "MIT",
+    "_topics": [
+      "dsh-plugin",
+      "deepseek-harness",
+      "tia-portal",
+      "mcp"
+    ],
+    "subcategory": "mcp"
   }
 ]
